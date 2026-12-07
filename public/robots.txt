@@ -1,0 +1,11 @@
+User-agent: *
+Allow: /
+Disallow: /go/
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+Sitemap: https://teeroomjournal.com/sitemap.xml

@@ -1,0 +1,3 @@
+# Affiliate short links, one per line:  /go/<name>  <affiliate tracking URL>  302
+# Added as each affiliate program approves the site. Example:
+# /go/brand-name  https://example-tracking-link  302

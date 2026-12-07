@@ -1,0 +1,27 @@
+# Tee Room Journal (teeroomjournal.com)
+
+Affiliate review site: home golf simulators, launch monitors, simulator packages, room/garage setup and simulator software. Owner: Raheel. All site email (hello@teeroomjournal.com), notifications and questions go to raheelsohail@gmail.com. Timezone America/Chicago. Sister sites: stillwaterandsteam.com, lawnandpoolrobots.com (do not cross-link heavily).
+
+## How the site works
+- Static site. Edit sources, run `python3 build.py`, commit BOTH sources and `public/`, push to `main`.
+- Cloudflare Pages serves `public/` (no build command). Pushing to `main` deploys in ~1 minute.
+- `src/pages/*.html`: page bodies with front matter (title, description). `{{guides:<hub>}}`, `{{guides:all}}`, `{{latest:N}}` insert guide cards.
+- `src/guides/<slug>.md`: articles. Front matter: title, description, hub (launch-monitors|simulators|room-setup|software), type (Buying guide|Comparison|How-to|Deals|Review), date, updated (YYYY-MM-DD), minutes, optional `draft: true`.
+- `static/`: style.css, favicon, robots.txt, `_redirects` (affiliate short links `/go/<name>`). `ga_id.txt` holds the Google Analytics ID.
+- `social/<slug>.md`: social kit per guide (not published).
+- Commit as "Tee Room Journal" <aisignaldaily.news@gmail.com>; push with `git -c push.negotiate=true push origin HEAD:main`.
+
+## Content rules (non-negotiable)
+- Author byline is Raheel (real person). Never invent personas, testimonials, reviews, or claim hands-on testing that did not happen. Say "researched from specs, prices and owner feedback" unless Raheel tried it.
+- No accuracy claims beyond what the brand states and independent sources report; attribute every accuracy figure.
+- Every price, spec, subscription fee and room requirement is checked against its source on the day of writing; link sources.
+- Safety: note ceiling height, side clearance, ball bounce-back and projector/heat notes where relevant.
+- Affiliate links only through `/go/<name>` redirects once a program approves us; otherwise link to the brand or retailer page without tracking.
+- Disclosure near the top of every page (template handles it). Discount codes only if provided by the brand or network. Never offer cashback or rebates from our commission.
+- Never bid on brand names in paid ads (most programs forbid it).
+
+## SEO / AEO checklist for every guide
+Searcher-wording title and H2s; answer-first sentence under the title and every H2; one ORIGINAL cross-brand table (8-12 products, each row sourced); "Good for / Skip it if"; true multi-year cost math (hardware + subscriptions); FAQ in searcher wording; 3-5 internal links; visible updated date; sources. About one guide per day; never pad or duplicate.
+
+## Affiliate programs (apply at 8-10 guides)
+Retailers first: Shop Indoor Golf (CJ/Affiliatly), Indoor Golf Outlet, Rain or Shine Golf, Carl's Place, PlayBetter. Brands: SkyTrak (CJ), Rapsodo (Impact), Uneekor, Bushnell, OptiShot. Garmin via retailers (brand program pays little). Amazon only as backup.
