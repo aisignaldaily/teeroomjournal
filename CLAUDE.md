@@ -1,6 +1,6 @@
 # Tee Room Journal (teeroomjournal.com)
 
-Affiliate review site: home golf simulators, launch monitors, simulator packages, room/garage setup and simulator software. Owner: Raheel. All site email (hello@teeroomjournal.com), notifications and questions go to raheelsohail@gmail.com. Timezone America/Chicago. Sister sites: stillwaterandsteam.com, lawnandpoolrobots.com (do not cross-link heavily).
+Affiliate review site: home golf simulators, launch monitors, simulator packages, room/garage setup, indoor and backyard putting greens, and simulator software. Owner: Raheel. All site email (hello@teeroomjournal.com), notifications and questions go to raheelsohail@gmail.com. Timezone America/Chicago. Sister sites: stillwaterandsteam.com, lawnandpoolrobots.com (do not cross-link heavily).
 
 ## How the site works
 - Static site. Edit sources, run `python3 build.py`, commit BOTH sources and `public/`, push to `main`.
@@ -24,4 +24,5 @@ Affiliate review site: home golf simulators, launch monitors, simulator packages
 Searcher-wording title and H2s; answer-first sentence under the title and every H2; one ORIGINAL cross-brand table (8-12 products, each row sourced); "Good for / Skip it if"; true multi-year cost math (hardware + subscriptions); FAQ in searcher wording; 3-5 internal links; visible updated date; sources. About one guide per day; never pad or duplicate.
 
 ## Affiliate programs (apply at 8-10 guides)
+Putting greens (added 2026-12-08, hub room-setup): indoor putting mats and backyard synthetic greens sold online; many installed greens are dealer-led (no commission), so favour online kits and retailers (Shop Indoor Golf, Rain or Shine Golf, Carl's Place, PlayBetter sell putting greens).
 Retailers first: Shop Indoor Golf (CJ/Affiliatly), Indoor Golf Outlet, Rain or Shine Golf, Carl's Place, PlayBetter. Brands: SkyTrak (CJ), Rapsodo (Impact), Uneekor, Bushnell, OptiShot. Garmin via retailers (brand program pays little). Amazon only as backup.
