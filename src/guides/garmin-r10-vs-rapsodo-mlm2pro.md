@@ -146,7 +146,7 @@ No. Rapsodo says it will keep supporting the MLM2PRO with firmware and app updat
 
 The MLM2PRO does not. The MLM2XPRO adds putting in Rapsodo's courses with Core. Neither Garmin nor the retailers we checked list putting for the R10 in Home Tee Hero. If you want real putting practice, see our [indoor putting greens with adjustable slope](/guides/best-indoor-putting-green-adjustable-slope/) comparison.
 
-Want the bigger picture? Browse every [launch monitor guide](/launch-monitors/), or read [how we review](/how-we-review/) to see how we research without hands-on claims.
+Not sure either fits your room? Our [best launch monitor for a home golf simulator](/guides/best-launch-monitor-home-golf-simulator/) guide picks by room size. Want the bigger picture? Browse every [launch monitor guide](/launch-monitors/), or read [how we review](/how-we-review/) to see how we research without hands-on claims.
 
 ## Sources
 
