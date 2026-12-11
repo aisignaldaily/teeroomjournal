@@ -37,3 +37,16 @@ Before writing ANY guide, pick the topic with the most search value, not just th
 3. Check that the topic is not already covered on the site (no duplicates; refresh instead).
 4. Use the exact searcher wording in the title, H2s and FAQ questions, and answer each in the first sentence (for AI answers: Google AI Overviews, Bing Copilot, ChatGPT).
 5. Record the chosen phrasing and the runner-up topics at the end of research/pain-gaps.md or research/topic-log.md so later runs skip them or pick them up.
+
+## Season calendar (added 2026-12-11; our planning estimates, confirm with Google Trends when in doubt)
+Nov-Feb is the indoor golf peak (and gift season through Dec 24): prioritise launch monitor, simulator package, garage/room setup and "under $X" guides now. Mar-Jun: putting greens (indoor and backyard). Father's Day (June): gift guides from existing picks.
+When two candidate topics score about the same in the Topic value check, pick the one whose season is now or starts within 8 weeks (Google needs weeks to rank a new page).
+
+## Build features (added 2026-12-11; keep them working)
+build.py imports extras.py: social card images per guide (static/og/, committed; regenerated when a title changes), "Keep reading" related guides, real sitemap lastmod dates, /feed.xml, /llms.txt, WebSite/Organization/ProfilePage schema. Commit static/og/ with each new guide. Do not remove these.
+
+## Money checklist for every guide (added 2026-12-11)
+- Lead with the buying-intent answer, then the comparison table; every product row links the maker or retailer page (or /go/ once approved) so a click is one step away.
+- Add a "Price check" line with the date and the cheapest place we found (maker or retailer), never invented discounts.
+- Link the matching tool and 1-2 related guides (keeps readers on the site, which matters for ads later).
+- Prefer topics with commissionable products (online sellers with affiliate programs listed above) over dealer-only products.
