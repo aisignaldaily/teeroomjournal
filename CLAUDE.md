@@ -29,3 +29,11 @@ Retailers first: Shop Indoor Golf (CJ/Affiliatly), Indoor Golf Outlet, Rain or S
 
 ## Pain gaps (added 2026-12-11)
 Before choosing a topic, read research/pain-gaps.md. Prefer its topics and add its table columns where they apply. It is not published (build.py only copies static/ and generated pages).
+
+## Topic value check (Raheel's standing rule, added 2026-12-11)
+Before writing ANY guide, pick the topic with the most search value, not just the next one on a list:
+1. Pull Google and Bing autocomplete for 3-5 seeds around the candidate topics (affiliate-keyword-research skill: open the suggest URLs in the browser, or WebFetch them).
+2. Prefer topics that appear on BOTH engines, show buying intent ("best", "vs", "worth it", "for [use]", "under $X"), and that a small site can win (specific, long-tail) over broad head terms.
+3. Check that the topic is not already covered on the site (no duplicates; refresh instead).
+4. Use the exact searcher wording in the title, H2s and FAQ questions, and answer each in the first sentence (for AI answers: Google AI Overviews, Bing Copilot, ChatGPT).
+5. Record the chosen phrasing and the runner-up topics at the end of research/pain-gaps.md or research/topic-log.md so later runs skip them or pick them up.
