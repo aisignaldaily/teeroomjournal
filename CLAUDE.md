@@ -50,3 +50,5 @@ build.py imports extras.py: social card images per guide (static/og/, committed;
 - Add a "Price check" line with the date and the cheapest place we found (maker or retailer), never invented discounts.
 - Link the matching tool and 1-2 related guides (keeps readers on the site, which matters for ads later).
 - Prefer topics with commissionable products (online sellers with affiliate programs listed above) over dealer-only products.
+- One ORIGINAL visual per guide, drawn in code from the guide's own sourced numbers (inline SVG in the markdown, or a PNG made with Pillow saved under static/img/<slug>-*.png): e.g. run-time or cost-over-5-years bars, a sizing diagram, a room/clearance diagram. Give it alt text and a one-line caption with the source. Never copy brand photos unless a program supplies them for affiliates.
+- Topic clusters: each hub gets one pillar guide plus narrow guides that link up to it; link new narrow guides to the pillar and the pillar back to them.
