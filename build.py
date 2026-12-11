@@ -145,7 +145,7 @@ def article_html(g):
 <div class="page-head" style="padding-bottom:0"><p class="crumbs">{crumbs}</p>
 <h1>{html.escape(g["title"])}</h1>
 <p style="margin:20px 0 0;font-size:18px;color:var(--muted)">{html.escape(g.get("description", ""))}</p></div>
-<div class="byline"><span><strong>By Raheel</strong> · Updated {updated}{mins}</span><a class="link-arrow" style="font-size:13px" href="/how-we-review/">How we review</a></div>
+<div class="byline"><span><strong>By <a href="/author-raheel/" style="color:inherit">Raheel</a></strong> · Updated {updated} · Prices and specs checked {updated}{mins}</span><a class="link-arrow" style="font-size:13px" href="/how-we-review/">How we review</a></div>
 <p class="note">We may earn a commission when you buy through links on this page, at no extra cost to you. It never decides what we recommend.</p>
 <div class="prose">{body}</div>
 </article>
@@ -159,7 +159,7 @@ def article_html(g):
 
 def article_schema(g):
     data = {"@context": "https://schema.org", "@type": "Article", "headline": g["title"],
-            "description": g.get("description", ""), "author": {"@type": "Person", "name": "Raheel"},
+            "description": g.get("description", ""), "author": {"@type": "Person", "name": "Raheel", "url": SITE + "/author-raheel/"},
             "publisher": {"@type": "Organization", "name": "Tee Room Journal", "url": SITE},
             "datePublished": g.get("date", ""), "dateModified": g.get("updated") or g.get("date", ""),
             "mainEntityOfPage": SITE + g["url"]}
