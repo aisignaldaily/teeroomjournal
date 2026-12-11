@@ -116,3 +116,18 @@ h1,h2,h3{line-height:1.15}
 .toc li{margin:0 0 6px}
 @media (min-width:900px){.layout aside .toc{position:sticky;top:24px}}
 .prose h2{scroll-margin-top:24px}
+
+/* Calculators 2026-12-11 */
+.calc{background:var(--card);border-radius:20px;padding:24px;margin:24px 0}
+.calc-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
+.calc label{display:block;font-size:14px;font-weight:600;color:var(--ink);margin-bottom:6px}
+.calc input,.calc select{width:100%;box-sizing:border-box;padding:10px 12px;border:1px solid var(--line);border-radius:10px;font:inherit;font-size:16px;background:#fff}
+.calc .hint{font-size:12.5px;color:var(--muted);margin-top:4px;line-height:1.4}
+.calc-out{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:12px;margin-top:20px}
+.calc-out div{background:#fff;border-radius:14px;padding:14px 16px}
+.calc-out b{display:block;font-size:26px;color:var(--ink);line-height:1.2}
+.calc-out span{font-size:13px;color:var(--muted)}
+.calc-note{font-size:14px;color:var(--muted);margin-top:14px}
+.tool-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px;margin:24px 0}
+.tool-cards a{display:block;background:var(--card);border-radius:18px;padding:20px;text-decoration:none;color:var(--ink)}
+.tool-cards a strong{display:block;font-size:18px;margin-bottom:6px}

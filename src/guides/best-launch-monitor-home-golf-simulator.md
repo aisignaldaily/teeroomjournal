@@ -158,6 +158,8 @@ Measure your ceiling with your driver, not a tape measure alone. Every seller ab
 - **Keep people out of the strike zone:** radar units sit on the floor behind you. Nobody should stand between the unit and the mat.
 - **Projector heat:** keep projector vents clear and mount it where a ball can't reach it.
 
+**Run your own numbers:** our [launch monitor 5-year cost calculator](/launch-monitor-cost-calculator/) adds each unit's yearly fees to its price, and the [simulator payback calculator](/simulator-payback-calculator/) compares a home setup with range and bay hire.
+
 ## FAQ
 
 ### What is the best launch monitor for a small room?

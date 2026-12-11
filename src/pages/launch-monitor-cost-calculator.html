@@ -1,0 +1,49 @@
+---
+title: Launch Monitor 5-Year Cost Calculator (with Subscriptions) | Tee Room Journal
+description: What does a launch monitor really cost over 3 or 5 years? Hardware plus subscription fees for Garmin R10, Rapsodo MLM2PRO, SkyTrak ST MAX, Square Golf, Mevo Gen 2 and more.
+---
+<div class="wrap narrow page-head">
+<p class="crumbs"><a href="/">Home</a> / <a href="/tools/">Calculators</a> / Launch monitor cost</p>
+<h1>What does a launch monitor really cost after subscriptions?</h1>
+<p style="margin:20px 0 0;font-size:18px;color:var(--muted)">The cheapest launch monitor to buy is not always the cheapest to own. Pick how many years you'll use it and the table adds each unit's yearly course-play fee to its price. Prices and fees were checked on December 10, 2026; see our <a href="/guides/best-launch-monitor-home-golf-simulator/">launch monitor guide</a> for every source.</p>
+</div>
+<div class="wrap narrow prose" style="padding-bottom:96px">
+<div class="calc">
+<div class="calc-grid">
+<div><label for="lm-years">Years of use</label><select id="lm-years"><option>1</option><option>2</option><option selected>3</option><option>4</option><option>5</option></select></div>
+<div><label><input type="checkbox" id="lm-gspro" style="width:auto;margin-right:8px">Add GSPro at $250 a year</label><div class="hint">Shop Indoor Golf's listed GSPro price. Uneekor units also need the $199 Pro plan for GSPro. Some other brands need a higher plan to connect; check before you buy.</div></div>
+<div><label for="lm-own-price">Your own option: price ($)</label><input id="lm-own-price" type="number" min="0" placeholder="e.g. 899"></div>
+<div><label for="lm-own-fee">Your own option: yearly fee ($)</label><input id="lm-own-fee" type="number" min="0" placeholder="e.g. 99.99"></div>
+</div>
+<div class="table-wrap" style="margin-top:20px"><table id="lm-table"><thead><tr><th>Launch monitor</th><th>Price</th><th>Yearly fee used</th><th id="lm-th">Total over 3 years</th></tr></thead><tbody></tbody></table></div>
+<p class="calc-note">Fees are the cheapest plan that unlocks course play in each brand's own app. Square Golf charges tokens per hole instead: 1,000 come with the unit and top-ups are extra, so heavy users will pay more than shown. Prices change often; check the retailer before buying.</p>
+</div>
+<h2>Which launch monitor is cheapest to own?</h2>
+<p>The table re-sorts as you change the years. Over 3 years without GSPro, Square Golf (about $700, plus any token top-ups) and the Garmin R10 (about $800) cost least. The Rapsodo MLM2PRO comes to about $1,150, the same as the FlightScope Mevo Gen 2, which has no yearly fee and pulls ahead the longer you keep it. Room size matters as much as price: the R10, MLM2PRO and Mevo sit behind the ball and need about 14 to 21 feet of depth, while Square Golf and the SkyTrak ST MAX sit beside it. Our <a href="/guides/best-launch-monitor-home-golf-simulator/">room-size table</a> shows what each needs.</p>
+<h2>Related</h2>
+<ul>
+<li><a href="/guides/garmin-r10-vs-rapsodo-mlm2pro/">Garmin R10 vs Rapsodo MLM2PRO</a></li>
+<li><a href="/simulator-payback-calculator/">Home simulator vs range and bay hire calculator</a></li>
+</ul>
+</div>
+<script>
+(function(){
+var units=[
+["Garmin Approach R10",499.99,99.99,false],["Rapsodo MLM2PRO",549.99,199.99,false],["Square Golf",699.99,0,false],
+["FlightScope Mevo Gen 2",1149,0,false],["SkyTrak ST MAX",1695,99.99,false],["Uneekor EYE MINI LITE",1699,0,true],
+["Foresight GC3",3999,199,false],["Garmin Approach R50",4499.99,99.99,false],["Uneekor EYE XO2",7999,0,true]];
+var $=function(i){return document.getElementById(i)};
+function money(x){return "$"+x.toLocaleString(undefined,{minimumFractionDigits:x%1?2:0,maximumFractionDigits:2})}
+function calc(){
+ var y=parseInt($("lm-years").value,10), g=$("lm-gspro").checked, rows=units.map(function(u){
+  var fee=u[2]+(g?250+(u[3]?199:0):0); return {n:u[0],p:u[1],f:fee,t:u[1]+fee*y}});
+ var op=parseFloat($("lm-own-price").value), of=parseFloat($("lm-own-fee").value)||0;
+ if(op>0){var f=of+(g?250:0);rows.push({n:"Your option",p:op,f:f,t:op+f*y,own:true})}
+ rows.sort(function(a,b){return a.t-b.t});
+ $("lm-th").textContent="Total over "+y+" year"+(y>1?"s":"");
+ $("lm-table").tBodies[0].innerHTML=rows.map(function(r,i){return "<tr"+(r.own?' style="font-weight:600"':"")+"><td>"+(i===0?"<strong>"+r.n+"</strong>":r.n)+"</td><td>"+money(r.p)+"</td><td>"+(r.f?money(r.f):"$0")+"</td><td><strong>"+money(Math.round(r.t*100)/100)+"</strong></td></tr>"}).join("");
+}
+["lm-years","lm-gspro","lm-own-price","lm-own-fee"].forEach(function(i){$(i).addEventListener("input",calc);$(i).addEventListener("change",calc)});
+calc();
+})();
+</script>

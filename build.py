@@ -151,6 +151,7 @@ def article_html(g):
 </article>
 <aside>{toc_html}<div class="side-box"><p class="eyebrow" style="font-size:12px">Explore</p>
 <p style="margin:0 0 8px"><a href="/{hub}/">More {HUB_NAMES.get(hub, "guides").lower()} guides</a></p>
+<p style="margin:0 0 8px"><a href="/tools/">Cost and payback calculators</a></p>
 <p style="margin:0 0 8px"><a href="/deals/">Current deals and codes</a></p>
 <p style="margin:0"><a href="/how-we-review/">How we review</a></p></div></aside>
 </div></div>"""
