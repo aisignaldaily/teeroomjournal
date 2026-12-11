@@ -50,6 +50,8 @@ def _wrap(draw, text, font, width):
 
 def og_image(slug, title, eyebrow, site_name, domain):
     """Return the site path of the card image, creating it if missing or stale."""
+    if slug != "default":
+        social_images(slug, title, eyebrow, site_name, domain)
     folder = ROOT / "static" / "og"
     index_f = folder / "index.json"
     index = json.loads(index_f.read_text()) if index_f.exists() else {}
@@ -92,6 +94,58 @@ def og_image(slug, title, eyebrow, site_name, domain):
     except Exception as e:  # keep building without a new image
         print(f"  og image skipped for {slug}: {e}")
     return f"/og/{slug}.png" if dest.exists() else ""
+
+
+def social_images(slug, title, eyebrow, site_name, domain):
+    """Vertical images for Pinterest (1000x1500, static/pins/) and Instagram (1080x1350, static/ig/), JPEG."""
+    for folder, (W, H) in (("pins", (1000, 1500)), ("ig", (1080, 1350))):
+        dest = ROOT / "static" / folder / f"{slug}.jpg"
+        meta = ROOT / "static" / folder / "index.json"
+        index = json.loads(meta.read_text()) if meta.exists() else {}
+        key = f"{title}|{eyebrow}"
+        if dest.exists() and index.get(slug) == key:
+            continue
+        try:
+            from PIL import Image, ImageDraw
+            v = css_vars()
+            accent, ink, muted = v.get("eucalyptus", "#4F6F68"), v.get("ink", "#1F2A2B"), v.get("muted", "#4A5452")
+            ground, dark = v.get("ground", "#F4F1EC"), v.get("eucalyptus-dark", v.get("eucalyptus", "#3E5D56"))
+            img = Image.new("RGB", (W, H), ground)
+            d = ImageDraw.Draw(img)
+            pad = 80
+            semi = _font(["Inter-SemiBold.otf", "Inter-Bold.otf"], 34)
+            small = _font(["Inter-SemiBold.otf", "Inter-Bold.otf"], 30)
+            if not semi:
+                raise RuntimeError("font missing")
+            d.rectangle([0, 0, W, 22], fill=accent)
+            band = 190
+            size = 112
+            while True:
+                f = _font(["Inter-Bold.otf"], size)
+                lines = _wrap(d, title, f, W - 2 * pad)
+                if len(lines) * size * 1.16 <= (H - band) * 0.62 or size <= 52:
+                    break
+                size -= 4
+            lines = lines[:8]
+            block = 60 + len(lines) * int(size * 1.16) + 175
+            y = max(90, (H - band - block) // 2)
+            d.text((pad, y), eyebrow.upper(), font=semi, fill=accent)
+            y += 70
+            for ln in lines:
+                d.text((pad, y), ln, font=f, fill=ink)
+                y += int(size * 1.16)
+            d.line([pad, y + 30, pad + 120, y + 30], fill=accent, width=6)
+            d.text((pad, y + 70), "Sourced prices and specs", font=small, fill=muted)
+            d.text((pad, y + 115), "Independent comparison", font=small, fill=muted)
+            d.rectangle([0, H - band, W, H], fill=dark)
+            d.text((pad, H - band + 52), site_name, font=semi, fill="#FFFFFF")
+            d.text((pad, H - band + 102), domain, font=small, fill="#FFFFFF")
+            dest.parent.mkdir(parents=True, exist_ok=True)
+            img.save(dest, "JPEG", quality=88)
+            index[slug] = key
+            meta.write_text(json.dumps(index, indent=1, sort_keys=True))
+        except Exception as e:
+            print(f"  {folder} image skipped for {slug}: {e}")
 
 
 def related(g, guides, hub_names, n=3):
