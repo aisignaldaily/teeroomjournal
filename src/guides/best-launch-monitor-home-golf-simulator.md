@@ -90,7 +90,7 @@ The catch is space. Shop Indoor Golf lists a room of about 9 feet high, 13 feet 
 
 The ST MAX is the long-standing short-room choice, at $1,695 on sale (Shop Indoor Golf lists $2,995 regular). It sits beside the ball, so PlayBetter lists the room at just 9 × 10 × 10 feet. SkyTrak's own hitting-bay page is more generous: a 9-foot minimum ceiling with 10 feet recommended, 10 to 15 feet wide, and 12 to 15 feet deep.
 
-The yearly plans run from Essential at $99.99 up to Core: Foresight at $299.99, Core: Trackman at $349.99 and Elite at $599.99. Choose a plan based on the software you'll actually use.
+The yearly plans run from Essential at $99.99 up to Core: Foresight at $299.99, Core: Trackman at $349.99 and Elite at $599.99. Choose a plan based on the software you'll actually use. Deciding between a used SkyTrak+, a refurbished ST MAX and the new ST PRO? See our [SkyTrak vs SkyTrak+ vs ST MAX comparison](/guides/skytrak-vs-skytrak-plus-vs-st-max/).
 
 - **Good for:** rooms of 10 to 15 feet deep, and golfers who want a well-known ecosystem with lots of package options.
 - **Skip it if:** you hate yearly fees, or left- and right-handed golfers share the bay. You have to move the unit to switch.
