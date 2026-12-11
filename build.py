@@ -18,12 +18,15 @@ import html
 import re, json, re, shutil, datetime
 from pathlib import Path
 import markdown
+import extras
 
 ROOT = Path(__file__).parent
 OUT = ROOT / "public"
 SITE = "https://teeroomjournal.com"
 GA_ID = (ROOT / "ga_id.txt").read_text().strip() if (ROOT / "ga_id.txt").exists() else ""
 TEMPLATE = (ROOT / "templates" / "base.html").read_text().replace("{{ga_id}}", GA_ID)
+GUIDES = []
+SITE_NAME = "Tee Room Journal"
 HUB_NAMES = {"launch-monitors": "Launch monitors", "simulators": "Simulator packages", "room-setup": "Room and garage setup", "software": "Software and courses"}
 
 
@@ -87,12 +90,12 @@ def fill_placeholders(body, guides):
     return re.sub(r"\{\{(guides|latest):([\w-]+)\}\}", rep, body)
 
 
-def render(title, description, url_path, content, og_type="website", schema=""):
+def render(title, description, url_path, content, og_type="website", schema="", image="/og/default.png"):
     page = TEMPLATE
     for k, v in {
         "{{title}}": html.escape(title), "{{description}}": html.escape(description),
         "{{canonical}}": SITE + url_path, "{{og_type}}": og_type, "{{schema}}": schema,
-        "{{year}}": str(datetime.date.today().year), "{{content}}": content,
+        "{{year}}": str(datetime.date.today().year), "{{content}}": content, "{{og_image}}": SITE + image,
     }.items():
         page = page.replace(k, v)
     return page
@@ -148,6 +151,7 @@ def article_html(g):
 <div class="byline"><span><strong>By <a href="/author-raheel/" style="color:inherit">Raheel</a></strong> · Updated {updated} · Prices and specs checked {updated}{mins}</span><a class="link-arrow" style="font-size:13px" href="/how-we-review/">How we review</a></div>
 <p class="note">We may earn a commission when you buy through links on this page, at no extra cost to you. It never decides what we recommend.</p>
 <div class="prose">{body}</div>
+{extras.related(g, GUIDES, HUB_NAMES)}
 </article>
 <aside>{toc_html}<div class="side-box"><p class="eyebrow" style="font-size:12px">Explore</p>
 <p style="margin:0 0 8px"><a href="/{hub}/">More {HUB_NAMES.get(hub, "guides").lower()} guides</a></p>
@@ -162,7 +166,7 @@ def article_schema(g):
             "description": g.get("description", ""), "author": {"@type": "Person", "name": "Raheel", "url": SITE + "/author-raheel/"},
             "publisher": {"@type": "Organization", "name": "Tee Room Journal", "url": SITE},
             "datePublished": g.get("date", ""), "dateModified": g.get("updated") or g.get("date", ""),
-            "mainEntityOfPage": SITE + g["url"]}
+            "mainEntityOfPage": SITE + g["url"], "image": SITE + g.get("og", "/og/default.png")}
     hub = g.get("hub", "")
     blocks = [data, {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
         {"@type": "ListItem", "position": 1, "name": "Home", "item": SITE + "/"},
@@ -180,24 +184,37 @@ def main():
         shutil.rmtree(OUT)
     shutil.copytree(ROOT / "static", OUT)
     guides = load_guides()
+    GUIDES[:] = guides
+    domain = SITE.split('//')[1]
+    for g in guides:
+        g['og'] = extras.og_image(g['slug'], g['title'], HUB_NAMES.get(g.get('hub', ''), g.get('type', 'Guide')), SITE_NAME, domain) or '/og/default.png'
+    home_meta = parse(ROOT / 'src' / 'pages' / 'index.html')[0]
+    extras.og_image('default', home_meta.get('title', SITE_NAME), 'Independent buying guides', SITE_NAME, domain)
+    shutil.copytree(ROOT / 'static', OUT, dirs_exist_ok=True)
+    entries, page_list = [], []
     urls = []
     for p in sorted((ROOT / "src" / "pages").glob("*.html")):
         meta, body = parse(p)
         slug = p.stem
         url = "/" if slug == "index" else ("/404.html" if slug == "404" else f"/{slug}/")
         content = fill_placeholders(body, guides)
-        write(url, render(meta.get("title", "Tee Room Journal"), meta.get("description", ""), url, content))
+        write(url, render(meta.get("title", "Tee Room Journal"), meta.get("description", ""), url, content,
+              schema=extras.site_schema(SITE, SITE_NAME, meta.get('description', '')) if slug == 'index' else (extras.person_schema(SITE, SITE_NAME) if slug == 'author-raheel' else '')))
+        if slug != '404':
+            entries.append((url, extras.git_date(p)))
+            if slug not in ('index', 'privacy', 'contact', 'affiliate-disclosure'):
+                page_list.append((url, meta.get('title', slug), meta.get('description', '')))
         if slug != "404":
             urls.append(url)
     for g in guides:
         write(g["url"], render(f'{g["title"]} | Tee Room Journal', g.get("description", ""), g["url"],
-                               article_html(g), "article", article_schema(g)))
+                               article_html(g), "article", article_schema(g), g["og"]))
+        entries.append((g["url"], g.get("updated") or g.get("date", "")))
         urls.append(g["url"])
-    today = datetime.date.today().isoformat()
-    sm = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
-    sm += [f"<url><loc>{SITE}{u}</loc><lastmod>{today}</lastmod></url>" for u in urls]
-    sm.append("</urlset>")
-    (OUT / "sitemap.xml").write_text("\n".join(sm))
+    extras.write_sitemap(OUT, SITE, entries)
+    desc = home_meta.get('description', '')
+    extras.write_rss(OUT, SITE, SITE_NAME, desc, guides)
+    extras.write_llms(OUT, SITE, SITE_NAME, desc, guides, page_list, HUB_NAMES)
     print(f"Built {len(urls)} pages ({len(guides)} guides) into public/")
 
 

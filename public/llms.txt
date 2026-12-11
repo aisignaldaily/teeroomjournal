@@ -1,0 +1,27 @@
+# Tee Room Journal
+
+> Independent guides to home golf simulators and launch monitors. Compare room size, true cost, software subscriptions and accuracy before you buy.
+
+Independent buying guides by Raheel, researched from maker specifications, prices checked on the date shown, and owner feedback. Products are not tested in person unless a guide says so. Every guide links its sources.
+
+## Launch monitors
+- [SkyTrak vs SkyTrak+ vs ST MAX (and the New ST PRO): Which SkyTrak Should You Buy?](https://teeroomjournal.com/guides/skytrak-vs-skytrak-plus-vs-st-max/): SkyTrak vs SkyTrak+ vs ST MAX vs the new ST PRO: what changed, which are discontinued, room needs, yearly plans and true 3-year cost, checked December 11, 2026.
+- [Best Launch Monitor for a Home Golf Simulator (Picked by Room Size, Not Hype)](https://teeroomjournal.com/guides/best-launch-monitor-home-golf-simulator/): Best launch monitor for a home golf simulator, by room size: 9 units compared on placement, room needs, yearly fees and 3-year cost. Prices checked Dec 2026.
+- [Garmin R10 vs Rapsodo MLM2PRO: Which Is Better for a Home Golf Simulator?](https://teeroomjournal.com/guides/garmin-r10-vs-rapsodo-mlm2pro/): Garmin R10 vs Rapsodo MLM2PRO (and the new MLM2XPRO): prices, space needs, measured vs estimated spin, yearly fees and true 3-year cost, checked December 2026.
+
+## Room and garage setup
+- [Best Indoor Putting Green With Adjustable Slope: 11 Greens Compared](https://teeroomjournal.com/guides/best-indoor-putting-green-adjustable-slope/): Indoor putting greens with adjustable slope and break, compared: how each makes break, size, stated stimp, price per square foot and weight. Checked Dec 2026.
+
+## Tools and site pages
+- [About us | Tee Room Journal](https://teeroomjournal.com/about/): Who runs Tee Room Journal, why we started it, and how we keep our recommendations independent.
+- [About Raheel, who runs Tee Room Journal](https://teeroomjournal.com/author-raheel/): Raheel runs Tee Room Journal, an independent site about home golf simulators, launch monitors, room setup and putting greens. How the guides are researched, what has and hasn't been tried in person, and how to get in touch.
+- [Deals | Tee Room Journal](https://teeroomjournal.com/deals/): Reader codes for launch monitors, golf simulator packages and accessories, listed only when a brand provides one. None are live yet.
+- [All guides | Tee Room Journal](https://teeroomjournal.com/guides/): Every Tee Room Journal buying guide, comparison and how-to for home golf simulators, launch monitors, room setup and simulator software.
+- [How we review | Tee Room Journal](https://teeroomjournal.com/how-we-review/): The method behind every Tee Room Journal guide: specs, true multi-year costs, room requirements, owner feedback and clear labels for what was tried in person.
+- [Launch Monitor 5-Year Cost Calculator (with Subscriptions) | Tee Room Journal](https://teeroomjournal.com/launch-monitor-cost-calculator/): What does a launch monitor really cost over 3 or 5 years? Hardware plus subscription fees for Garmin R10, Rapsodo MLM2PRO, SkyTrak ST MAX, Square Golf, Mevo Gen 2 and more.
+- [Launch monitors: buying guides and comparisons | Tee Room Journal](https://teeroomjournal.com/launch-monitors/): Radar and camera launch monitors compared by accuracy, the data they measure, the space they need indoors, and what software and subscriptions cost each ye
+- [Golf simulator room and garage setup guides | Tee Room Journal](https://teeroomjournal.com/room-setup/): How much room a home golf simulator needs, plus flooring, projectors, lighting, safety space and indoor or backyard putting greens.
+- [Home Golf Simulator vs Range and Bay Hire Payback Calculator | Tee Room Journal](https://teeroomjournal.com/simulator-payback-calculator/): Does a home golf simulator pay for itself? Compare setup cost and software fees with what you spend on range buckets or indoor bay hire.
+- [Golf simulator packages: buying guides and comparisons | Tee Room Journal](https://teeroomjournal.com/simulators/): Complete home golf simulator bundles compared by total price, what is included (screen, enclosure, mat, projector, software) and the room they need.
+- [Golf simulator software and subscriptions compared | Tee Room Journal](https://teeroomjournal.com/software/): Golf simulator software compared by courses, practice features, device support and yearly cost, so you know the true price of playing at home.
+- [Calculators: Launch Monitor Cost and Simulator Payback | Tee Room Journal](https://teeroomjournal.com/tools/): Free calculators for home golf: the true multi-year cost of launch monitors with subscriptions, and whether a home simulator pays for itself.
