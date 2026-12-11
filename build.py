@@ -14,7 +14,8 @@ Guides: title, description, hub (launch-monitors|simulators|room-setup|software)
 Placeholders usable in page bodies: {{guides:<hub>}} (cards for that hub, or "all"), {{latest:N}}.
 Run: python3 build.py
 """
-import html, json, re, shutil, datetime
+import html
+import re, json, re, shutil, datetime
 from pathlib import Path
 import markdown
 
@@ -106,9 +107,37 @@ def write(url_path, text):
     dest.write_text(text)
 
 
+def guide_extras(g):
+    """Render a guide body and return (html, on-this-page box, FAQ pairs)."""
+    md = markdown.Markdown(extensions=["tables", "toc", "attr_list"])
+    body = md.convert(g["body"])
+    body = body.replace("<table>", '<div class="table-wrap"><table>').replace("</table>", "</table></div>")
+    h2s = [t for t in md.toc_tokens if t.get("level") == 2] if md.toc_tokens and md.toc_tokens[0].get("level") == 2 \
+        else [c for t in md.toc_tokens for c in t.get("children", []) if c.get("level") == 2]
+    toc_html = ""
+    if len(h2s) >= 3:
+        items = "".join(f'<li><a href="#{t["id"]}">{html.escape(html.unescape(t["name"]))}</a></li>' for t in h2s)
+        toc_html = f'<div class="side-box toc"><p class="eyebrow" style="font-size:12px">On this page</p><ol>{items}</ol></div>'
+    faq = []
+    m = re.search(r'<h2[^>]*>\s*(?:FAQ|Frequently asked questions)[^<]*</h2>(.*?)(?=<h2|\Z)', body, re.S | re.I)
+    if m:
+        for q, a in re.findall(r'<h3[^>]*>(.*?)</h3>(.*?)(?=<h3|\Z)', m.group(1), re.S):
+            q_txt = html.unescape(re.sub(r"<[^>]+>", "", q)).strip()
+            a_txt = re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", a))).strip()
+            if q_txt and a_txt:
+                faq.append((q_txt, a_txt))
+        if not faq:  # bold-question FAQ: <p><strong>Q?</strong> answer</p>
+            for q, a in re.findall(r'<p><strong>(.*?)</strong>(.*?)</p>', m.group(1), re.S):
+                q_txt = html.unescape(re.sub(r"<[^>]+>", "", q)).strip()
+                a_txt = re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", a))).strip()
+                if q_txt.endswith("?") and a_txt:
+                    faq.append((q_txt, a_txt))
+    return body, toc_html, faq
+
+
 def article_html(g):
     hub = g.get("hub", "")
-    body = markdown.markdown(g["body"], extensions=["tables", "toc", "attr_list"])
+    body, toc_html, _faq = guide_extras(g)
     updated = nice_date(g.get("updated") or g.get("date", ""))
     crumbs = f'<a href="/">Home</a> / <a href="/{hub}/">{HUB_NAMES.get(hub, "Guides")}</a> / {html.escape(g["title"])}'
     mins = f' · {g["minutes"]} min read' if g.get("minutes") else ""
@@ -120,7 +149,7 @@ def article_html(g):
 <p class="note">We may earn a commission when you buy through links on this page, at no extra cost to you. It never decides what we recommend.</p>
 <div class="prose">{body}</div>
 </article>
-<aside><div class="side-box"><p class="eyebrow" style="font-size:12px">Explore</p>
+<aside>{toc_html}<div class="side-box"><p class="eyebrow" style="font-size:12px">Explore</p>
 <p style="margin:0 0 8px"><a href="/{hub}/">More {HUB_NAMES.get(hub, "guides").lower()} guides</a></p>
 <p style="margin:0 0 8px"><a href="/deals/">Current deals and codes</a></p>
 <p style="margin:0"><a href="/how-we-review/">How we review</a></p></div></aside>
@@ -133,7 +162,16 @@ def article_schema(g):
             "publisher": {"@type": "Organization", "name": "Tee Room Journal", "url": SITE},
             "datePublished": g.get("date", ""), "dateModified": g.get("updated") or g.get("date", ""),
             "mainEntityOfPage": SITE + g["url"]}
-    return f'<script type="application/ld+json">{json.dumps(data)}</script>'
+    hub = g.get("hub", "")
+    blocks = [data, {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
+        {"@type": "ListItem", "position": 1, "name": "Home", "item": SITE + "/"},
+        {"@type": "ListItem", "position": 2, "name": HUB_NAMES.get(hub, "Guides"), "item": f"{SITE}/{hub}/"},
+        {"@type": "ListItem", "position": 3, "name": g["title"], "item": SITE + g["url"]}]}]
+    faq = guide_extras(g)[2]
+    if faq:
+        blocks.append({"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
+            {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in faq]})
+    return "".join(f'<script type="application/ld+json">{json.dumps(b)}</script>' for b in blocks)
 
 
 def main():
