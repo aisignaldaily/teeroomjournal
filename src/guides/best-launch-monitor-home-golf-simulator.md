@@ -55,7 +55,7 @@ Notes:
 - "Course-play fee" is the cheapest plan that unlocks simulated courses or third-party software in the brand's own ecosystem. GSPro and E6 Connect charge their own fees on top. Shop Indoor Golf lists GSPro at $250 a year.
 - The Bushnell Launch Pro is listed as end-of-life at Shop Indoor Golf, which points buyers to the Foresight GC3, so we left it out.
 - The SkyTrak+ has been discontinued. SkyTrak's current models are the ST PRO and ST MAX.
-- For a full room-size breakdown, see our [room setup hub](/room-setup/).
+- For a full room-size breakdown (ceiling, width and depth from nine sources), see [how much space you need for a golf simulator](/guides/how-much-space-for-golf-simulator/).
 
 ## Rapsodo MLM2PRO and Garmin R10: best if you have depth and a small budget
 

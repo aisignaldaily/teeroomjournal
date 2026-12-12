@@ -47,7 +47,7 @@ Both need about 14 to 15 feet of depth from the unit to the screen as an absolut
 
 Neither brand gives a ceiling height. PlayBetter's space guides recommend a 9-foot ceiling and a 10-foot-wide room for both, with 13 feet of ball flight (about 21 to 21.5 feet total depth) for best results. Owners in Garmin's forum and the MyGolfSpy forum often say 8 feet of flight is too short for the R10 and report better numbers at 10 to 15 feet. Their next most common tip is covering hard walls and metal objects to cut radar echo.
 
-If your room is short on depth, look at a side-of-ball unit instead (Square Golf, SkyTrak ST MAX, Uneekor EYE MINI LITE, Garmin R50). Our [SkyTrak vs SkyTrak+ vs ST MAX guide](/guides/skytrak-vs-skytrak-plus-vs-st-max/) compares the side-of-ball options and their yearly plans. Our [room setup hub](/room-setup/) covers ceiling height and width in more detail.
+If your room is short on depth, look at a side-of-ball unit instead (Square Golf, SkyTrak ST MAX, Uneekor EYE MINI LITE, Garmin R50). Our [SkyTrak vs SkyTrak+ vs ST MAX guide](/guides/skytrak-vs-skytrak-plus-vs-st-max/) compares the side-of-ball options and their yearly plans. Our guide to [how much space you need for a golf simulator](/guides/how-much-space-for-golf-simulator/) compares ceiling, width and depth from nine brands and retailers.
 
 ## How do budget launch monitors compare? (Our cross-brand table)
 

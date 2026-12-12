@@ -10,3 +10,7 @@ Use these as priority topics and as columns in comparison tables. Summarize owne
    - Guide: "How much room do I need for MY launch monitor?" by type.
 3. App slowness and connection drop-outs mid-session (Garmin forum, Reddit summaries).
    - "Good for / Skip it if" lines on software, with links to owner threads.
+
+## Topic log
+- 2026-12-11 (launch boost run): published "How Much Space Do You Need for a Golf Simulator? Ceiling, Width and Depth by Launch Monitor" (/guides/how-much-space-for-golf-simulator/), the room-setup pillar. Phrasing from the 2026-12-07 two-engine autocomplete list ("how much space for golf simulator" ★, "golf simulator ceiling height minimum"). Live autocomplete and Semrush were unavailable this run (suggest endpoints blocked from the cloud, Semrush out of API units).
+- Runner-ups for next runs: "best launch monitor without subscription", "best golf simulator for garage" ★, "best launch monitor under 1000" ★, "golf simulator projector (under $1000)" ★, "best golf simulator hitting mat" ★, "is a golf simulator worth it".
