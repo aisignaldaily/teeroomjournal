@@ -8,7 +8,7 @@ updated: 2026-12-08
 minutes: 11
 ---
 
-**Short answer:** for an indoor simulator, the Rapsodo MLM2PRO is usually the better pick, because its cameras measure spin and launch data that the radar-only Garmin R10 has to estimate in a short hitting bay. The Garmin R10 is the cheaper one to own: about $800 over three years with its $99.99-a-year membership, against about $1,150 for the MLM2PRO with its $199.99-a-year Core plan. Both need roughly 14 to 15 feet of room depth, and if you mostly practise outdoors or want the lowest yearly fee, the R10 is the sensible choice.
+For an indoor simulator, the Rapsodo MLM2PRO is usually the better pick, because its cameras measure spin and launch data that the radar-only Garmin R10 has to estimate in a short hitting bay. The Garmin R10 is the cheaper one to own: about $800 over three years with its $99.99-a-year membership, against about $1,150 for the MLM2PRO with its $199.99-a-year Core plan. Both need roughly 14 to 15 feet of room depth, and if you mostly practise outdoors or want the lowest yearly fee, the R10 is the sensible choice.
 
 Researched from specs, prices and owner feedback; we have not tested either unit ourselves. Prices were checked on December 8, 2026 and change often, especially around holiday sales.
 
@@ -17,9 +17,9 @@ Researched from specs, prices and owner feedback; we have not tested either unit
 The quick answer depends on where you hit and how much you want to pay each year.
 
 - **Best for an indoor simulator on a budget: Rapsodo MLM2PRO** ($549.99 at Shop Indoor Golf and PlayBetter, down from $699.99). Two cameras plus radar, and Rapsodo says it measures spin with its RPT balls.
-- **Lowest 3-year cost: Garmin R10** ($499.99 at Rain or Shine Golf and PlayBetter). Small, runs on battery, and its membership costs half as much as Rapsodo's.
-- **If you want Rapsodo with putting: Rapsodo MLM2XPRO** ($899.99, launched October 2026). Same 15 metrics as the MLM2PRO, adds putting in Rapsodo's own courses and an on-device status screen.
-- **If you hate subscriptions: FlightScope Mevo Gen 2** or **Square Golf**. More on both in the table below.
+- Lowest 3-year cost: Garmin R10 ($499.99 at Rain or Shine Golf and PlayBetter). Small, runs on battery, and its membership costs half as much as Rapsodo's.
+- If you want Rapsodo with putting: Rapsodo MLM2XPRO ($899.99, launched October 2026). Same 15 metrics as the MLM2PRO, adds putting in Rapsodo's own courses and an on-device status screen.
+- If you hate subscriptions: FlightScope Mevo Gen 2 or Square Golf. More on both in the table below.
 
 ## What's the difference between the Garmin R10 and Rapsodo MLM2PRO?
 
@@ -74,10 +74,10 @@ The R10 is the lowest-cost way into home sim golf that still has full course pla
 
 **Accuracy, as the brand states it:** Garmin says Titleist Pro V1 RCT balls give "up to a 30 times more accurate reading of spin rate" and "up to a 50-percent increase in carry distance accuracy" compared with standard balls (Garmin press release, September 2022). Garmin does not publish a tolerance for the R10 itself.
 
-**Owner feedback pattern:** owners in the MyGolfSpy and Garmin forums often describe irons as close and driver carry as short indoors, sometimes 10 to 15 yards. They tie it to short flight distance, echo, and non-RCT balls.
+Owner feedback pattern: owners in the MyGolfSpy and Garmin forums often describe irons as close and driver carry as short indoors, sometimes 10 to 15 yards. They tie it to short flight distance, echo, and non-RCT balls.
 
-- **Good for:** golfers who split time between the range and home, anyone with 15+ feet of depth and patience to tune the setup, and buyers who want the lowest yearly fee.
-- **Skip it if:** your bay has under 10 feet of ball flight, or you want measured spin for fitting-style data. The MLM2PRO or a side-of-ball camera unit is a better fit.
+- Good for: golfers who split time between the range and home, anyone with 15+ feet of depth and patience to tune the setup, and buyers who want the lowest yearly fee.
+- Skip it if: your bay has under 10 feet of ball flight, or you want measured spin for fitting-style data. The MLM2PRO or a side-of-ball camera unit is a better fit.
 
 ## Rapsodo MLM2PRO: who it suits
 
@@ -85,10 +85,10 @@ The MLM2PRO is the better indoor value at its current $549.99 price, as long as 
 
 **Accuracy, as the brand states it:** Rapsodo says spin read from its RPT balls is "within 1% of the accuracy of high-priced launch monitors." Spin needs an RPT ball, and Rapsodo says foam or plastic balls won't register data. Rapsodo has not discontinued the MLM2PRO and says it will keep shipping firmware and app updates.
 
-**What changed in 2026:** Rapsodo stopped selling lifetime memberships on October 14, 2026, and moved to Core ($199.99) and Studios ($399.99) yearly plans. Its memberships page doesn't mention a free trial with MLM2PRO purchases, so check before you buy.
+What changed in 2026: Rapsodo stopped selling lifetime memberships on October 14, 2026, and moved to Core ($199.99) and Studios ($399.99) yearly plans. Its memberships page doesn't mention a free trial with MLM2PRO purchases, so check before you buy.
 
-- **Good for:** garage and spare-room simulators where flight distance is short, golfers who want the swing video from the built-in cameras, and anyone who uses GSPro (plan on GSPro's own fee too).
-- **Skip it if:** you hate subscriptions (the free tier has no courses), or you want putting inside the sim. That is the MLM2XPRO's main upgrade.
+- Good for: garage and spare-room simulators where flight distance is short, golfers who want the swing video from the built-in cameras, and anyone who uses GSPro (plan on GSPro's own fee too).
+- Skip it if: you hate subscriptions (the free tier has no courses), or you want putting inside the sim. That is the MLM2XPRO's main upgrade.
 
 ## Should you buy the new MLM2XPRO instead?
 
@@ -116,11 +116,11 @@ Add the rest of the bay. Shop Indoor Golf's cheapest packages with an enclosure 
 Leave enough ceiling for your longest club. Neither Garmin nor Rapsodo states a minimum, but retailers commonly recommend 9 feet. Swing your driver slowly in the room before you buy anything.
 
 - **Side clearance:** PlayBetter recommends about 10 feet of width. Add 1 to 2 feet if left- and right-handed golfers share the bay.
-- **Bounce-back:** Garmin's manual recommends free space behind the net or screen and padding on frames to reduce ricochet. An 8-foot ball flight sends mis-hits back fast; more distance and a quality impact screen help.
-- **Keep the unit out of the strike zone:** both sit on the floor behind you, so make sure no one walks between the monitor and the mat while you swing.
-- **Projector heat:** if you add a projector, keep its vents clear and mount it where a mis-hit can't reach it.
+- Bounce-back: Garmin's manual recommends free space behind the net or screen and padding on frames to reduce ricochet. An 8-foot ball flight sends mis-hits back fast; more distance and a quality impact screen help.
+- Keep the unit out of the strike zone: both sit on the floor behind you, so make sure no one walks between the monitor and the mat while you swing.
+- Projector heat: if you add a projector, keep its vents clear and mount it where a mis-hit can't reach it.
 
-**Run your own numbers:** the [launch monitor 5-year cost calculator](/launch-monitor-cost-calculator/) shows the R10 and MLM2PRO against seven other units over 1 to 5 years.
+Run your own numbers: the [launch monitor 5-year cost calculator](/launch-monitor-cost-calculator/) shows the R10 and MLM2PRO against seven other units over 1 to 5 years.
 
 ## FAQ
 

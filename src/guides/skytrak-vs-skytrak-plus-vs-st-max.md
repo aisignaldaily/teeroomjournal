@@ -8,7 +8,7 @@ updated: 2026-12-11
 minutes: 11
 ---
 
-**Short answer:** in December 2026 the SkyTrak you can buy new is the **ST MAX** ($1,695 on sale, $1,195 certified refurbished) or the new **ST PRO** ($4,995). The SkyTrak+ is discontinued, and SkyTrak's own page now says it is "no longer available". The original SkyTrak is only sold used. The ST MAX is essentially a SkyTrak+ with a second USB-C port and a speed-training mode, so a used SkyTrak+ at a fair price gives you nearly the same readings. Budget $300 to $1,800 on top of the hardware for three years of SkyTrak's yearly plans if you want more than the basic driving range.
+In December 2026 the SkyTrak you can buy new is the **ST MAX** ($1,695 on sale, $1,195 certified refurbished) or the new ST PRO ($4,995). The SkyTrak+ is discontinued, and SkyTrak's own page now says it is "no longer available". The original SkyTrak is only sold used. The ST MAX is essentially a SkyTrak+ with a second USB-C port and a speed-training mode, so a used SkyTrak+ at a fair price gives you nearly the same readings. Budget $300 to $1,800 on top of the hardware for three years of SkyTrak's yearly plans if you want more than the basic driving range.
 
 Researched from specs, prices and owner feedback; we have not tested any SkyTrak unit ourselves. Prices were checked on December 11, 2026 and move often around the holidays.
 
@@ -17,10 +17,10 @@ Researched from specs, prices and owner feedback; we have not tested any SkyTrak
 For most home simulators, the ST MAX is the SkyTrak to buy, and the refurbished one is the best value.
 
 - **Best for most home bays: SkyTrak ST MAX** ($1,695 at [Shop Indoor Golf](https://shopindoorgolf.com/pages/compare-skytrak-packages) and [PlayBetter](https://www.playbetter.com/products/skytrak-st-max-golf-launch-monitor-simulator), down from $2,995). Camera plus dual radar, beside the ball, 15 ball and club metrics.
-- **Best value: ST MAX certified pre-owned** ($1,195 at [PlayBetter](https://www.playbetter.com/products/skytrak-st-max-certified-refurbished)). Refurbished by SkyTrak, with a 90-day SkyTrak warranty and a 60-day PlayBetter return window. Stock is limited.
-- **If you already own a SkyTrak+: keep it.** Shop Indoor Golf's ST MAX review says the ball-flight engine, club data and camera-radar system are unchanged. The only new feature is speed training.
-- **If you want SkyTrak's best data and a built-in screen: ST PRO** ($4,995, on sale since November 23, 2026). Three cameras plus radar, 20+ data points, a 5.5-inch touchscreen.
-- **Skip the original SkyTrak** unless it is very cheap. It is camera-only and gives no club data.
+- Best value: ST MAX certified pre-owned ($1,195 at [PlayBetter](https://www.playbetter.com/products/skytrak-st-max-certified-refurbished)). Refurbished by SkyTrak, with a 90-day SkyTrak warranty and a 60-day PlayBetter return window. Stock is limited.
+- If you already own a SkyTrak+: keep it. Shop Indoor Golf's ST MAX review says the ball-flight engine, club data and camera-radar system are unchanged. The only new feature is speed training.
+- If you want SkyTrak's best data and a built-in screen: ST PRO ($4,995, on sale since November 23, 2026). Three cameras plus radar, 20+ data points, a 5.5-inch touchscreen.
+- Skip the original SkyTrak unless it is very cheap. It is camera-only and gives no club data.
 
 ## What's the difference between SkyTrak, SkyTrak+ and ST MAX?
 
@@ -97,23 +97,23 @@ The difference is mostly about whether you count a screen enclosure and a comfor
 
 ### SkyTrak ST MAX
 - **Good for:** short rooms of 10 to 15 feet deep, first simulators under $2,500 all-in, and golfers who like SkyTrak's packaged ecosystem.
-- **Skip it if:** you mainly want GSPro with official support, or left- and right-handed golfers share the bay.
+- Skip it if: you mainly want GSPro with official support, or left- and right-handed golfers share the bay.
 
 ### ST MAX certified refurbished
-- **Good for:** the same unit for $500 less, if a 90-day warranty is enough for you.
-- **Skip it if:** you want a full new-unit warranty. The refurbished warranty is 90 days.
+- Good for: the same unit for $500 less, if a 90-day warranty is enough for you.
+- Skip it if: you want a full new-unit warranty. The refurbished warranty is 90 days.
 
 ### SkyTrak+ (used)
-- **Good for:** buyers who find one well under $1,200 and don't care about speed training.
-- **Skip it if:** the price is close to a refurbished ST MAX. Check that SkyTrak lets you transfer any membership, since a plan is tied to an account.
+- Good for: buyers who find one well under $1,200 and don't care about speed training.
+- Skip it if: the price is close to a refurbished ST MAX. Check that SkyTrak lets you transfer any membership, since a plan is tied to an account.
 
 ### Original SkyTrak (used)
-- **Good for:** ball-flight practice on a very tight budget.
-- **Skip it if:** you want club path or face angle. It reports ball data only.
+- Good for: ball-flight practice on a very tight budget.
+- Skip it if: you want club path or face angle. It reports ball data only.
 
 ### ST PRO
-- **Good for:** golfers who want a standalone screen, more club data and Ethernet, and who are comparing it with the Garmin R50 or Foresight units.
-- **Skip it if:** you want independent accuracy data first. None was published when we checked, and the ST PRO had been on sale for less than three weeks.
+- Good for: golfers who want a standalone screen, more club data and Ethernet, and who are comparing it with the Garmin R50 or Foresight units.
+- Skip it if: you want independent accuracy data first. None was published when we checked, and the ST PRO had been on sale for less than three weeks.
 
 ## What does a SkyTrak cost over 3 years?
 
@@ -137,10 +137,10 @@ The plain takeaway: if you only want a driving range and gapping numbers, the fr
 A side-of-ball unit saves depth, but it doesn't change ceiling and side clearance.
 
 - **Ceiling:** SkyTrak's ST MAX user guide asks for 10 feet of clear height and notes that a safe height depends on your height and club length. Swing your driver slowly in the room before you buy.
-- **The unit is a target:** the user guide warns not to hit the unit with a club or ball. Place the ball on the unit's laser dot as the guide says, and consider a protective case (PlayBetter offers one for $99) if beginners share the bay.
-- **Side protection and bounce-back:** use a proper net or an enclosure with side netting. A shot off the toe from a side-of-ball setup goes toward the walls, not the screen. Leave a real gap between the ball and the screen to cut bounce-back, and use an impact screen made for golf.
-- **Level and lighting:** set the unit level with the hitting surface, as the guide says. A unit sitting too high or low misreads shots, and frustrated golfers tend to stand closer to fiddle with it mid-session.
-- **Projector heat:** if you add a projector, give it ventilation and keep it out of the ball's flight path.
+- The unit is a target: the user guide warns not to hit the unit with a club or ball. Place the ball on the unit's laser dot as the guide says, and consider a protective case (PlayBetter offers one for $99) if beginners share the bay.
+- Side protection and bounce-back: use a proper net or an enclosure with side netting. A shot off the toe from a side-of-ball setup goes toward the walls, not the screen. Leave a real gap between the ball and the screen to cut bounce-back, and use an impact screen made for golf.
+- Level and lighting: set the unit level with the hitting surface, as the guide says. A unit sitting too high or low misreads shots, and frustrated golfers tend to stand closer to fiddle with it mid-session.
+- Projector heat: if you add a projector, give it ventilation and keep it out of the ball's flight path.
 
 ## FAQ
 

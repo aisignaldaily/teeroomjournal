@@ -8,7 +8,7 @@ updated: 2026-12-11
 minutes: 11
 ---
 
-**Short answer:** most home golf simulators need a room about **9 to 10 feet high, 10 to 15 feet wide and 15 to 20 feet deep**. Brands and retailers disagree at the edges. SkyTrak lists a 12-foot-deep room as its minimum, Carl's Place says 15 feet, and Trackman uses 18 feet as its general guide. Your launch monitor decides where you land in that range. A camera unit beside the ball, like the Square Golf or SkyTrak ST MAX, works in the shortest rooms. A radar unit behind you, like the Garmin R10 or FlightScope Mevo Gen 2, can need 21 feet.
+Most home golf simulators need a room about **9 to 10 feet high, 10 to 15 feet wide and 15 to 20 feet deep**. Brands and retailers disagree at the edges. SkyTrak lists a 12-foot-deep room as its minimum, Carl's Place says 15 feet, and Trackman uses 18 feet as its general guide. Your launch monitor decides where you land in that range. A camera unit beside the ball, like the Square Golf or SkyTrak ST MAX, works in the shortest rooms. A radar unit behind you, like the Garmin R10 or FlightScope Mevo Gen 2, can need 21 feet.
 
 Researched from brand and retailer room guides, specs and owner feedback; we have not built or tested these rooms ourselves. Figures and prices were checked on December 11, 2026.
 
@@ -17,8 +17,8 @@ Researched from brand and retailer room guides, specs and owner feedback; we hav
 Here are the three numbers to measure, with the range most sellers agree on:
 
 - **Ceiling height: 9 feet minimum, 10 feet ideal.** SkyTrak, Shop Indoor Golf, Rain or Shine Golf and PlayBetter all land on 9 to 10 feet. Carl's Place and MyGolfSpy say 8 to 8.5 feet can work for shorter golfers who hold back on the driver.
-- **Width: 10 feet minimum, 14 to 15 feet ideal.** At 10 feet you set the tee off-centre and only one hand can play. At about 14 feet the tee sits in the middle, so left- and right-handed golfers can share the bay.
-- **Depth: 15 feet is the realistic floor, 18 to 20 feet is comfortable.** That covers about 1 foot behind the screen, 10 to 12 feet from ball to screen, and 4 to 7 feet behind the ball, per Carl's Place and Shop Indoor Golf.
+- Width: 10 feet minimum, 14 to 15 feet ideal. At 10 feet you set the tee off-centre and only one hand can play. At about 14 feet the tee sits in the middle, so left- and right-handed golfers can share the bay.
+- Depth: 15 feet is the realistic floor, 18 to 20 feet is comfortable. That covers about 1 foot behind the screen, 10 to 12 feet from ball to screen, and 4 to 7 feet behind the ball, per Carl's Place and Shop Indoor Golf.
 
 If your room is short, pick the launch monitor first. Our [best launch monitor for a home golf simulator guide](/guides/best-launch-monitor-home-golf-simulator/) sorts nine units by room depth.
 
@@ -65,7 +65,7 @@ Prices are listed only where we checked the retailer page today. For prices, yea
 Two catches:
 
 - **Side-of-ball units have to be moved when a left-handed golfer steps in**, so a 10-foot room with an offset tee only suits one hand.
-- **Ceiling units need a minimum height, not just "enough to swing".** Carl's Place lists the Trackman iO at 9 ft 4 in to 10 ft, while Indoor Golf Outlet lists 8 ft 9 in to 10 ft 6 in. Check the maker's install sheet before you buy.
+- Ceiling units need a minimum height, not just "enough to swing". Carl's Place lists the Trackman iO at 9 ft 4 in to 10 ft, while Indoor Golf Outlet lists 8 ft 9 in to 10 ft 6 in. Check the maker's install sheet before you buy.
 
 ## What is the minimum ceiling height for a golf simulator?
 
@@ -91,8 +91,8 @@ Measure at the lowest point, not the average:
 A golf simulator room needs to be at least 10 feet wide, and about 14 feet if left- and right-handed golfers will share it. Most enclosures are about 10 feet wide, and MyGolfSpy says to leave at least 6 inches per side.
 
 - **9 to 10 feet:** offset tee, one hand only (MyGolfSpy).
-- **12 feet:** slightly off-centre, one hand comfortably.
-- **14 feet or more:** tee in the middle, both hands.
+- 12 feet: slightly off-centre, one hand comfortably.
+- 14 feet or more: tee in the middle, both hands.
 
 Carl's Place says to take 4 to 6 inches off your measured width when picking an enclosure, and recommends 14 by 18 feet for its kits.
 
@@ -101,8 +101,8 @@ Carl's Place says to take 4 to 6 inches off your measured width when picking an 
 A golf simulator room should be at least 15 feet deep, and 18 to 20 feet is comfortable. Carl's Place breaks it down like this:
 
 - **Behind the screen:** 1 foot, because the screen flexes. Shop Indoor Golf says 12 to 16 inches.
-- **Ball to screen:** 10 to 12 feet. Shorter than that and Carl's Place warns of bounce-back.
-- **Behind the ball:** 4 feet minimum, 7 feet recommended. Radar units sit here, so add their distance.
+- Ball to screen: 10 to 12 feet. Shorter than that and Carl's Place warns of bounce-back.
+- Behind the ball: 4 feet minimum, 7 feet recommended. Radar units sit here, so add their distance.
 
 If you want a couch or bench behind the hitting area, count it in the depth. MyGolfSpy makes the same point.
 
@@ -121,41 +121,41 @@ A working setup costs about $1,700 to $3,000 for most rooms over three years bef
 Assumptions:
 
 - **Enclosures:** Carl's Place lists its DIY kit with an impact screen from $999.95 and its Pro kit from $3,409.95.
-- **Course-play plans:** SkyTrak Essential is $99.99 a year at Shop Indoor Golf. Rapsodo's 1-year plan is $199.99; its 2-year plan ($329.99) or lifetime plan ($599.99) can cut this. Garmin doesn't list a price outside its app, so we use Tom's Guide's $99 a year.
-- **Not included:** projector, hitting mat upgrades, tax, shipping, and third-party software such as GSPro or E6.
-- **Price check (December 11, 2026):** the cheapest launch monitor in this table is the Rapsodo MLM2PRO at $549.99 at PlayBetter. Holiday sale prices may change in January.
+- Course-play plans: SkyTrak Essential is $99.99 a year at Shop Indoor Golf. Rapsodo's 1-year plan is $199.99; its 2-year plan ($329.99) or lifetime plan ($599.99) can cut this. Garmin doesn't list a price outside its app, so we use Tom's Guide's $99 a year.
+- Not included: projector, hitting mat upgrades, tax, shipping, and third-party software such as GSPro or E6.
+- Price check (December 11, 2026): the cheapest launch monitor in this table is the Rapsodo MLM2PRO at $549.99 at PlayBetter. Holiday sale prices may change in January.
 
 Want to run the numbers for your own monitor and plan? Use our [launch monitor cost calculator](/launch-monitor-cost-calculator/).
 
-**The cheaper path for a tight room:** if your ceiling is under 8.5 feet or your depth is under 12 feet, a net, a mat and a budget unit beside the ball, with no screen and no projector, is often the better fit than squeezing in a full simulator.
+The cheaper path for a tight room: if your ceiling is under 8.5 feet or your depth is under 12 feet, a net, a mat and a budget unit beside the ball, with no screen and no projector, is often the better fit than squeezing in a full simulator.
 
 ## Good for / Skip it if
 
 **Short room (12–15 ft): a side-of-ball camera unit**
-- **Good for:** spare bedrooms, one-car garages and basements without much depth.
-- **Skip it if:** left- and right-handed golfers share the bay often and you don't want to move the unit.
+- Good for: spare bedrooms, one-car garages and basements without much depth.
+- Skip it if: left- and right-handed golfers share the bay often and you don't want to move the unit.
 
-**Medium room (15–18 ft): any side-of-ball unit, or a radar unit at its minimum setting**
-- **Good for:** most two-car garages. This is the range nearly every seller is comfortable with.
-- **Skip it if:** you want a radar unit's full accuracy. PlayBetter says the MLM2PRO at its 14.5-foot minimum "may reduce accuracy".
+Medium room (15–18 ft): any side-of-ball unit, or a radar unit at its minimum setting
+- Good for: most two-car garages. This is the range nearly every seller is comfortable with.
+- Skip it if: you want a radar unit's full accuracy. PlayBetter says the MLM2PRO at its 14.5-foot minimum "may reduce accuracy".
 
-**Long room (18–21 ft+): radar units behind you**
-- **Good for:** long garages and basements, and golfers who also take the monitor to an outdoor range.
-- **Skip it if:** you have less than about 8 feet of ball flight. Owners on Garmin's forum report the R10 reading inconsistently with short flight distances, even after software updates.
+Long room (18–21 ft+): radar units behind you
+- Good for: long garages and basements, and golfers who also take the monitor to an outdoor range.
+- Skip it if: you have less than about 8 feet of ball flight. Owners on Garmin's forum report the R10 reading inconsistently with short flight distances, even after software updates.
 
-**Ceiling-mounted units**
-- **Good for:** households with left- and right-handed golfers and rooms with a 9.5 to 10 foot ceiling.
-- **Skip it if:** your ceiling is under the maker's minimum or you rent and can't drill into joists.
+Ceiling-mounted units
+- Good for: households with left- and right-handed golfers and rooms with a 9.5 to 10 foot ceiling.
+- Skip it if: your ceiling is under the maker's minimum or you rent and can't drill into joists.
 
 For a full guide to which monitor suits which budget, see [Garmin R10 vs Rapsodo MLM2PRO](/guides/garmin-r10-vs-rapsodo-mlm2pro/) and [SkyTrak vs SkyTrak+ vs ST MAX](/guides/skytrak-vs-skytrak-plus-vs-st-max/).
 
 ## Safety notes before you build
 
 - **Ceiling strikes:** a club hitting a ceiling, light or garage-door track can break the club, the fixture or a window. Do the driver test above before buying anything.
-- **Side clearance:** keep 7 feet of clear space around the golfer, as Carl's Place advises, and keep people, pets and furniture out of the swing path.
-- **Bounce-back:** keep at least 10 feet from ball to screen. MyGolfSpy warns that a ball landing too close to the screen can come back at you. Use a proper impact screen with side and top netting, leave 12 to 16 inches behind it, and never hit into a bare wall or a tight bedsheet.
-- **Projector heat:** a projector mounted in an enclosure or garage ceiling needs airflow. Follow the projector maker's ventilation and mounting instructions, and use a mount rated for its weight.
-- **Shadows:** a projector behind you casts your shadow on the screen. BenQ suggests a short-throw projector about 2 to 3 feet behind the tee.
+- Side clearance: keep 7 feet of clear space around the golfer, as Carl's Place advises, and keep people, pets and furniture out of the swing path.
+- Bounce-back: keep at least 10 feet from ball to screen. MyGolfSpy warns that a ball landing too close to the screen can come back at you. Use a proper impact screen with side and top netting, leave 12 to 16 inches behind it, and never hit into a bare wall or a tight bedsheet.
+- Projector heat: a projector mounted in an enclosure or garage ceiling needs airflow. Follow the projector maker's ventilation and mounting instructions, and use a mount rated for its weight.
+- Shadows: a projector behind you casts your shadow on the screen. BenQ suggests a short-throw projector about 2 to 3 feet behind the tee.
 
 ## FAQ
 
