@@ -125,7 +125,7 @@ Assumptions:
 - Not included: projector, hitting mat upgrades, tax, shipping, and third-party software such as GSPro or E6.
 - Price check (December 11, 2026): the cheapest launch monitor in this table is the Rapsodo MLM2PRO at $549.99 at PlayBetter. Holiday sale prices may change in January.
 
-Want to run the numbers for your own monitor and plan? Use our [launch monitor cost calculator](/launch-monitor-cost-calculator/).
+Want to run the numbers for your own monitor and plan? Use our [launch monitor cost calculator](/launch-monitor-cost-calculator/). For full builds with a projector and mat, see [how much a home golf simulator costs](/guides/how-much-does-a-golf-simulator-cost/).
 
 The cheaper path for a tight room: if your ceiling is under 8.5 feet or your depth is under 12 feet, a net, a mat and a budget unit beside the ball, with no screen and no projector, is often the better fit than squeezing in a full simulator.
 
