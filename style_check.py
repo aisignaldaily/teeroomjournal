@@ -71,6 +71,9 @@ def check(path, others):
     bold = len([m for m in re.findall(r"\*\*([^*]+)\*\*", b) if not m.strip().endswith("?")])
     if bold * per_k > 6:
         fixes.append(f"bold: {bold} ({bold*per_k:.1f}/1000 words, max 6): bold only the one figure per section that matters")
+    tm = re.search(r"^title:\s*(.+)$", raw, re.M)
+    if tm and len(tm.group(1).strip().strip('"\'')) > 60:
+        warns.append(f"title is {len(tm.group(1).strip())} chars: Google shows about 60; put the searcher phrase first and cut the rest")
     bullets = len(re.findall(r"^\s*[-*] ", b, re.M))
     if bullets * per_k > 25:
         warns.append(f"bullets: {bullets} ({bullets*per_k:.0f}/1000 words): turn some lists into sentences")
