@@ -10,3 +10,7 @@ Dated record of revenue improvements (what changed and why). Newest at the botto
 - Money: 7 live guides; apply to Shop Indoor Golf / SkyTrak at 8-10 (needs Raheel).
 - Changed: priority topics below.
 - 2026-12-13: Published "Is a golf simulator worth it?" (break-even vs $40 bay hour, 9 setups) and linked it from the cost and garage guides plus the payback calculator flow. Why: top two-engine worth-it query in the indoor peak; feeds readers to the cheapest commissionable setups (R10 + net, Square/R10 packages at Rain or Shine). Noted for gift buyers that packages ship in ~7 weeks.
+
+## 2026-12-13 (computer on): Search Console + Bing Webmaster check
+- Google: 12 indexed; 2 not indexed are harmless (Cloudflare email-protection link 404, one robots-blocked URL).
+- Sitemaps submitted and read on both Google and Bing. Bing: 0 impressions yet. Nothing to fix; next check at the weekly review.
