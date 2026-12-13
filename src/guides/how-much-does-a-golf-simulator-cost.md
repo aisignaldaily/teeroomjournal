@@ -63,7 +63,7 @@ Want different parts? Swap them into our [launch monitor cost calculator](/launc
 
 For most people we'd start with the budget screen room. The Square Golf build costs about $1,550 more than the net starter over three years, but it gives you a full-size image, almost no yearly fee and a camera unit that works in a 12 to 15 foot room.
 
-The net starter makes sense in two cases. You mainly want practice numbers, not virtual rounds. Or you have a long garage: the R10 sits 6 to 8 feet behind the ball, and PlayBetter lists about 21 feet of depth for it. Check that in our [space guide](/guides/how-much-space-for-golf-simulator/) before you buy.
+The net starter makes sense in two cases. You mainly want practice numbers, not virtual rounds. Or you have a long garage: the R10 sits 6 to 8 feet behind the ball, and PlayBetter lists about 21 feet of depth for it. Check that in our [space guide](/guides/how-much-space-for-golf-simulator/) before you buy. For a garage that has to hold a car or gets cold, see our [garage simulator guide](/guides/best-golf-simulator-for-garage/).
 
 The mid room is about the SkyTrak's side-of-ball camera and the bigger course library, not image quality. It's $2,294 more than the Square build over three years, and $899.97 of that gap is the plan. If you'd use a lifetime GSPro licence or a no-fee monitor instead, that gap shrinks.
 

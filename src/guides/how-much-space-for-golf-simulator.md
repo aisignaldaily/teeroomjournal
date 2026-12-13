@@ -181,7 +181,7 @@ Stand about 10 to 12 feet from the screen. Carl's Place, Shop Indoor Golf and My
 
 ### Can I put a golf simulator in my garage?
 
-Yes, if the garage has about 9 feet of clear height under the door tracks and opener and at least 15 feet of depth. Measure with the door open and closed, since the open door often hangs lower than the ceiling. See our [room setup hub](/room-setup/) for more garage and basement guides.
+Yes, if the garage has about 9 feet of clear height under the door tracks and opener and at least 15 feet of depth. Measure with the door open and closed, since the open door often hangs lower than the ceiling. Our [best golf simulator for a garage](/guides/best-golf-simulator-for-garage/) guide compares retractable packages and how cold each launch monitor can run, and the [room setup hub](/room-setup/) has more garage and basement guides.
 
 ## Sources
 
