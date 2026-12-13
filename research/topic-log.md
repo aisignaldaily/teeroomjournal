@@ -15,3 +15,5 @@
 - Our gain: cross-brand table with maker cold rating + plan fee + 3-year total for 8 retractable packages; temperature chart; owner-complaint pattern (cold batteries, condensation); heater cost math (EIA 18.17 c/kWh); "What we couldn't verify" line.
 - Pain gaps used: #1 subscriptions (fee column, 3-year totals), #2 room fit by monitor type (where the unit sits). New pain gap added: cold-garage operation.
 - Runner-ups: best launch monitor under 1000 (as refresh), golf simulator projector (under $1000) ★, best golf simulator hitting mat ★, golf simulator enclosure kit ★, best launch monitor without subscription, is a golf simulator worth it.
+
+PRIORITY (revenue review 2026-12-13): 1) SkyTrak ST PRO vs Garmin R50 (autocomplete, new $4,995 unit) 2) best launch monitor under $500 (Shot Scope LM1, Square Omni, Garmin R10; subscription column) 3) is SkyTrak worth it (subscription math) 4) golf simulator gift guide only if published before Dec 20.
