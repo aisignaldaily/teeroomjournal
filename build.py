@@ -91,6 +91,11 @@ def fill_placeholders(body, guides):
 
 
 def render(title, description, url_path, content, og_type="website", schema="", image="/og/default.png"):
+    # Keep <title> near 60 chars: drop the " | Site Name" suffix on long titles (Dec 13 SEO fix)
+    if len(title) > 60 and " | " in title:
+        head, tail = title.rsplit(" | ", 1)
+        if len(tail) <= 25:
+            title = head
     page = TEMPLATE
     for k, v in {
         "{{title}}": html.escape(title), "{{description}}": html.escape(description),
