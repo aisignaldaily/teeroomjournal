@@ -112,7 +112,7 @@ Skip the screen and projector if your ceiling is under about 8.5 feet or your ro
 
 Skip the premium tier if you play mostly fun rounds a few times a month. The step from $3,850 to $12,700 buys sharper images and a nicer room, not a different game.
 
-And skip any build if you'd really rather pay per session at a local sim bay. Our [simulator payback calculator](/simulator-payback-calculator/) shows how many sessions it takes for a home setup to pay off.
+And skip any build if you'd really rather pay per session at a local sim bay. Our [simulator payback calculator](/simulator-payback-calculator/) shows how many sessions it takes for a home setup to pay off. Our [is a golf simulator worth it?](/guides/is-a-golf-simulator-worth-it/) guide runs that math for nine setups.
 
 ## Safety and room checks before you spend
 

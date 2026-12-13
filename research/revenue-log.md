@@ -9,3 +9,4 @@ Dated record of revenue improvements (what changed and why). Newest at the botto
 - Autocomplete "skytrak st pro vs": garmin r50, st max, gc3, gc quad, trackman; "is skytrak worth it".
 - Money: 7 live guides; apply to Shop Indoor Golf / SkyTrak at 8-10 (needs Raheel).
 - Changed: priority topics below.
+- 2026-12-13: Published "Is a golf simulator worth it?" (break-even vs $40 bay hour, 9 setups) and linked it from the cost and garage guides plus the payback calculator flow. Why: top two-engine worth-it query in the indoor peak; feeds readers to the cheapest commissionable setups (R10 + net, Square/R10 packages at Rain or Shine). Noted for gift buyers that packages ship in ~7 weeks.
