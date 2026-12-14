@@ -5,6 +5,7 @@
 Independent buying guides by Raheel, researched from maker specifications, prices checked on the date shown, and owner feedback. Products are not tested in person unless a guide says so. Every guide links its sources.
 
 ## Launch monitors
+- [Best Launch Monitor Under $500: Which Ones Run a Simulator?](https://teeroomjournal.com/guides/best-launch-monitor-under-500/): Only 3 launch monitors under $500 can run a home simulator. The Garmin R10 is the pick at $499.99; here's each unit's 3-year cost and room need, checked Dec 13, 2026.
 - [SkyTrak vs SkyTrak+ vs ST MAX (and the New ST PRO): Which SkyTrak Should You Buy?](https://teeroomjournal.com/guides/skytrak-vs-skytrak-plus-vs-st-max/): SkyTrak vs SkyTrak+ vs ST MAX vs the new ST PRO: what changed, which are discontinued, room needs, yearly plans and true 3-year cost, checked December 11, 2026.
 - [Best Launch Monitor for a Home Golf Simulator (Picked by Room Size, Not Hype)](https://teeroomjournal.com/guides/best-launch-monitor-home-golf-simulator/): Best launch monitor for a home golf simulator, by room size: 9 units compared on placement, room needs, yearly fees and 3-year cost. Prices checked Dec 2026.
 - [Garmin R10 vs Rapsodo MLM2PRO: Which Is Better for a Home Golf Simulator?](https://teeroomjournal.com/guides/garmin-r10-vs-rapsodo-mlm2pro/): Garmin R10 vs Rapsodo MLM2PRO (and the new MLM2XPRO): prices, space needs, measured vs estimated spin, yearly fees and true 3-year cost, checked December 2026.

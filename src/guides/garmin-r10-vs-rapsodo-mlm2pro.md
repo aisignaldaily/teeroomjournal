@@ -120,7 +120,7 @@ Leave enough ceiling for your longest club. Neither Garmin nor Rapsodo states a 
 - Keep the unit out of the strike zone: both sit on the floor behind you, so make sure no one walks between the monitor and the mat while you swing.
 - Projector heat: if you add a projector, keep its vents clear and mount it where a mis-hit can't reach it.
 
-Run your own numbers: the [launch monitor 5-year cost calculator](/launch-monitor-cost-calculator/) shows the R10 and MLM2PRO against seven other units over 1 to 5 years.
+Run your own numbers: the [launch monitor 5-year cost calculator](/launch-monitor-cost-calculator/) shows the R10 and MLM2PRO against seven other units over 1 to 5 years. If $500 is a hard ceiling, see how the R10 stacks up against the Swing Caddie SC4 Pro and Blue Tees Rainmaker in our [best launch monitor under $500](/guides/best-launch-monitor-under-500/) guide.
 
 ## FAQ
 

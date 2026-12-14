@@ -23,7 +23,7 @@ Start with your room depth, then your budget, then the yearly fee you're willing
 - Best premium floor unit: Foresight GC3 ($3,999 on sale at Shop Indoor Golf). In MyGolfSpy's indoor testing against a GCQuad, it was the most consistent unit.
 - Best for left- and right-handed households: Uneekor EYE XO2 ($7,999 at Shop Indoor Golf). It's mounted on the ceiling, and Uneekor says it reads both sides automatically.
 
-If you're still choosing between the two budget units, our [Garmin R10 vs Rapsodo MLM2PRO comparison](/guides/garmin-r10-vs-rapsodo-mlm2pro/) goes deeper.
+If you're still choosing between the two budget units, our [Garmin R10 vs Rapsodo MLM2PRO comparison](/guides/garmin-r10-vs-rapsodo-mlm2pro/) goes deeper. On a $500 budget, our [best launch monitor under $500](/guides/best-launch-monitor-under-500/) guide shows which cheap units can run a simulator at all.
 
 ## Why does room size decide the launch monitor?
 

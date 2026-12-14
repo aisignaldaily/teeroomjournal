@@ -14,3 +14,4 @@ Dated record of revenue improvements (what changed and why). Newest at the botto
 ## 2026-12-13 (computer on): Search Console + Bing Webmaster check
 - Google: 12 indexed; 2 not indexed are harmless (Cloudflare email-protection link 404, one robots-blocked URL).
 - Sitemaps submitted and read on both Google and Bing. Bing: 0 impressions yet. Nothing to fix; next check at the weekly review.
+- 2026-12-13 (launch boost): Published "Best Launch Monitor Under $500: Which Ones Run a Simulator?" and linked it from the launch monitor pillar and the R10 vs MLM2PRO guide. Added Swing Caddie SC4 Pro and Blue Tees Rainmaker to the launch monitor cost calculator. Why: gift-season budget searches; every row links an online seller (PlayBetter, Rain or Shine, Shop Indoor Golf, makers) we can swap to /go/ links once approved. Guide count reaches 9; apply to retailer programs at 8-10 (needs Raheel).
