@@ -104,7 +104,7 @@ Four things come up again and again in seller pages and owner threads:
 - Screen replacement. Carl's Place sells replacement impact screens from $179.95 (Standard) to $439.95 (Premium). A screen that's hit for years will eventually need one.
 - Framing and fixings. Carl's DIY kit doesn't include the EMT pipe, and a Pro kit still needs a floor that won't slide.
 
-Projector lamps used to be a running cost too. BenQ says laser golf projectors now start around $1,300 and that mercury-lamp models are being phased out, so we'd buy laser and skip the lamp question.
+Projector lamps used to be a running cost too. BenQ says laser golf projectors now start around $1,300 and that mercury-lamp models are being phased out, so we'd buy laser and skip the lamp question. Our [golf simulator projector guide](/guides/best-golf-simulator-projector/) compares 10 models by throw distance, fan noise and price, including the one lamp model still worth buying under $1,000.
 
 ## Who should skip a full simulator?
 

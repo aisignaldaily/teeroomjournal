@@ -36,3 +36,12 @@ PRIORITY (revenue review 2026-12-13): 1) SkyTrak ST PRO vs Garmin R50 (autocompl
 - Pain gaps used: #1 subscriptions, #2 room fit by monitor type, #3 app lag (Rainmaker readout lag), #4 cold rating column.
 - Table has 7 rows, not 8: Izzo, PRGR, GolfBuddy and refurbished units couldn't be price-checked today; we didn't pad.
 - Runner-ups: SkyTrak ST PRO vs Garmin R50; is SkyTrak worth it; Swing Caddie SC4 Pro vs Garmin R10 (new narrow comparison); best launch monitor without subscription; golf simulator gift ideas (only before Dec 20).
+
+## 2026-12-14 (Mon buying guide): best golf simulator projector
+- Query: "best golf simulator projector" (also "under $1000"), ★ both engines on the 2026-12-07 list. Live Google/Bing autocomplete blocked from the cloud again (permission withdrawn). Season: indoor peak.
+- Skipped "best launch monitor under $1,000" (first unused buying title): it would mostly duplicate the launch monitor pillar and the new under-$500 guide; fold an under-$1,000 section into a pillar refresh instead.
+- Top results read: ProjectorCentral top 10 golf projectors (Nov 29, 2026), BenQ 2026 cost guide and placement guide, Shop Indoor Golf best projectors page (2024) and collection, Sim Weekly projector guide (May 2026).
+- What they lack: nobody converts throw ratio into where the lens lands relative to the ball; no fan noise; no operating temperature; no lamp-vs-laser multi-year cost; BenQ pages only list BenQ; SIG's picks page is 2024 with few prices.
+- Our gain: 10-model cross-brand table with lens distance for a 10 ft image, maker fan noise and maker operating range; throw-distance chart; lamp vs laser 5-year math with assumptions; owner-complaint pattern (cold garages, ricochets, airflow); "What we couldn't verify".
+- Pain gaps used: #4 cold-garage operation (operating range column + section), #2 room fit (placement by throw ratio, lowest ceiling point).
+- Runner-ups: golf simulator projector placement and throw distance calculator (how-to, now a natural tool page); projector floor or ceiling mount (comparison, partly covered here; keep narrow); best golf simulator hitting mat ★; golf simulator enclosure kit ★; best launch monitor without subscription.

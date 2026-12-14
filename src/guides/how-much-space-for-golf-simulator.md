@@ -155,7 +155,7 @@ For a full guide to which monitor suits which budget, see [Garmin R10 vs Rapsodo
 - Side clearance: keep 7 feet of clear space around the golfer, as Carl's Place advises, and keep people, pets and furniture out of the swing path.
 - Bounce-back: keep at least 10 feet from ball to screen. MyGolfSpy warns that a ball landing too close to the screen can come back at you. Use a proper impact screen with side and top netting, leave 12 to 16 inches behind it, and never hit into a bare wall or a tight bedsheet.
 - Projector heat: a projector mounted in an enclosure or garage ceiling needs airflow. Follow the projector maker's ventilation and mounting instructions, and use a mount rated for its weight.
-- Shadows: a projector behind you casts your shadow on the screen. BenQ suggests a short-throw projector about 2 to 3 feet behind the tee.
+- Shadows: a projector behind you casts your shadow on the screen. BenQ suggests a short-throw projector about 2 to 3 feet behind the tee. Our [projector guide](/guides/best-golf-simulator-projector/) works out where each lens sits for a 10 ft wide image.
 
 ## FAQ
 
