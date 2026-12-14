@@ -46,6 +46,9 @@ Before writing ANY guide, pick the topic with the most search value, not just th
 4. Use the exact searcher wording in the title, H2s and FAQ questions, and answer each in the first sentence (for AI answers: Google AI Overviews, Bing Copilot, ChatGPT).
 5. Record the chosen phrasing and the runner-up topics at the end of research/pain-gaps.md or research/topic-log.md so later runs skip them or pick them up.
 
+## Demand check (Bing Webmaster, 3-month impressions, pulled 2026-12-14)
+golf simulator 3.4K | putting green 1.4K | golf net 1.2K | launch monitor 477. Hitting nets, mats and putting greens out-search the launch monitor head term and are cheap, commissionable add-ons (Rain or Shine, Shop Indoor Golf). Bring putting greens forward from March and add nets and hitting mats now (gift season, indoor peak).
+
 ## Season calendar (added 2026-12-11; our planning estimates, confirm with Google Trends when in doubt)
 Nov-Feb is the indoor golf peak (and gift season through Dec 24): prioritise launch monitor, simulator package, garage/room setup and "under $X" guides now. Mar-Jun: putting greens (indoor and backyard). Father's Day (June): gift guides from existing picks.
 When two candidate topics score about the same in the Topic value check, pick the one whose season is now or starts within 8 weeks (Google needs weeks to rank a new page).

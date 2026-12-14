@@ -45,3 +45,5 @@ PRIORITY (revenue review 2026-12-13): 1) SkyTrak ST PRO vs Garmin R50 (autocompl
 - Our gain: 10-model cross-brand table with lens distance for a 10 ft image, maker fan noise and maker operating range; throw-distance chart; lamp vs laser 5-year math with assumptions; owner-complaint pattern (cold garages, ricochets, airflow); "What we couldn't verify".
 - Pain gaps used: #4 cold-garage operation (operating range column + section), #2 room fit (placement by throw ratio, lowest ceiling point).
 - Runner-ups: golf simulator projector placement and throw distance calculator (how-to, now a natural tool page); projector floor or ceiling mount (comparison, partly covered here; keep narrow); best golf simulator hitting mat ★; golf simulator enclosure kit ★; best launch monitor without subscription.
+
+PRIORITY (Bing demand 2026-12-14): best golf net for backyard or garage | best golf hitting mat (impact, joint strain owner complaints) | best indoor putting green under $500 | golf net vs full simulator enclosure | net + mat + launch monitor starter bundle cost.
