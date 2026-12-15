@@ -93,6 +93,8 @@ What we couldn't verify: Rapsodo's own page says $199.99 a year for MLM2PRO Prem
 
 Usually not by much, but it saves you the matching work. PlayBetter's SkyTrak+ SimStudio 10 package was listed at $6,595 in June, and Shop Indoor Golf lists a SkyTrak Flex Space package at $7,099.99. Our ST MAX build comes to $5,243.94 in hardware, so the gap is about $1,350 to $1,850, depending on what each package includes.
 
+One exception we found on a holiday sale page (seen December 9): PlayBetter's Garmin R10 SimStudio with enclosure, mat and projector from $2,994.99, which undercuts our parts-built screen room. Our [golf simulator vs launch monitor](/guides/golf-simulator-vs-launch-monitor/) guide prices the same R10 as a bare unit, a net setup and two full bays.
+
 Packages make sense if you want one box, one support line and parts that are known to fit. Buying separately makes sense if you already own a projector or PC, or want to start with a net and add a screen next winter. Our [simulators hub](/simulators/) tracks package guides as they go up.
 
 ## What costs do people forget?

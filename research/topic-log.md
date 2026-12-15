@@ -47,3 +47,12 @@ PRIORITY (revenue review 2026-12-13): 1) SkyTrak ST PRO vs Garmin R50 (autocompl
 - Runner-ups: golf simulator projector placement and throw distance calculator (how-to, now a natural tool page); projector floor or ceiling mount (comparison, partly covered here; keep narrow); best golf simulator hitting mat ★; golf simulator enclosure kit ★; best launch monitor without subscription.
 
 PRIORITY (Bing demand 2026-12-14): best golf net for backyard or garage | best golf hitting mat (impact, joint strain owner complaints) | best indoor putting green under $500 | golf net vs full simulator enclosure | net + mat + launch monitor starter bundle cost.
+
+## 2026-12-15 (Tue comparison): golf simulator vs launch monitor
+- No guide is 30+ days old, so new guide, not a refresh. First unused comparison title. Query from the 2026-12-07 autocomplete list ("golf simulator vs launch monitor"); live Google/Bing autocomplete blocked from the cloud again (permission withdrawn). Fits the Bing demand check: covers both "golf simulator" (3.4K) and "launch monitor" (477), and leads into the net + mat starter bundle priority.
+- Top results read: Blue Tees (Aug 2026), Indoor Golf Outlet (May 2025), Golfstead (Nov 2024, modified May 2025), SimSpace Golf (Aug 2026). Golfzon's page returned only a post list.
+- What they lack: no yearly plan prices or multi-year totals; seller ranges disagree ($2,500+ vs ~$5,000+); nobody holds the launch monitor constant to show what the "simulator" part costs; nobody lists which device you need to play courses.
+- Our gain: same R10 priced four ways with 3-year totals; 10-unit table with "shows numbers without a phone", "what you need to play courses" and 3-year total; owner pattern on net-first upgrades (both sides); "What we couldn't verify"; original chart.
+- Pain gaps used: #1 subscriptions (fee column), #2 room fit (room table).
+- Facts worth reusing: R10 practice package $1,599 (Rain or Shine); PlayBetter R10 SimStudio with projector from $2,994.99 (Dec 9 copy); R50 $4,499.99 with rebate to Dec 28; Uneekor Player plan lists no courses, Pro $199 does.
+- Runner-ups: Garmin R10 vs Mevo Gen 2 (top results thin); Garmin R10 vs Square (only Stymie and Golfers Authority rank); golf net vs full simulator enclosure (Bing priority; partly covered here, keep narrow on impact and noise); net + mat + launch monitor starter bundles.

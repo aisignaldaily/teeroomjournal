@@ -18,3 +18,5 @@ Dated record of revenue improvements (what changed and why). Newest at the botto
 - 2026-12-14: Published "Best Golf Simulator Projector (and Best Under $1,000)" and linked it from the cost and space guides. Why: two-engine buying query in the indoor peak; every row links Shop Indoor Golf (program we plan to join) or a major retailer, and the $299.99 SIG floor enclosure is an add-on sale. Next money idea: a projector throw-distance calculator page (image width × throw ratio, flags lens-over-tee) feeding this guide.
 
 - 2026-12-14: Bing demand check (computer on). Added priorities from search volumes; see CLAUDE.md 'Demand check' and topic-log.md.
+
+- 2026-12-15: Published "Golf Simulator vs Launch Monitor: What's the Difference?" and linked it from the cost guide and the launch monitor pillar. Why: early-stage query in the indoor peak that sends readers to $1,599 to $3,999 packages at retailers we plan to join (Rain or Shine Golf, PlayBetter, Shop Indoor Golf). Also added the $2,994.99 PlayBetter bay to the cost guide. Next money idea: a starter-bundle guide (net + mat + monitor) for the Bing golf net and hitting mat demand.
