@@ -65,3 +65,16 @@ PRIORITY (Bing demand 2026-12-14): best golf net for backyard or garage | best g
 - Pain gap used: new #5 (ground, slope, infill).
 - Facts worth reusing: precut kits (~$28 to $30 per sq ft with gravel) are not cheaper than installers; Big Moss Outdoor $599/$699 at Shop Indoor Golf; ProPutt $18 to $22 per sq ft plus freight; SYNLawn sizes include fringe.
 - Runner-ups: best backyard putting green kits (reuse the kit table, narrow to outdoor-rated picks); DIY base, turf and cups step by step; nylon vs polypropylene turf; best indoor putting green under $500 (Bing priority).
+
+## 2026-12-16: weekly revenue review, priorities for the daily task
+- Live Google/Bing autocomplete was blocked from the cloud again (WebFetch permission withdrawn on the suggest URLs); WebSearch used instead, so no new autocomplete phrasing this week. Priorities below come from the Dec 14 Bing demand check, the season calendar and this week's news.
+- NEW TOOL: /projector-throw-distance-calculator/ (image width x throw ratio, flags a lens over the tee, 7 projectors with Shop Indoor Golf prices checked Dec 16). Link it from any guide that mentions projectors, screens or enclosures.
+- Order for the next 2 weeks (run the Topic value check first, skip any that fail the gate):
+  1. Net + mat + launch monitor starter bundle cost (Bing "golf net" 1.2K; cheapest commissionable entry: Rain or Shine, Shop Indoor Golf, Carl's Place). Carl's Place pays up to 15% with a 45-day cookie on AvantLink, so include its nets and DIY kits as rows where they fit.
+  2. Best golf hitting mat (joint strain and mat wear owner complaints).
+  3. Best golf net for garage or backyard.
+  4. SkyTrak ST PRO vs Garmin R50: publish before the PGA Show (Jan 26-29, 2027, Orlando) so it can be refreshed with show news.
+  5. Golf simulator projector placement how-to (floor vs ceiling), built around the new calculator; keep it narrow so it doesn't duplicate the projector guide.
+- PGA Show week (Jan 26-29, 2027): refresh the launch monitor pillar and the under-$500 guide with any new models and prices. Uneekor's Nov 18 release promises "a new line of smart devices and accessories" (no names or prices yet); Shot Scope's Dec 14 release mentions new products for 2027 next to the LM1. Don't write about either until a maker page has specs and a price.
+- Dropped: golf simulator gift ideas (too late to rank before Dec 24).
+- Titles: the space pillar's title was cut from 91 to 48 characters today. Still over about 60 and due a trim at their next refresh: SkyTrak comparison (81), garage (79), launch monitor pillar (77), R10 vs MLM2PRO (73), cost guide (73).

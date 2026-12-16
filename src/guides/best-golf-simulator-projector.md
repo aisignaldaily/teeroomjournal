@@ -37,7 +37,7 @@ Two cautions on reading the table. Optoma quotes some brightness in ISO lumens a
 
 ## Where does the projector have to sit for your screen?
 
-Multiply your image width by the throw ratio and that's how far the lens sits from the screen. For a 10 ft wide image, a 0.5 lens sits about 5 ft out and a 0.69–0.83 zoom lens sits 6.9 to 8.3 ft out.
+Multiply your image width by the throw ratio and that's how far the lens sits from the screen. For a 10 ft wide image, a 0.5 lens sits about 5 ft out and a 0.69–0.83 zoom lens sits 6.9 to 8.3 ft out. Our [projector throw distance calculator](/projector-throw-distance-calculator/) does the same math for your own screen width and tee position.
 
 ![Chart of lens-to-screen distance for a 10 ft wide image: the Optoma GT1080HDR, GT2400HDR, GT3900UHD and BenQ AH500ST at 5.0 ft, Optoma ZW350ST at 5.2 ft, BenQ TH671ST, AH700ST and AK700ST at 6.9 to 8.3 ft, BenQ LW600ST+ at 7.2 to 8.7 ft and BenQ LK936ST at 8.1 to 8.9 ft, all in front of the ball and golfer zone at about 10 to 12 ft](/img/best-golf-simulator-projector-throw.png)
 
@@ -82,7 +82,7 @@ The catch with the GT2400HDR is placement, not price: its fixed 0.496 lens means
 
 ## Do you need a 4K projector for a golf simulator?
 
-No, not for most home screens. A 4K model costs about $600 more than the matching 1080p one (BenQ's own example: AH700ST at $2,299 vs AK700ST at $2,899),.
+No, not for most home screens. A 4K model costs about $600 more than the matching 1080p one (BenQ's own example: AH700ST at $2,299 vs AK700ST at $2,899).
 
 Sim Weekly's [projector guide](https://simweekly1.substack.com/p/your-guide-to-sim-projectors) (May 2026) sums up what Reddit owners found: brightness, room light and screen texture matter more than resolution, and a washed-out 4K picture still looks washed out. Put the money into lumens and a dark room first. 4K starts to make sense on a big screen, say 15 ft wide or more, where you sit closer to a lot of pixels.
 
@@ -108,7 +108,7 @@ Skip it for now if your ceiling is under about 9 ft or the room is under about 1
 
 Measure three things before you choose a model: the screen's image width, the distance from ball to screen, and the lowest point of the ceiling where the projector would hang.
 
-- Image width × throw ratio gives the lens distance. If that lands on top of your swing, pick a different throw ratio or a different image size.
+- Image width × throw ratio gives the lens distance. If that lands on top of your swing, pick a different throw ratio or a different image size. The [throw distance calculator](/projector-throw-distance-calculator/) flags it for seven of these models.
 - Keep at least 10 ft from the ball to the screen. Voice Caddie and Blue Tees both give that as their minimum, and closer screens send balls back harder.
 - Hang a ceiling projector clear of your highest club position, and box a floor projector.
 - Keep people and pets out of the bay while someone is swinging.

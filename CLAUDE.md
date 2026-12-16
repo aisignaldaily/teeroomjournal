@@ -34,6 +34,7 @@ Searcher-wording title and H2s; answer-first sentence under the title and every 
 ## Affiliate programs (apply at 8-10 guides)
 Putting greens (added 2026-12-08, hub room-setup): indoor putting mats and backyard synthetic greens sold online; many installed greens are dealer-led (no commission), so favour online kits and retailers (Shop Indoor Golf, Rain or Shine Golf, Carl's Place, PlayBetter sell putting greens).
 Retailers first: Shop Indoor Golf (CJ/Affiliatly), Indoor Golf Outlet, Rain or Shine Golf, Carl's Place, PlayBetter. Brands: SkyTrak (CJ), Rapsodo (Impact), Uneekor, Bushnell, OptiShot. Garmin via retailers (brand program pays little). Amazon only as backup.
+Terms read 2026-12-16 (full notes and URLs in research/revenue-log.md): Carl's Place is on AvantLink (up to 15%, 45-day cookie); Shop Indoor Golf is CJ (0-7.5%) or Affiliatly (0-10%), 30-day cookie, first-time customers only, one program only; PlayBetter is in-house via GrowthHero (5% rising to 10%, paid 60 days after purchase). None of these was found on Awin; Rain or Shine Golf (5-15%, 30-day per third-party lists) is reported on ShareASale, so check the Awin directory for it.
 
 ## Pain gaps (added 2026-12-11)
 Before choosing a topic, read research/pain-gaps.md. Prefer its topics and add its table columns where they apply. It is not published (build.py only copies static/ and generated pages).
