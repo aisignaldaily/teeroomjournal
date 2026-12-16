@@ -56,3 +56,12 @@ PRIORITY (Bing demand 2026-12-14): best golf net for backyard or garage | best g
 - Pain gaps used: #1 subscriptions (fee column), #2 room fit (room table).
 - Facts worth reusing: R10 practice package $1,599 (Rain or Shine); PlayBetter R10 SimStudio with projector from $2,994.99 (Dec 9 copy); R50 $4,499.99 with rebate to Dec 28; Uneekor Player plan lists no courses, Pro $199 does.
 - Runner-ups: Garmin R10 vs Mevo Gen 2 (top results thin); Garmin R10 vs Square (only Stymie and Golfers Authority rank); golf net vs full simulator enclosure (Bing priority; partly covered here, keep narrow on impact and noise); net + mat + launch monitor starter bundles.
+
+## 2026-12-16 (Wed putting green): backyard putting green cost, DIY kit vs professional install
+- First unused putting green title. Phrasing from the 2026-12-08 autocomplete list ("backyard putting green cost", "backyard putting green kit"); live Google/Bing autocomplete blocked from the cloud again (permission withdrawn). Bing demand: putting green 1.4K. Off-season, but a new page needs weeks to rank before the March peak.
+- Top results read: Angi (Oct 2026), HomeAdvisor (Jun 2026), HomeGuide, Practical Golf, D and G Flooring, GreenSweep, Mighty Grass, Texas Tuff.
+- What they lack: no itemised DIY bill with quantities; "DIY kit $4 to $20" figures don't say the base is missing; no named kits with prices; Angi's page misprints its average as "$4,300 per square foot"; no owner receipts.
+- Our gain: four-route cost table, part-by-part DIY bill checked against an owner's receipt, 11-row kit table with "what you still supply" and warranty, what-each-source-says table, 10-year math, owner-complaint pattern, "What we couldn't verify".
+- Pain gap used: new #5 (ground, slope, infill).
+- Facts worth reusing: precut kits (~$28 to $30 per sq ft with gravel) are not cheaper than installers; Big Moss Outdoor $599/$699 at Shop Indoor Golf; ProPutt $18 to $22 per sq ft plus freight; SYNLawn sizes include fringe.
+- Runner-ups: best backyard putting green kits (reuse the kit table, narrow to outdoor-rated picks); DIY base, turf and cups step by step; nylon vs polypropylene turf; best indoor putting green under $500 (Bing priority).

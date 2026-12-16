@@ -97,7 +97,7 @@ What we couldn't verify: resale prices for used enclosures, impact screens and s
 
 Skip it if your ceiling is under about 9 feet. PlayBetter calls an 8 ft 4 in ceiling a common dealbreaker, and a room you have to hold back in won't get used. Check your numbers in the [room setup hub](/room-setup/) first.
 
-Skip a full screen package if you'd play fewer than about 20 sessions a year, or mainly want to fix your short game. A net, a mat and a $500 launch monitor gives you most of the practice value for $1,900, and you can add a screen next winter.
+Skip a full screen package if you'd play fewer than about 20 sessions a year, or mainly want to fix your short game. A net, a mat and a $500 launch monitor gives you most of the practice value for $1,900, and you can add a screen next winter. If it's putting you want to fix, compare [backyard putting green costs](/guides/backyard-putting-green-cost/) first.
 
 And skip any package if you want it under the tree. Every Rain or Shine package we priced today says it ships in about 7 weeks; the Square Golf and Mevo Gen2 packages are listed as backordered, the Mevo for about 11 weeks.
 
