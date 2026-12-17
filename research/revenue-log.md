@@ -51,3 +51,6 @@ Watch next week
 - Search Console and Bing impressions for the new tool and the projector guide; whether the shorter space title shows in results.
 - Dec 28: Garmin R50 rebate noted in the vs guide ends; re-check that price. After Dec 24, drop gift wording anywhere it appears.
 - Carry over: putting green kit seller programs; Rapsodo and SkyTrak current terms; a room-fit filter on the launch monitor calculator.
+
+## 2026-12-17 AvantLink application submitted (ID 1700921, teeroomjournal.com, US network)
+Applied as Mohammad Raheel Sohail (individual). Site ownership check: AvantLink verification script is in templates/base.html (head). Their verify page still says it can't find the authentication info, so a manual-confirmation request was emailed from Raheel's Gmail to affiliateapps@avantlink.com. When AvantLink approves: remove the temporary script tag from templates/base.html (authResponse=ab95...), rebuild, push, then apply to Carl's Place (and any other golf retailers on AvantLink) one by one. Do not submit a second application.
