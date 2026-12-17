@@ -57,7 +57,7 @@ Assumptions we used:
 
 Price check (December 12, 2026): the cheapest complete setup we found is the Garmin R10 at $599.99 at Shop Indoor Golf plus the Net Return Home Series V2 package at $1,399 at PlayBetter. Square Golf is backordered about 4 weeks at Rain or Shine Golf, with a $50 deposit to reserve one.
 
-Want different parts? Swap them into our [launch monitor cost calculator](/launch-monitor-cost-calculator/), which runs 1 to 5 years for nine units.
+Want different parts? Swap them into our [launch monitor cost calculator](/launch-monitor-cost-calculator/), which runs 1 to 5 years for nine units. If you hit a lot, also check [what a worn-out hitting mat costs to renew](/guides/best-golf-hitting-mat-for-simulator/).
 
 ## Which build would we pick?
 

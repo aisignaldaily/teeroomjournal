@@ -74,3 +74,5 @@ Applied as Mohammad Raheel Sohail (individual). Site ownership check: AvantLink 
 
 ## 2026-12-17 FlexOffers declined
 FlexOffers declined the account (#1577031) and the Tee Room Journal traffic source ("does not meet our current needs"; no reason given). Removed the fo-verify meta tag from templates/base.html. Osaki/Titan, OMTech and SpringWell were planned through FlexOffers; look for other routes (brand pages, other networks) instead of re-applying. The AvantLink script tag stays until AvantLink answers.
+
+- 2026-12-17: Hitting mat guide extended with a "what a worn spot costs" table and chart (strips are repeat purchases) and linked from the space and cost guides. Next money idea: net + mat + launch monitor starter bundle.

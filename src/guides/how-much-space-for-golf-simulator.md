@@ -73,7 +73,7 @@ The minimum ceiling height for most golfers is 9 feet, and 10 feet removes the w
 
 The number that matters is your own swing, not an average. Here's the measurement MyGolfSpy recommends:
 
-1. Stand on your hitting mat, which adds 1 to 2 inches.
+1. Stand on your hitting mat, which adds about 1 to 2.5 inches ([mat heights compared](/guides/best-golf-hitting-mat-for-simulator/)).
 2. Make your fullest, slowest backswing with your driver.
 3. Have someone mark the highest point the clubhead reaches.
 4. Add 6 inches. PlayBetter suggests 6 to 12 inches above the highest point of the arc.
