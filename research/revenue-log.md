@@ -58,3 +58,9 @@ Applied as Mohammad Raheel Sohail (individual). Site ownership check: AvantLink 
 ## 2026-12-17 CJ publisher account created
 - Raheel signed up at cj.com (password, CAPTCHA, email verification done by him). Onboarding: user info, account info, network profile saved; website property "Tee Room Journal" (teeroomjournal.com, ID 101962344, primary, Content + Product Comparison models) created.
 - Remaining for Raheel: tax forms and payment info (Payment Setup steps 1 and 2), then ACTIVATE ACCOUNT. After activation: apply to Shop Indoor Golf (CJ or Affiliatly; first-time customers only, one program only).
+
+## 2026-12-17 CJ activated; applied to Shop Indoor Golf
+- Raheel completed CJ tax form and payment info himself; account ACTIVE (6 of 6 tasks).
+- Applied to "The Indoor Golf Shop" (CJ advertiser 7146008, Shop Indoor Golf LLC, shopindoorgolf.com): up to 7.5% by category, 30-day referral period, $3,100 average order value, manual review. Status: Pending Applications. (CJ search list shows 2% as the headline sale rate; read program terms on approval.)
+- Also seen on CJ: SkyTrak Golf (advertiser 6605241, 10% sale, manual review). Not applied yet; a candidate for the launch-monitor guides.
+- On approval: get the deep-link from Link Builder, add /go/shopindoorgolf to static/_redirects, swap guide links, build, style_check, commit, push, click-test.
