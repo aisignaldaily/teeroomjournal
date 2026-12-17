@@ -64,3 +64,8 @@ Applied as Mohammad Raheel Sohail (individual). Site ownership check: AvantLink 
 - Applied to "The Indoor Golf Shop" (CJ advertiser 7146008, Shop Indoor Golf LLC, shopindoorgolf.com): up to 7.5% by category, 30-day referral period, $3,100 average order value, manual review. Status: Pending Applications. (CJ search list shows 2% as the headline sale rate; read program terms on approval.)
 - Also seen on CJ: SkyTrak Golf (advertiser 6605241, 10% sale, manual review). Not applied yet; a candidate for the launch-monitor guides.
 - On approval: get the deep-link from Link Builder, add /go/shopindoorgolf to static/_redirects, swap guide links, build, style_check, commit, push, click-test.
+
+## 2026-12-17 FlexOffers sign-up and SkyTrak application
+- FlexOffers publisher account created (Raheel set password, entered email passcode). Traffic source: Website - Tee Room Journal (1592161). Ownership verified with a meta tag (`fo-verify`) in templates/base.html head; registration submitted, review within 5 business days. Keep the tag until approval is confirmed. Other sites (stillwaterandsteam, laserengraverbuyer, waterfilterbuyer) must be added as traffic sources later: Osaki/Titan 4%, OMTech 4% (30-day), SpringWell 4% (14-day).
+- CJ: applied to SkyTrak Golf (advertiser 6605241, 10% sale). Submitted, not yet confirmed in the Pending list. On approval: Link Builder deep link, add /go/skytrak, swap guide links, build, style_check, commit, push, click-test.
+- Temporary tags in base.html to remove after decisions: AvantLink script (after body), and FlexOffers meta once approved.
