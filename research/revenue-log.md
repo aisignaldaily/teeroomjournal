@@ -71,3 +71,6 @@ Applied as Mohammad Raheel Sohail (individual). Site ownership check: AvantLink 
 - Temporary tags in base.html to remove after decisions: AvantLink script (after body), and FlexOffers meta once approved.
 
 - 2026-12-17: Published "Best Golf Net for a Garage" (Bing "golf net" 1.2K, both-engine query) and linked it from the garage simulator and worth-it guides. Why: nets are the cheapest commissionable entry (Shop Indoor Golf CJ pending, Rain or Shine, PlayBetter) and the break-even chart gives readers a buying test. On approval, swap the Shop Indoor Golf, Rain or Shine and PlayBetter links for /go/ links. Next money idea: best golf hitting mat, then net + mat bundle.
+
+## 2026-12-17 FlexOffers declined
+FlexOffers declined the account (#1577031) and the Tee Room Journal traffic source ("does not meet our current needs"; no reason given). Removed the fo-verify meta tag from templates/base.html. Osaki/Titan, OMTech and SpringWell were planned through FlexOffers; look for other routes (brand pages, other networks) instead of re-applying. The AvantLink script tag stays until AvantLink answers.
