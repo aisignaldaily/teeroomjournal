@@ -54,3 +54,7 @@ Watch next week
 
 ## 2026-12-17 AvantLink application submitted (ID 1700921, teeroomjournal.com, US network)
 Applied as Mohammad Raheel Sohail (individual). Site ownership check: AvantLink verification script is in templates/base.html (head). Their verify page still says it can't find the authentication info, so a manual-confirmation request was emailed from Raheel's Gmail to affiliateapps@avantlink.com. When AvantLink approves: remove the temporary script tag from templates/base.html (authResponse=ab95...), rebuild, push, then apply to Carl's Place (and any other golf retailers on AvantLink) one by one. Do not submit a second application.
+
+## 2026-12-17 CJ publisher account created
+- Raheel signed up at cj.com (password, CAPTCHA, email verification done by him). Onboarding: user info, account info, network profile saved; website property "Tee Room Journal" (teeroomjournal.com, ID 101962344, primary, Content + Product Comparison models) created.
+- Remaining for Raheel: tax forms and payment info (Payment Setup steps 1 and 2), then ACTIVATE ACCOUNT. After activation: apply to Shop Indoor Golf (CJ or Affiliatly; first-time customers only, one program only).
