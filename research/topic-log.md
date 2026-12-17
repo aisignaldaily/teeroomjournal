@@ -86,3 +86,12 @@ PRIORITY (Bing demand 2026-12-14): best golf net for backyard or garage | best g
 - Our gain: 10-row table with ball return, side barriers and the room need the seller states; break-even months chart; owner-complaint pattern (new pain gap #6); "What we couldn't verify".
 - Facts worth reusing: Spornia SPG-7 $329.99 (Scheels, 7x7x7 plus 1.5 ft roof); Shop Indoor Golf 10x8x10 cage from $269.99; SIGPRO $399.99 on the collection page vs $699.99 on the best-nets page; Net Return side barriers $249 at SIG vs $84.15 at Indoor Golf Outlet; Net Return Home Series package $1,199 (SIG) vs $1,399 (PlayBetter); SwingNet Pro $599 at Rain or Shine; Net Return Home Series net-only price not found.
 - Runner-ups: "best golf hitting mat" (both engines show "for simulator", "for home"); "best golf net and mat" bundle; "golf net for backyard" (outdoor wind and stakes); net vs enclosure for a launch monitor; Carl's Place nets once AvantLink approves (WebFetch of carlsplace.com failed today).
+
+## 2026-12-17 (Thu, second Tee Room guide): best golf hitting mat for a simulator
+- Phrasing: "best golf hitting mat" / "golf hitting mat for simulator" / "for home" (Google and Bing, from the 2026-12-17 net-guide autocomplete notes; live autocomplete not re-pulled). #2 in the 2026-12-16 priority order.
+- Top results read: Breaking Eighty, SI Golf, Golfer Geeks, Golfer Logic, Shop Indoor Golf mats page, plus Amazon-affiliate roundups (GoSports-led).
+- What they lack: dated prices; replaceable-strip prices and a 5-year strip math; thickness/weight column; the owner joint-pain pattern with its limits; no "what we couldn't verify".
+- Pain gap used: new #7 (mats and joint pain).
+- Facts worth reusing: SIGPRO Softy 4x7 $999.99, 4x10 $1,199.99 (another snapshot showed $899.99), Softy Tour strip $269.99, Tour LITE strip $239.99; Carl's HotShot from $499.95, strips from $79.95, base from $425; Fiberbuilt 4x9 Center Hitting $1,499 (1-yr, 5-yr base, 300,000-shot guarantee); Fiberbuilt Studio 7x4 $1,249.
+- Gaps: GoSports page blocked; Carl's HotShot specs not on page; no strip-life figure anywhere.
+- Runner-ups: best golf net and mat bundle; golf net for backyard; net vs enclosure for a launch monitor; SkyTrak ST PRO vs Garmin R50 (before PGA Show, Jan 26-29).

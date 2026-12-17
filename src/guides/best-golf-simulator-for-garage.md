@@ -140,7 +140,7 @@ If the garage also holds a car, yes. The Vanish LITE adds a hand crank and a pow
 
 FlightScope, SkyTrak, Foresight and Uneekor don't publish operating temperatures for these units, and we couldn't confirm the Optoma ZW351ST's range. We didn't open every Rain or Shine package page, only the R10's, so contents could differ slightly by launch monitor.
 
-More garage and room guides: [simulators hub](/simulators/), [room setup hub](/room-setup/), [launch monitors hub](/launch-monitors/). Run your own numbers in the [launch monitor cost calculator](/launch-monitor-cost-calculator/). Not sure a sim is worth it at all? See our [break-even math for 9 setups](/guides/is-a-golf-simulator-worth-it/).
+More garage and room guides: [best golf hitting mat](/guides/best-golf-hitting-mat-for-simulator/), [best golf net for a garage](/guides/best-golf-net-for-garage/), [simulators hub](/simulators/), [room setup hub](/room-setup/), [launch monitors hub](/launch-monitors/). Run your own numbers in the [launch monitor cost calculator](/launch-monitor-cost-calculator/). Not sure a sim is worth it at all? See our [break-even math for 9 setups](/guides/is-a-golf-simulator-worth-it/).
 
 Not ready for a full screen package? Start with a net: see the [best golf net for a garage](/guides/best-golf-net-for-garage/), with room sizes, prices and what owners say about nets ripping.
 

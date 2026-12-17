@@ -156,7 +156,7 @@ If you practice alone, yes, because you only need one ball and you don't walk to
 
 Yes, a net or an impact screen has to catch the ball. For a full simulator, an enclosure with a screen is the next step, which our [garage simulator guide](/guides/best-golf-simulator-for-garage/) covers.
 
-See the [room setup hub](/room-setup/) for more layouts, or [simulator packages](/simulators/) if you want a net, mat and monitor together.
+Pair the net with the right mat: our [hitting mat guide](/guides/best-golf-hitting-mat-for-simulator/) covers prices, replaceable strips and what owners say about joint pain. See the [room setup hub](/room-setup/) for more layouts, or [simulator packages](/simulators/) if you want a net, mat and monitor together.
 
 ## Sources
 
