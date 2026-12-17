@@ -142,6 +142,8 @@ FlightScope, SkyTrak, Foresight and Uneekor don't publish operating temperatures
 
 More garage and room guides: [simulators hub](/simulators/), [room setup hub](/room-setup/), [launch monitors hub](/launch-monitors/). Run your own numbers in the [launch monitor cost calculator](/launch-monitor-cost-calculator/). Not sure a sim is worth it at all? See our [break-even math for 9 setups](/guides/is-a-golf-simulator-worth-it/).
 
+Not ready for a full screen package? Start with a net: see the [best golf net for a garage](/guides/best-golf-net-for-garage/), with room sizes, prices and what owners say about nets ripping.
+
 ## Sources
 
 All checked December 12, 2026, unless a date is given.

@@ -138,6 +138,8 @@ About 6 to 48 months for the nine setups we priced, if it replaces one or two $4
 
 You can sell the launch monitor; SkyTrak offers $450 to $1,125 in trade-in credit toward a new unit. Screens and enclosures have little resale data, so plan as if they're worth nothing.
 
+If the net-and-monitor route is where you're headed, compare ten garage nets in [best golf net for a garage](/guides/best-golf-net-for-garage/).
+
 ## Sources
 
 All checked December 13, 2026, unless a date is given.
