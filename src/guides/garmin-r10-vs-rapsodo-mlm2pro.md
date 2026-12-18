@@ -19,7 +19,7 @@ The quick answer depends on where you hit and how much you want to pay each year
 - **Best for an indoor simulator on a budget: Rapsodo MLM2PRO** ($549.99 at Shop Indoor Golf and PlayBetter, down from $699.99). Two cameras plus radar, and Rapsodo says it measures spin with its RPT balls.
 - Lowest 3-year cost: Garmin R10 ($499.99 at Rain or Shine Golf and PlayBetter). Small, runs on battery, and its membership costs half as much as Rapsodo's.
 - If you want Rapsodo with putting: Rapsodo MLM2XPRO ($899.99, launched October 2026). Same 15 metrics as the MLM2PRO, adds putting in Rapsodo's own courses and an on-device status screen.
-- If you hate subscriptions: FlightScope Mevo Gen 2 or Square Golf. More on both in the table below.
+- If you hate subscriptions: FlightScope Mevo Gen 2 or Square Golf. More on both in the table below, and in our [Garmin R10 vs Mevo Gen 2](/guides/garmin-r10-vs-mevo-gen-2/) comparison.
 
 ## What's the difference between the Garmin R10 and Rapsodo MLM2PRO?
 

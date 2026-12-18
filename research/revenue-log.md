@@ -82,3 +82,5 @@ Amazon's rate page (stored copy Dec 16): Home Improvement, Home, Sports, Tools 3
 
 ## 2026-12-18 AvantLink declined (teeroomjournal.com)
 AvantLink US application 1700921 was declined (email 2026-12-18 14:55 UTC). Removed the temporary AvantLink verification script from templates/base.html and rebuilt. Carl's Place (on AvantLink) is therefore not available through AvantLink. Next: check whether Carl's Place has another program route, or apply through its own page at the weekly review. Shop Indoor Golf (CJ), SkyTrak (CJ) and PlayBetter remain the golf programs.
+
+- 2026-12-18: Published "Garmin R10 vs Mevo Gen 2" (indoor peak, both sold by Shop Indoor Golf, PlayBetter, Rain or Shine and Indoor Golf Outlet). Linked from the launch monitor pillar, R10 vs MLM2PRO and the cost calculator. Updated the calculator's EYE MINI LITE price from $1,699 to $1,999 so readers don't click through to a higher price. Swap links to /go/ when programs approve.
