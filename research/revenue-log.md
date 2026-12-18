@@ -79,3 +79,6 @@ FlexOffers declined the account (#1577031) and the Tee Room Journal traffic sour
 
 ## 2026-12-17 Amazon Associates: decision to wait (revisit in weekly review)
 Amazon's rate page (stored copy Dec 16): Home Improvement, Home, Sports, Tools 3%; Kitchen 4.5%; Health and Personal Care 1%; all other 4%. Cookie 24 hours (cart items can extend it). New accounts need 3 qualifying sales in 180 days or are closed. Required line: "As an Amazon Associate I earn from qualifying purchases". Email-link and price-display rules not verified (policies page did not load). Decision: do not join until a guide gets steady clicks on a product no brand program covers and traffic makes 3 sales in 180 days realistic; Raheel does the tax and sign-in. Brand programs on Awin/CJ pay 5%+ with longer cookies.
+
+## 2026-12-18 AvantLink declined (teeroomjournal.com)
+AvantLink US application 1700921 was declined (email 2026-12-18 14:55 UTC). Removed the temporary AvantLink verification script from templates/base.html and rebuilt. Carl's Place (on AvantLink) is therefore not available through AvantLink. Next: check whether Carl's Place has another program route, or apply through its own page at the weekly review. Shop Indoor Golf (CJ), SkyTrak (CJ) and PlayBetter remain the golf programs.
