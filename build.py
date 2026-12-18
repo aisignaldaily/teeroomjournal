@@ -120,6 +120,8 @@ def guide_extras(g):
     md = markdown.Markdown(extensions=["tables", "toc", "attr_list"])
     body = md.convert(g["body"])
     body = body.replace("<table>", '<div class="table-wrap"><table>').replace("</table>", "</table></div>")
+    # Affiliate redirects must be marked as paid links (FTC/Google)
+    body = body.replace('<a href="/go/', '<a rel="sponsored nofollow noopener" href="/go/')
     h2s = [t for t in md.toc_tokens if t.get("level") == 2] if md.toc_tokens and md.toc_tokens[0].get("level") == 2 \
         else [c for t in md.toc_tokens for c in t.get("children", []) if c.get("level") == 2]
     toc_html = ""
