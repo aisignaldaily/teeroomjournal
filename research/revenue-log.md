@@ -91,3 +91,5 @@ Pinterest emailed hello@homepowerandair.com at 08:38 UTC: "we weren't able to ap
 
 ## 2026-12-18 Pinterest posting method decided
 Tested Pinterest's Create Pin tools in Chrome. Save-from-URL accepts our /pins/<slug>.jpg image but locks the destination link to the image URL, so it is not usable. The regular Create Pin page has "Publish at a later date" but needs the image uploaded from the computer. Decision (Raheel: "follow your lead"): no daily Pinterest routine; keep Pinterest as an occasional batch only, and put effort into guides and affiliate approvals. Created the board "Home Backup Power and Mini Split Guides" on the Home Power and Air Pinterest account; no pins are published.
+
+- 2026-12-19: Published "Golf Simulator in a Basement" (indoor peak). It steers low-ceiling rooms to floor units sold by retailers we plan to join (Square Golf, SkyTrak ST MAX; Shop Indoor Golf and SkyTrak CJ applications pending) and prices a $2,349.89 starter build. Linked from the space pillar and the garage guide. Next money idea: the first software hub guide (no-subscription options).

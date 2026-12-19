@@ -105,3 +105,13 @@ PRIORITY (Bing demand 2026-12-14): best golf net for backyard or garage | best g
 - Our gain: 3-year cost in 4 use cases, depth table with 4 sources, 8-row cross-brand table (putts, club path, 3 years with GSPro incl. maker plan), owner pattern (new pain gap #8), "What we couldn't verify".
 - Facts worth reusing (Dec 18): Mevo Gen2 $1,149 everywhere; Pro Package $599 (Indoor Golf Outlet) vs $699 (SIG); stickers $45 per 1,000; RCT $64.99/dozen (Worldwide Golf Shops), Titleist.com stopped selling them; EYE MINI LITE now $1,999 at SIG and Rain or Shine (was $1,699). Guides that still show $1,699 (launch monitor pillar, SkyTrak comparison, R10 vs MLM2PRO, sim vs launch monitor) need it at their next refresh. ST MAX: SIG says no third-party software, so no GSPro.
 - Runner-ups: Garmin R10 vs Square launch monitor (next comparison; strong at $499.99 vs $699.99); SkyTrak ST PRO vs Garmin R50 (before PGA Show); golf simulator vs driving range cost per year; putting in a golf simulator: which launch monitors read putts.
+
+## 2026-12-19 (Sat how-to): golf simulator in a basement, low ceiling and dig-out costs
+- No guide is 30+ days old (oldest Dec 8), so new guide. Phrasing: "golf simulator basement height / dig out" (Google autocomplete list, 2026-12-07). Live autocomplete not reachable (permission withdrawn) and Semrush is out of API units, so demand is not re-confirmed.
+- Skipped earlier how-to titles as near-duplicates: ceiling height by launch monitor (space pillar; its best parts are in this guide), garage setup (garage guide), projector placement (calculator plus projector guide).
+- Top results read: Carl's Place basement blog, All Seasons (two pages), Golf Sim Genius, Home Amplified, Home Performance Lab.
+- What they lack: real dig-out bills; evidence behind "height by golfer" charts; the cost of raising joists next to digging; which overhead monitors a low ceiling rules out.
+- Our gain: 25-golfer chart of height, ceiling and driver result; owner cost table; what-each-source-says cost table; 12-unit ceiling table; six-route 3-year math; "What we couldn't verify".
+- Pain gaps used: #2 room fit; new #9 (low basement ceilings).
+- Facts worth reusing (Dec 19, Shop Indoor Golf): R50 $4,499.99, ST MAX $1,695, GC3 $3,999, EYE XR $5,999 (PlayBetter page says $6,999.99), Falcon $14,499.99, Bushnell Launch Pro end of life; Square Golf and Omni backordered 3 to 4 weeks at Rain or Shine; Carl's DIY 7.7 x 10 from $1,149.95.
+- Runner-ups: free golf simulator software and options without a subscription (software hub still has no guide, do this next Saturday); golf simulator shed cost (an owner chose a shed over digging); simulator safety.

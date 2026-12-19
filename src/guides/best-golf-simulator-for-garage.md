@@ -130,7 +130,7 @@ Owners report shorter carry in the cold, partly from cold balls and heavy clothi
 
 ### What is the best launch monitor for a garage with a low ceiling?
 
-A unit that sits beside the ball, like Square Golf or the SkyTrak ST MAX, doesn't add any height needs. Your ceiling limit is your swing, so measure under the opener rail first.
+A unit that sits beside the ball, like Square Golf or the SkyTrak ST MAX, doesn't add any height needs. Your ceiling limit is your swing, so measure under the opener rail first. Our [basement guide](/guides/golf-simulator-in-basement-ceiling-height/) shows what 25 owners could swing under 8 to 9.5 ft ceilings.
 
 ### Is a retractable golf screen worth it?
 

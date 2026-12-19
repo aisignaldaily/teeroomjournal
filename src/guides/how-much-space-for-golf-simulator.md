@@ -86,6 +86,8 @@ Measure at the lowest point, not the average:
 - Basement beams, ducts and pipes.
 - On a sloped or vaulted ceiling, the lowest edge over the hitting area.
 
+Building below ground? Our [basement simulator guide](/guides/golf-simulator-in-basement-ceiling-height/) logs 25 owners' driver results by ceiling height and what it cost people to dig down or raise joists.
+
 ## How wide does a golf simulator room need to be?
 
 A golf simulator room needs to be at least 10 feet wide, and about 14 feet if left- and right-handed golfers will share it. Most enclosures are about 10 feet wide, and MyGolfSpy says to leave at least 6 inches per side.
