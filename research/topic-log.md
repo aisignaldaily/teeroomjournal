@@ -115,3 +115,13 @@ PRIORITY (Bing demand 2026-12-14): best golf net for backyard or garage | best g
 - Pain gaps used: #2 room fit; new #9 (low basement ceilings).
 - Facts worth reusing (Dec 19, Shop Indoor Golf): R50 $4,499.99, ST MAX $1,695, GC3 $3,999, EYE XR $5,999 (PlayBetter page says $6,999.99), Falcon $14,499.99, Bushnell Launch Pro end of life; Square Golf and Omni backordered 3 to 4 weeks at Rain or Shine; Carl's DIY 7.7 x 10 from $1,149.95.
 - Runner-ups: free golf simulator software and options without a subscription (software hub still has no guide, do this next Saturday); golf simulator shed cost (an owner chose a shed over digging); simulator safety.
+
+## 2026-12-20 (Sun worth-it): is the Garmin R10 worth it for a home golf simulator
+- First unused Sunday title. Phrasing from the 2026-12-07 and 2026-12-13 autocomplete notes ("is garmin golf simulator worth it", "is the garmin golf simulator worth it"). Live Google and Bing autocomplete blocked from the cloud (permission withdrawn), so not re-confirmed.
+- Top results read: Golfers Authority (review and "5 reasons"), Golf Simulator Videos, Golf Simulator Source, Launch Monitor HQ, T5 Golf.
+- What they lack: used prices and resale; multi-year totals (first year at most); a depth cut-off with owner evidence; links to the owner threads they cite; outside checks set against Garmin's tolerances; monthly vs yearly membership math.
+- Our gain: 8-unit new vs used price table and chart; five ways to own it after resale; number-by-number trust table (maker tolerance vs outside checks, and where sources clash on club path); owner pattern; return-window test; "What we couldn't verify".
+- Pain gaps used: #1 subscriptions, #2 room fit, #8 short ball flight.
+- Facts worth reusing (Dec 20): R10 $499.99 new, $407.99 certified (PlayBetter), used from $319.99 (2nd Swing); $399.99 at Garmin on Cyber Monday Nov 30. Used from: MLM2PRO $399.99, ST MAX $1,195 certified, EYE MINI LITE $1,399.99, Bushnell Launch Pro $1,499.99, Full Swing KIT $1,799.99. SC4 Pro and Rainmaker are $599 to $599.99 at Rain or Shine now (we show $499.99 in the under-$500 guide and calculator; maker pages not re-checked, do that at its next refresh).
+- Candidate pain gap (one brand so far): built-in battery or charging failures on the R10 (Garmin forum thread 303722). Needs a second brand before it goes in pain-gaps.md.
+- Runner-ups: best used launch monitor (new idea: our price table is a head start and we saw no strong page); is Rapsodo worth it; is Square Golf simulator worth it; are inflatable golf simulators worth it.

@@ -59,7 +59,7 @@ Not counted: tax, a Windows PC if you want GSPro or E6 after the free year (Shop
 
 The net-and-R10 setup is the easiest yes. At **$7.05 a session** over three years at two sessions a week, it's cheaper than a single bucket at most ranges, and it beats a weekly bay habit inside a year.
 
-Among the screen packages, the Square Golf and Garmin R10 packages tie at about $4,141 over three years, with the MLM2PRO close behind. We'd lean Square if your room is short, since it sits beside the ball and needs nothing behind you. The R10 needs 6 to 8 feet behind the ball, so pick it only with a long room. Our [space guide](/guides/how-much-space-for-golf-simulator/) has each unit's numbers.
+Among the screen packages, the Square Golf and Garmin R10 packages tie at about $4,141 over three years, with the MLM2PRO close behind. We'd lean Square if your room is short, since it sits beside the ball and needs nothing behind you. The R10 needs 6 to 8 feet behind the ball, so pick it only with a long room. [Is the Garmin R10 worth it](/guides/is-the-garmin-r10-worth-it/) has the resale math and the numbers you can trust. Our [space guide](/guides/how-much-space-for-golf-simulator/) has each unit's numbers.
 
 The Mevo Gen2 package costs $300 more than those two up front but has no yearly plan, so it closes the gap the longer you keep it.
 

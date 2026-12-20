@@ -36,7 +36,7 @@ Price check, December 13, 2026: the cheapest prices we found were the R10 at $49
 
 Because it's the only one under $500 that combines a real course library, every major third-party app and a published cold rating, for a fee you can predict. PlayBetter's September 2026 comparison puts Home Tee Hero at more than 43,000 courses, and the R10 also works with E6 Connect and Awesome Golf.
 
-The catch is the room. The R10 is a radar that sits 6 to 8 ft behind you and has to watch the ball fly before it can work out spin and carry. Rain or Shine Golf lists 14 ft of depth as the minimum and 21 ft as the recommendation. Owners in the [Garmin forums](https://forums.garmin.com/outdoor-recreation/golf/f/approach-r10/274763/minimum-distance-to-net/1323407) describe the same trade: in a short bay, driver numbers get less reliable.
+The catch is the room. The R10 is a radar that sits 6 to 8 ft behind you and has to watch the ball fly before it can work out spin and carry. Rain or Shine Golf lists 14 ft of depth as the minimum and 21 ft as the recommendation. Owners in the [Garmin forums](https://forums.garmin.com/outdoor-recreation/golf/f/approach-r10/274763/minimum-distance-to-net/1323407) describe the same trade: in a short bay, driver numbers get less reliable. We go deeper, including used prices, in [is the Garmin R10 worth it](/guides/is-the-garmin-r10-worth-it/).
 
 If your room is 15 ft deep or more, get the R10. If it's shorter, skip every radar on this list and look at Square Golf, which sits beside the ball.
 

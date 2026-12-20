@@ -83,7 +83,7 @@ The Mevo Gen 2 costs $1,149 on sale and has no yearly fee. Shop Indoor Golf list
 
 The catch is space. Shop Indoor Golf lists a room of about 9 feet high, 13 feet wide and 19 feet deep. PlayBetter says 21 feet is recommended and about 16 feet is possible, "with a possible loss of accuracy." FlightScope's warranty is 12 months.
 
-Weighing it against the cheaper radar? Our [Garmin R10 vs Mevo Gen 2](/guides/garmin-r10-vs-mevo-gen-2/) comparison covers putting, club data and indoor spin.
+Weighing it against the cheaper radar? Our [Garmin R10 vs Mevo Gen 2](/guides/garmin-r10-vs-mevo-gen-2/) comparison covers putting, club data and indoor spin. And if you're leaning R10, see [is the Garmin R10 worth it](/guides/is-the-garmin-r10-worth-it/) for resale value and a return-window test.
 
 - **Good for:** a long garage or basement, golfers who also practise outdoors, and anyone who refuses subscriptions.
 - Skip it if: your room is under about 16 feet deep. A side-of-ball unit will serve you better.
