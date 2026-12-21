@@ -174,7 +174,7 @@ In MyGolfSpy's indoor testing against a GCQuad, the Foresight GC3 was the most c
 
 ### Do you need a subscription for a home golf simulator launch monitor?
 
-Not always. The FlightScope Mevo Gen 2 includes 8 E6 courses with no yearly fee, and Square Golf uses tokens instead of a subscription. Most others need a plan for course play: $99.99 a year for Garmin and $199.99 a year for Rapsodo.
+Not always. The FlightScope Mevo Gen 2 includes 8 E6 courses with no yearly fee, and Square Golf uses tokens instead of a subscription. Most others need a plan for course play: $99.99 a year for Garmin and $199.99 a year for Rapsodo. We compare 12 units on what stays free in [best launch monitor without a subscription](/guides/best-launch-monitor-without-subscription/).
 
 ### How much ceiling height do you need for a launch monitor?
 

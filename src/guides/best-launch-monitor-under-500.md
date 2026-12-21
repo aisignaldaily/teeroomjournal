@@ -114,7 +114,7 @@ The Garmin Approach R10 at $499.99, if your room is at least 14 ft deep. It runs
 
 ### Is there a launch monitor under $500 with no subscription?
 
-Yes. The Swing Caddie SC4 Pro includes 5 E6 Connect courses with no yearly fee, and the Shot Scope LM1 and SC300i have no fees at all. The LM1 and SC300i can't run a simulator, though.
+Yes. The Swing Caddie SC4 Pro includes 5 E6 Connect courses with no yearly fee, and the Shot Scope LM1 and SC300i have no fees at all. The LM1 and SC300i can't run a simulator, though. Above $500, see our [launch monitors without a subscription](/guides/best-launch-monitor-without-subscription/) comparison.
 
 ### Can the Shot Scope LM1 be used as a golf simulator?
 
