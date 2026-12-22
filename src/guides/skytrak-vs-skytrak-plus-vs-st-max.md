@@ -142,6 +142,8 @@ A side-of-ball unit saves depth, but it doesn't change ceiling and side clearanc
 - Level and lighting: set the unit level with the hitting surface, as the guide says. A unit sitting too high or low misreads shots, and frustrated golfers tend to stand closer to fiddle with it mid-session.
 - Projector heat: if you add a projector, give it ventilation and keep it out of the ball's flight path.
 
+Weighing a SkyTrak against a cheaper unit that sits behind you? See [SkyTrak vs Rapsodo](/guides/skytrak-vs-rapsodo/) for room depth and 3-year cost side by side.
+
 ## FAQ
 
 ### Is the SkyTrak+ discontinued?
