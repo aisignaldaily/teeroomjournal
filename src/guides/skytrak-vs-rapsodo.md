@@ -1,5 +1,5 @@
 ---
-title: "SkyTrak vs Rapsodo: Which Fits Your Room and Budget?"
+title: SkyTrak vs Rapsodo: Which Fits Your Room and Budget?
 description: SkyTrak ST MAX vs Rapsodo MLM2PRO and MLM2XPRO for a home simulator: room depth, plans, special balls and true 3-year cost, checked December 22, 2026.
 hub: launch-monitors
 type: Comparison
