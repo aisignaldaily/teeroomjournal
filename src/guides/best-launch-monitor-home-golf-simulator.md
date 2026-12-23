@@ -1,16 +1,16 @@
 ---
-title: Best Launch Monitor for a Home Golf Simulator (Picked by Room Size, Not Hype)
+title: Best Launch Monitor for a Home Golf Simulator, by Room Size
 description: Best launch monitor for a home golf simulator, by room size: 9 units compared on placement, room needs, yearly fees and 3-year cost. Prices checked Dec 2026.
 hub: launch-monitors
 type: Buying guide
 date: 2026-12-10
-updated: 2026-12-10
+updated: 2026-12-23
 minutes: 12
 ---
 
-The best launch monitor for a home golf simulator is the one your room can hold. If your room is under about 15 feet deep, pick a unit that sits beside the ball, like the Square Golf ($699.99), SkyTrak ST MAX ($1,695) or Uneekor EYE MINI LITE ($1,699). If you have 15 to 21 feet of depth, the Rapsodo MLM2PRO ($549.99) or Garmin R10 ($499.99) gives the cheapest course play, and the FlightScope Mevo Gen 2 ($1,149) has no yearly fee at all. Above $4,000, the Foresight GC3 and Garmin R50 are the floor-unit picks, and the ceiling-mounted Uneekor EYE XO2 suits homes with both left- and right-handed golfers.
+The best launch monitor for a home golf simulator is the one your room can hold. If your room is under about 15 feet deep, pick a unit that sits beside the ball, like the Square Golf ($699.99), SkyTrak ST MAX ($1,695) or Uneekor EYE MINI LITE ($1,999). If you have 15 to 21 feet of depth, the Rapsodo MLM2PRO ($549.99) or Garmin R10 ($499.99) gives the cheapest course play, and the FlightScope Mevo Gen 2 ($1,149) has no yearly fee at all. Above $4,000, the Foresight GC3 and Garmin R50 are the floor-unit picks, and the ceiling-mounted Uneekor EYE XO2 suits homes with both left- and right-handed golfers.
 
-Researched from specs, prices and owner feedback; we have not tested these units ourselves. Prices were checked on December 10, 2026, during holiday sales, and many will change in January.
+Researched from specs, prices and owner feedback; we have not tested these units ourselves. Prices were first checked on December 10, 2026 and re-checked on December 23. Two Uneekor sale prices have already ended, and more will change in January.
 
 ## Which launch monitor should I buy for a home simulator? Quick picks
 
@@ -21,7 +21,7 @@ Start with your room depth, then your budget, then the yearly fee you're willing
 - Best with no subscription: FlightScope Mevo Gen 2 ($1,149 on sale at Shop Indoor Golf). It comes with 8 E6 courses and has no yearly fee, but it's a radar that sits 8 feet behind you.
 - Best side-of-ball unit under $2,000: SkyTrak ST MAX ($1,695 at Shop Indoor Golf). It's a camera unit that works in a short room, with plans from $99.99 a year.
 - Best premium floor unit: Foresight GC3 ($3,999 on sale at Shop Indoor Golf). In MyGolfSpy's indoor testing against a GCQuad, it was the most consistent unit.
-- Best for left- and right-handed households: Uneekor EYE XO2 ($7,999 at Shop Indoor Golf). It's mounted on the ceiling, and Uneekor says it reads both sides automatically.
+- Best for left- and right-handed households: Uneekor EYE XO2 ($9,999 at Shop Indoor Golf). It's mounted on the ceiling, and Uneekor says it reads both sides automatically.
 
 Not sure you need the whole room yet? See [golf simulator vs launch monitor](/guides/golf-simulator-vs-launch-monitor/) for what each step up costs. If you're still choosing between the two budget units, our [Garmin R10 vs Rapsodo MLM2PRO comparison](/guides/garmin-r10-vs-rapsodo-mlm2pro/) goes deeper. On a $500 budget, our [best launch monitor under $500](/guides/best-launch-monitor-under-500/) guide shows which cheap units can run a simulator at all.
 
@@ -37,19 +37,23 @@ The trade-off is switching hands. A side-of-ball unit has to be moved to the oth
 
 ## How do home simulator launch monitors compare? (Our cross-brand table)
 
-We compiled this table from brand and retailer pages on December 10, 2026. Room sizes are what each seller lists. They don't all agree, which is why we show the source for each row.
+We compiled this table from brand and retailer pages on December 10, 2026, and re-checked every price on December 23. Room sizes are what each seller lists. They don't all agree, which is why we show the source for each row.
 
 | Launch monitor | Tracking | Where it sits | Room the seller lists (H × W × D) | Switching hands | Price checked | Course-play fee per year | Source |
 |---|---|---|---|---|---|---|---|
 | Garmin Approach R10 | Radar | 6–8 ft behind ball | 9 × 10 × 21 ft recommended; 14 ft depth minimum | No move needed | $499.99 | $99.99 (Garmin Golf) | [Rain or Shine](https://rainorshinegolf.com/products/garmin-approach-r10-golf-launch-monitor), [PlayBetter](https://www.playbetter.com/blogs/golf-simulator-space/compare-golf-launch-monitors-by-space-requirements) |
 | Rapsodo MLM2PRO | Radar + 2 cameras | Behind ball | 9 × 10 × 14.5 ft | No move needed | $549.99 | $199.99 (yearly plan) | [PlayBetter](https://www.playbetter.com/products/rapsodo-mlm-2-pro-golf-launch-monitor-simulator), [Rapsodo](https://rapsodo.com/pages/golf-subscriptions) |
-| Square Golf | Cameras | Beside ball, about 42 cm away | "Room to swing your longest club"; nothing needed behind | Move the unit | $699.99 (backordered) | $0; 1 token per hole, 1,000 included | [Rain or Shine](https://rainorshinegolf.com/products/square-golf-launch-monitor) |
+| Square Golf | Cameras | Beside ball, about 42 cm away | "Room to swing your longest club"; nothing needed behind | Move the unit | $699.99 (backordered: about 4 weeks at Rain or Shine, January at [Shop Indoor Golf](https://shopindoorgolf.com/collections/launch-monitors/launch-monitor)) | $0; 1 token per hole, 1,000 included | [Rain or Shine](https://rainorshinegolf.com/products/square-golf-launch-monitor) |
 | FlightScope Mevo Gen 2 | Radar | About 8 ft behind ball | 9 × 13 × 19 ft | No move needed | $1,149 (sale; $1,299 regular) | $0 (8 E6 courses included) | [Shop Indoor Golf](https://shopindoorgolf.com/products/flightscope-mevo2-launch-monitor) |
 | SkyTrak ST MAX | Cameras + radar | Beside ball | 9 × 10 × 10 ft (PlayBetter); SkyTrak suggests 10 × 15 × 15 ft | Move the unit | $1,695 (sale) | $99.99 (Essential) to $599.99 (Elite) | [Shop Indoor Golf](https://shopindoorgolf.com/pages/compare-skytrak-packages), [PlayBetter](https://www.playbetter.com/blogs/golf-simulator-space/skytrak-st-max-space-requirements) |
-| Uneekor EYE MINI LITE | Cameras | Floor, near the ball | 10 ft ball to screen minimum, 12 ft+ recommended | Not stated | $1,699 (sale) | $0 (Player); $199 Pro for GSPro/E6 | [PlayBetter](https://www.playbetter.com/products/uneekor-eye-mini-lite-golf-launch-monitor) |
+| Uneekor EYE MINI LITE | Cameras | Floor, near the ball | 10 ft ball to screen minimum, 12 ft+ recommended | Not stated | $1,999 | $0 (Player); $199 Pro for GSPro/E6 | [Shop Indoor Golf](https://shopindoorgolf.com/products/uneekor-eye-mini-lite-launch-monitor), [Rain or Shine](https://rainorshinegolf.com/products/uneekor-eye-mini-lite) |
 | Foresight GC3 | 3 cameras | About 2 ft beside the tee | 9 × 12 × 12 ft minimum | Move the unit | $3,999 (sale; $6,999 listed) | $199 (Silver, 5 courses); $599 (Gold) | [Shop Indoor Golf](https://shopindoorgolf.com/products/foresight-gc3) |
-| Garmin Approach R50 | 3 cameras | About 1.5 ft beside the tee | 9 × 13 × 16 ft minimum | Move the unit | $4,499.99 (sale) | $99.99 (Garmin Golf) | [Shop Indoor Golf](https://shopindoorgolf.com/products/garmin-approach-r50-launch-monitor-golf-simulator) |
-| Uneekor EYE XO2 | Overhead cameras | Ceiling, about 3.5 ft ahead of the tee | 9–10 ft ceiling, 13 × 16 ft floor minimum | Automatic (Uneekor) | $7,999 (sale; $10,999 listed) | $0 (Player); $199 Pro for GSPro/E6 | [Shop Indoor Golf](https://shopindoorgolf.com/products/uneekor-eye-xo2) |
+| Garmin Approach R50 | 3 cameras | About 1.5 ft beside the tee | 9 × 13 × 16 ft minimum | Move the unit | $4,499.99 (maker rebate ends Dec 28, per [Abt](https://www.abt.com/Garmin-Approach-R50-Premium-Golf-Launch-Monitor-Simulator-0100254200/p/214838.html); $4,999.99 regular) | $99.99 (Garmin Golf) | [Shop Indoor Golf](https://shopindoorgolf.com/products/garmin-approach-r50-launch-monitor-golf-simulator) |
+| Uneekor EYE XO2 | Overhead cameras | Ceiling, about 3.5 ft ahead of the tee | 9–10 ft ceiling, 13 × 16 ft floor minimum | Automatic (Uneekor) | $9,999 ($10,999 listed) | $0 (Player); $199 Pro for GSPro/E6 | [Shop Indoor Golf](https://shopindoorgolf.com/products/uneekor-eye-xo2) |
+
+Price check, December 23, 2026: the lowest prices we found were the Garmin R10 at $499.99 ([Rain or Shine Golf](https://rainorshinegolf.com/products/garmin-r10-golf-launch-monitor)), the MLM2PRO at $549.99, Square Golf at $699.99 (backordered), the Mevo Gen 2 at $1,149 and the ST MAX at $1,695, all on [Shop Indoor Golf's launch monitor page](https://shopindoorgolf.com/collections/launch-monitors/launch-monitor) and [Rain or Shine's](https://rainorshinegolf.com/collections/portable-launch-monitors).
+
+What changed on December 23: two Uneekor sale prices ended. The EYE MINI LITE went from $1,699 to $1,999 and the EYE XO2 from $7,999 to $9,999, so their 3-year totals rose by $300 and $2,000. We dropped the free year of GSPro at PlayBetter because we couldn't re-confirm it. The other seven prices are unchanged. The R50's $500 rebate ends December 28, so expect $4,999.99 after that. We didn't re-read the Garmin and Rapsodo plan prices today; those were last checked on December 21 and 22.
 
 Notes:
 - "Course-play fee" is the cheapest plan that unlocks simulated courses or third-party software in the brand's own ecosystem. GSPro and E6 Connect charge their own fees on top. Shop Indoor Golf lists GSPro at $250 a year.
@@ -99,7 +103,7 @@ The yearly plans run from Essential at $99.99 up to Core: Foresight at $299.99, 
 
 ## Uneekor EYE MINI LITE: best for GSPro on a PC
 
-The EYE MINI LITE costs $1,699 on sale at PlayBetter, which is also giving a free year of GSPro with it. Its free Player tier includes ball and club data and a driving range. GSPro and E6 need Uneekor's Pro plan ($199 a year) or higher.
+The EYE MINI LITE costs $1,999 at both Shop Indoor Golf and Rain or Shine Golf. The $1,699 sale price we listed on December 10 is gone. Its free Player tier includes ball and club data and a driving range. GSPro and E6 need Uneekor's Pro plan ($199 a year) or higher.
 
 It's indoor-only, runs on wall power and needs a wired gaming PC (PlayBetter lists an RTX 2060 or better). PlayBetter says Uneekor recommends 12 feet or more for safety, with 10 feet as the minimum in tight spaces.
 
@@ -121,7 +125,7 @@ The R50 has its own 10-inch screen and simulator built in. It needs 9 × 13 × 1
 
 ## Uneekor EYE XO2: best for left- and right-handed households
 
-The EYE XO2 is ceiling-mounted, and Uneekor says it reads left- and right-handed golfers automatically, with no unit to move and nothing on the floor. Shop Indoor Golf lists it at $7,999 on sale, with a 9- to 10-foot mounting height and a 13 × 16-foot minimum floor, though its FAQ suggests 14 × 18 feet. Its warranty is 2 years.
+The EYE XO2 is ceiling-mounted, and Uneekor says it reads left- and right-handed golfers automatically, with no unit to move and nothing on the floor. Shop Indoor Golf lists it at $9,999, up from the $7,999 sale price we saw on December 10, with a 9- to 10-foot mounting height and a 13 × 16-foot minimum floor, though its FAQ suggests 14 × 18 feet. Its warranty is 2 years.
 
 The free Player tier gives all 24 data points; GSPro and E6 need Pro at $199 a year or higher.
 
@@ -130,7 +134,7 @@ The free Player tier gives all 24 data points; GSPro and E6 need Pro at $199 a y
 
 ## What does a home simulator launch monitor really cost over 3 years?
 
-Over three years, the launch monitor plus its cheapest course-play plan ranges from about $800 (Garmin R10 or Square Golf) to about $8,600 (EYE XO2). Here's how we got the numbers:
+Over three years, the launch monitor plus its cheapest course-play plan ranges from about $800 (Garmin R10 or Square Golf) to about $10,600 (EYE XO2). Here's how we got the numbers:
 
 | Launch monitor | Price checked | 3 years of cheapest course-play plan | 3-year total | With GSPro added ($250/yr) |
 |---|---|---|---|---|
@@ -139,10 +143,14 @@ Over three years, the launch monitor plus its cheapest course-play plan ranges f
 | Square Golf | $699.99 | About $100 in tokens* | About $800 | About $1,550 |
 | FlightScope Mevo Gen 2 | $1,149 | $0 | $1,149 | $1,899 |
 | SkyTrak ST MAX | $1,695 | $299.97 to $1,799.97 | $1,994.97 to $3,494.97 | Depends on plan |
-| Uneekor EYE MINI LITE | $1,699 | $597 (Pro) | $2,296 | $2,796 (first GSPro year free at PlayBetter) |
+| Uneekor EYE MINI LITE | $1,999 | $597 (Pro) | $2,596 | $3,346 |
 | Foresight GC3 | $3,999 | $597 (Silver) | $4,596 | Likely needs Gold ($599/yr); check |
 | Garmin R50 | $4,499.99 | $299.97 | $4,799.96 | $5,549.96 |
-| Uneekor EYE XO2 | $7,999 | $597 (Pro) | $8,596 | $9,346 |
+| Uneekor EYE XO2 | $9,999 | $597 (Pro) | $10,596 | $11,346 |
+
+![Bar chart of 3-year cost for 9 launch monitors, split into price and course-play plan: Garmin R10 $800, Square Golf about $800, Rapsodo MLM2PRO $1,150, Mevo Gen 2 $1,149, SkyTrak ST MAX $1,995, Uneekor EYE MINI LITE $2,596, Foresight GC3 $4,596, Garmin R50 $4,800, Uneekor EYE XO2 $10,596](/img/best-launch-monitor-home-golf-simulator-3yr.png)
+
+*Launch monitor price plus 3 years of the cheapest plan that unlocks course play. Prices from Shop Indoor Golf, Rain or Shine Golf and Abt, checked December 23, 2026.*
 
 \*The Square Golf figure assumes one round a week (about 156 rounds over 3 years). The 1,000 included tokens cover about 55 rounds, and top-ups cost under $1 a round.
 
@@ -166,7 +174,7 @@ Run your own numbers: our [launch monitor 5-year cost calculator](/launch-monito
 
 ### What is the best launch monitor for a small room?
 
-A side-of-ball camera unit. Square Golf ($699.99), SkyTrak ST MAX ($1,695) and Uneekor EYE MINI LITE ($1,699) all work in rooms of about 10 to 12 feet deep, according to their sellers. Radar units like the Garmin R10 and Mevo Gen 2 want 14 to 21 feet.
+A side-of-ball camera unit. Square Golf ($699.99), SkyTrak ST MAX ($1,695) and Uneekor EYE MINI LITE ($1,999) all work in rooms of about 10 to 12 feet deep, according to their sellers. Radar units like the Garmin R10 and Mevo Gen 2 want 14 to 21 feet.
 
 ### Which launch monitor is the most accurate for indoor use?
 

@@ -61,7 +61,7 @@ The R10 and MLM2PRO are two of eight launch monitors home golfers usually shortl
 | Rapsodo MLM2XPRO | $899.99 | About 7.5 ft behind ball | $199.99 (Core) | $1,499.96 | [Rapsodo](https://rapsodo.com/products/mlm2xpro-golf-launch-monitor-simulator) |
 | FlightScope Mevo Gen 2 | $1,149 (sale; $1,299 regular) | 7–9 ft behind ball | $0 (8 E6 courses included) | $1,149 | [FlightScope](https://flightscope.com/products/mevo-gen2) |
 | SkyTrak ST MAX | $1,695 | Beside ball | $99.99 (Essential) to $599.99 (Elite) | $1,995 to $3,495 | [Shop Indoor Golf](https://shopindoorgolf.com/pages/compare-skytrak-packages) |
-| Uneekor EYE MINI LITE | $1,699 | Floor unit near the ball; 10–12 ft ball to screen | $0 (Player); $199 for third-party software | $1,699 to $2,296 | [PlayBetter](https://www.playbetter.com/products/uneekor-eye-mini-lite-golf-launch-monitor) |
+| Uneekor EYE MINI LITE | $1,999 (Dec 23; the $1,699 sale ended) | Floor unit near the ball; 10–12 ft ball to screen | $0 (Player); $199 for third-party software | $1,999 to $2,596 | [Shop Indoor Golf](https://shopindoorgolf.com/products/uneekor-eye-mini-lite-launch-monitor) |
 | Garmin Approach R50 | $4,999.99 | Camera unit near the ball (3 cameras) | $99.99 (Garmin Golf) | $5,299.96 | [Garmin](https://www.garmin.com/en-US/newsroom/?p=5329) |
 
 *3-year cost = price checked + three years of the cheapest plan that unlocks course play in the brand's own software. It leaves out a screen, mat, net, projector and PC. The Square figure assumes one round a week; 1,000 included tokens cover about 55 rounds and the retailer says top-ups cost under $1 a round.

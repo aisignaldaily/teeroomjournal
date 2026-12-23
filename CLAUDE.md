@@ -53,6 +53,7 @@ golf simulator 3.4K | putting green 1.4K | golf net 1.2K | launch monitor 477. H
 ## Season calendar (added 2026-12-11; our planning estimates, confirm with Google Trends when in doubt)
 Nov-Feb is the indoor golf peak (and gift season through Dec 24): prioritise launch monitor, simulator package, garage/room setup and "under $X" guides now. Mar-Jun: putting greens (indoor and backyard). Father's Day (June): gift guides from existing picks.
 When two candidate topics score about the same in the Topic value check, pick the one whose season is now or starts within 8 weeks (Google needs weeks to rank a new page).
+Dec 26 to Feb 15 (added 2026-12-23, weekly review): gift wording is over. Buyers now spend gift-card money and plan new-year builds, so favour used and certified launch monitors, cheap add-ons (nets, mats, indoor putting greens under $500), starter bundles and software cost. The PGA Show is Jan 26-29, 2027: have the premium comparisons live before it and refresh the launch monitor pillar, the under-$500 guide and the cost calculator that week. Write about a new model only once a maker or retailer page shows specs and a price. Order of topics: research/topic-log.md, 2026-12-23 entry.
 
 ## Build features (added 2026-12-11; keep them working)
 build.py imports extras.py: social card images per guide (static/og/, committed; regenerated when a title changes), "Keep reading" related guides, real sitemap lastmod dates, /feed.xml, /llms.txt, WebSite/Organization/ProfilePage schema. Commit static/og/ with each new guide. Do not remove these.

@@ -63,7 +63,7 @@ Usually yes: nine of the ten we checked can play virtual courses. What the listi
 | [FlightScope Mevo Gen 2](https://shopindoorgolf.com/products/flightscope-mevo-gen-2-launch-monitor) | $1,149 (seen Dec 9) | No display listed | Phone, tablet or PC; 8 E6 courses included | $0 | $1,149 |
 | [Square Golf Omni](https://shopindoorgolf.com/products/square-omni-launch-monitor) | $1,599 (ships late Dec to Jan) | Yes | Phone, tablet or PC | $0; 1,000 tokens included | $1,599 + tokens |
 | [SkyTrak ST MAX](https://shopindoorgolf.com/products/skytrak-stmax-launch-monitor) | $1,695 (seen Dec 6) | No display listed | PC, Android device, or an M1 or newer Mac or iPad. No iPhone course play | $299.99 (Core: Foresight) | $2,594.97 |
-| [Uneekor EYE MINI LITE](https://shopindoorgolf.com/products/uneekor-eye-mini-lite-launch-monitor) | $1,699 (was $1,999) | No | Windows gaming PC, wired by Ethernet | [$199](https://uneekor.com/golf-simulator-subscription) (Pro: 5 courses, plus third-party software) | $2,296 |
+| [Uneekor EYE MINI LITE](https://shopindoorgolf.com/products/uneekor-eye-mini-lite-launch-monitor) | $1,999 (Dec 23; the $1,699 sale ended) | No | Windows gaming PC, wired by Ethernet | [$199](https://uneekor.com/golf-simulator-subscription) (Pro: 5 courses, plus third-party software) | $2,596 |
 | [Garmin Approach R50](https://www.abt.com/Garmin-Approach-R50-Premium-Golf-Launch-Monitor-Simulator-0100254200/p/214838.html) | $4,499.99 (rebate to Dec 28) | Yes, 10-inch touchscreen | Nothing; courses run on the unit | $99.99 | $4,799.96 |
 
 The 3-year total is the price plus three years of the cheapest plan we found that includes course play. Nets, mats, screens, PCs and GSPro are extra.

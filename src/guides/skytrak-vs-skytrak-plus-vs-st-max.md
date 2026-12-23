@@ -56,7 +56,7 @@ SkyTrak units sit beside the ball, so the honest comparison is other units that 
 | ST MAX refurbished | $1,195 | Camera + radar | Beside ball | Core: Foresight $299.99 | $2,094.97 | [PlayBetter](https://www.playbetter.com/products/skytrak-st-max-certified-refurbished) |
 | SkyTrak ST PRO | $4,995 | 3 cameras + radar | Beside ball | Core: Foresight $299.99 | $5,594.98 to $5,894.97* | [PlayBetter](https://www.playbetter.com/products/skytrak-stpro-golf-launch-monitor), [Shop Indoor Golf](https://shopindoorgolf.com/pages/compare-skytrak-packages) |
 | Square Golf | $699.99 (backordered) | Camera | Beside ball, about 42 cm away | None; 1 token per hole, 1,000 included | About $700 to $800 | [Rain or Shine](https://rainorshinegolf.com/products/square-golf-launch-monitor) |
-| Uneekor EYE MINI LITE | $1,699 (sale) | Cameras | Floor, near the ball | Pro $199 (third-party software, 5 courses) | $2,296 | [PlayBetter](https://www.playbetter.com/products/uneekor-eye-mini-lite-golf-launch-monitor) |
+| Uneekor EYE MINI LITE | $1,999 (Dec 23; the $1,699 sale ended) | Cameras | Floor, near the ball | Pro $199 (third-party software, 5 courses) | $2,596 | [Shop Indoor Golf](https://shopindoorgolf.com/products/uneekor-eye-mini-lite-launch-monitor) |
 | Bushnell Launch Pro | $2,495 (sale) | 3 cameras | Beside ball | Silver $199; Gold $599 for third-party software | $3,092 (Silver) | [Bushnell](https://www.bushnellgolf.com/launch-monitors/launch-pro) |
 | Garmin Approach R50 | $4,499.99 (sale) | 3 cameras | About 1.5 ft beside tee | None required; Garmin Golf $99.99 adds Home Tee Hero | $4,799.96 | [Shop Indoor Golf](https://shopindoorgolf.com/products/garmin-approach-r50-launch-monitor-golf-simulator) |
 
