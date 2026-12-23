@@ -140,7 +140,7 @@ At least 10 to 12 feet if you want to practise speed control, and 14 feet or mor
 
 ### Can you use an indoor putting green outside?
 
-Some, yes. Big Moss says its V2 greens are safe outdoors, and Tour Links is sold as indoor and outdoor rated. BirdieBall's package is indoor only. For a permanent one, see [what a backyard putting green costs](/guides/backyard-putting-green-cost/).
+Some, yes. Big Moss says its V2 greens are safe outdoors, and Tour Links is sold as indoor and outdoor rated. BirdieBall's package is indoor only. For a permanent one, see [what a backyard putting green costs](/guides/backyard-putting-green-cost/) and [how to build one](/guides/build-backyard-putting-green/).
 
 ### Is an adjustable putting green worth it over a flat mat?
 

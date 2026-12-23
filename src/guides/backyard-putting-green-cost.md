@@ -103,6 +103,8 @@ The ground, nearly every time. Read enough owner threads and the turf is rarely 
 
 That last one is worth planning around. The four Ultra Base kits (Carolina to Monterey) don't need infill, which is a better argument for them than price.
 
+If you're building it yourself, our [step-by-step backyard putting green build](/guides/build-backyard-putting-green/) compares what ten install guides say about base depth, slope and infill.
+
 It also gives you the right questions for an installer: how deep is the base, what is it made of, how is it compacted, and does the warranty cover settling or only the turf? The GolfWRX writer's 2021 install came with 20 years on the turf but one year on the installation.
 
 ## What will a backyard putting green cost over 10 years?
