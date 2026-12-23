@@ -125,3 +125,10 @@ Watch next week
 - Dec 28: R50 back to $4,999.99? Update the pillar, calculator, basement, no-subscription and simulator vs launch monitor pages.
 - Dec 31: ST PRO free Elite year ends; Jan 1: which holiday prices survive (Mevo Gen2 $1,149, ST MAX $1,695, GC3 $3,999).
 - Stale numbers left for refreshes are listed at the end of the Dec 23 topic-log entry.
+
+## 2026-12-23: CJ status check (Chrome)
+- SkyTrak Golf (CJ 6605241): still Pending Applications. Terms on its page: 10% sale commission, 14-day referral period, subscriptions not commissionable.
+- Shop Indoor Golf / The Indoor Golf Shop (CJ 7146008): shows under Declined Applications (manual review; can re-apply, but wait for a stronger site first). Do not rely on it; Carl's Place and PlayBetter remain the other retailer routes.
+- One unrelated pending offer (Abracadabra NYC, collectibles): ignored.
+- Awin: still 17 applications pending, nothing new approved.
+- Rakuten: company details and tax declaration saved; payment method still to add (Raheel, before first payout).
