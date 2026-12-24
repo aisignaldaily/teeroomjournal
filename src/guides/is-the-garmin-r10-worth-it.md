@@ -49,7 +49,7 @@ Is $158 for a winter good? We put the national median for a sim-bay hour at $40 
 
 ## Does the Garmin R10 hold its value?
 
-Reasonably well in dollars, less so in percent. The cheapest used R10 at a dealer is $180 below the new price. Only the Rapsodo MLM2PRO had a smaller dollar gap among the eight units we checked.
+Reasonably well in dollars, less so in percent. The cheapest used R10 at a dealer is $180 below the new price. Only the Rapsodo MLM2PRO had a smaller dollar gap among the eight units we checked. For warranties and transfer fees on second-hand units, see our [best used launch monitor](/guides/best-used-launch-monitor/) guide.
 
 ![Bar chart of the gap between new price and lowest dealer used price: Rapsodo MLM2PRO $150, Garmin R10 $180, Foresight GC3 $499, SkyTrak ST MAX $500, Garmin R50 $500, Uneekor EYE MINI LITE $599, Bushnell Launch Pro $1,500, Full Swing KIT $2,199](/img/is-the-garmin-r10-worth-it-used-gap.png)
 
