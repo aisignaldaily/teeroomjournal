@@ -109,7 +109,7 @@ Skip the Rapsodo if your room is under 15 ft deep, if you hate yearly fees (it's
 
 Skip the SkyTrak if GSPro is the main reason you're buying, if you want to hit off grass at the range (PlayBetter scored the SkyTrak+ 3 out of 5 outdoors, against 5 for the MLM2PRO), or if left- and right-handed players share a narrow bay.
 
-And skip the ST PRO unless you specifically want its three-camera data and built-in screen. At $4,995 it's in Uneekor and Foresight territory, where GSPro connects officially (Uneekor through a paid tier).
+And skip the ST PRO unless you specifically want its three-camera data and built-in screen. At $4,995 it's in Uneekor and Foresight territory, where GSPro connects officially (Uneekor through a paid tier). Our [SkyTrak ST PRO vs Garmin R50 comparison](/guides/skytrak-st-pro-vs-garmin-r50/) runs the numbers on its closest rival.
 
 ## Safety notes for either setup
 

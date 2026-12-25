@@ -118,7 +118,7 @@ These two cost $3,999 and $4,499.99 on sale and both sit beside the ball with th
 
 The GC3 needs at least 9 × 12 × 12 feet, according to Shop Indoor Golf, and has a 2-year warranty. Its Foresight+ plans run from Free ($0) to Silver ($199 a year) and Gold ($599 a year). Course passes cost $295 to $595 a year on top and need Silver or higher.
 
-The R50 has its own 10-inch screen and simulator built in. It needs 9 × 13 × 16 feet, according to Shop Indoor Golf. Course play is Garmin Golf at $99.99 a year, the lowest fee in the premium group.
+The R50 has its own 10-inch screen and simulator built in. It needs 9 × 13 × 16 feet, according to Shop Indoor Golf. Course play is Garmin Golf at $99.99 a year, the lowest fee in the premium group. If you're torn between it and SkyTrak's new $4,995 unit, see [SkyTrak ST PRO vs Garmin R50](/guides/skytrak-st-pro-vs-garmin-r50/).
 
 - Good for: serious golfers who want club data close to what fitters use, in a room of 12 to 16 feet deep.
 - Skip it if: you'd use it mostly for fun rounds. A $700 to $1,700 unit gives you most of that for a fraction of the cost.
