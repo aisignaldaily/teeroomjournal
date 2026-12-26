@@ -108,7 +108,7 @@ These are a handful of owners, not a survey, and two of the threads are more tha
 
 ## Who should skip a no-subscription launch monitor?
 
-Skip it if you want GSPro's huge course library anyway. GSPro is $250 a year on its own, so the "no subscription" label stops meaning much: the Mevo Gen2 plus GSPro is $1,899 over three years.
+Skip it if you want GSPro's huge course library anyway. GSPro is $250 a year on its own, so the "no subscription" label stops meaning much: the Mevo Gen2 plus GSPro is $1,899 over three years. If you'd rather not pay for software at all, our [free golf simulator software guide](/guides/free-golf-simulator-software/) covers Muni Golf and the other $0 options.
 
 Skip the SC4 Pro if your game is mostly about the driver. Skip Square Golf if two players of opposite hands share the bay every night, because it has to be moved for each lefty. And if you only want ball speed and carry on the range, the $199.99 Shot Scope LM1 has no fees at all and no simulator either, which is fine for that job.
 

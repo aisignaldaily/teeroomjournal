@@ -162,7 +162,7 @@ Yes. Shot data and the driving range are free in the Garmin Golf app, and Shop I
 
 ### Does the Garmin R10 work with GSPro?
 
-Yes, on a Windows PC, for about $250 a year. Garmin staff have said on the company's forum that GSPro isn't officially supported, so don't expect Garmin to fix a connection problem.
+Yes, on a Windows PC, for about $250 a year. Garmin staff have said on the company's forum that GSPro isn't officially supported, so don't expect Garmin to fix a connection problem. Free options exist too: Muni Golf lists the R10, and we compare it with GSPro in our [free golf simulator software guide](/guides/free-golf-simulator-software/).
 
 ### Is a used Garmin R10 worth buying?
 
