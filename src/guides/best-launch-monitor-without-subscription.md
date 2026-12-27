@@ -63,7 +63,7 @@ One thing it does publish: an operating range of 32°F to 122°F, which matters 
 
 ## Which launch monitors need a subscription to play courses?
 
-Eight of the twelve. The R10, R50, MLM2PRO and ST MAX lock course play behind a plan from the maker. The EYE MINI LITE, Launch Pro, GC3s and KIT give you numbers for free but charge for simulation or for the right to connect GSPro.
+Eight of the twelve. The R10, R50, MLM2PRO and ST MAX lock course play behind a plan from the maker. The EYE MINI LITE, Launch Pro, GC3s and KIT give you numbers for free but charge for simulation or for the right to connect GSPro. We ran the Launch Pro's plan math against the GC3, GC2 and LPi in [is the Bushnell Launch Pro worth it](/guides/is-bushnell-launch-pro-worth-it/).
 
 That last group surprises people the most. Bushnell's own page says the free tier keeps "ball data on every device" and 10 sessions of history, but simulation needs Silver ($199 a year) and third-party software needs Gold. Shop Indoor Golf says the GC3s keeps ball data on its screen after the free Gold year, and loses club data and the simulator software.
 
