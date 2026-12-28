@@ -16,7 +16,7 @@ Researched from specs, prices and owner feedback; we haven't tested these units 
 
 Three of them: the Garmin R10, the Swing Caddie SC4 Pro and the Blue Tees Rainmaker. That's the part most "under $500" lists blur. The Shot Scope LM1 and Swing Caddie SC300i are good practice tools, but neither connects to course software, so you can't play a virtual round on a screen with them.
 
-Two more are worth knowing about because they sit just over the line. The Rapsodo MLM2PRO is $549.99, and Square Golf is $699.99 but needs nothing behind the ball, which can make it the only option for a short room.
+Two more are worth knowing about because they sit just over the line. The Rapsodo MLM2PRO is $549.99, and Square Golf is $699.99 but needs nothing behind the ball, which can make it the only option for a short room. We compare everything up to $1,000, including certified SkyTraks and the new MLM2XPRO, in [best launch monitor under $1,000](/guides/best-launch-monitor-under-1000/).
 
 Here's the whole field side by side. The "room depth" column is the one the top-ranking lists leave out, and it decides more purchases than price does.
 
