@@ -109,7 +109,7 @@ Be careful with the R10's version too. Rain or Shine lists club path as measured
 
 ## Should you buy something else at this price?
 
-If your room is short, yes. The Square Golf Home Edition at $699.99 sits beside the ball, reads putts and has no yearly fee, which makes it the awkward third option for both of these.
+If your room is short, yes. The Square Golf Home Edition at $699.99 sits beside the ball, reads putts and has no yearly fee, which makes it the awkward third option for both of these. We compare it head to head in [Garmin R10 vs Square Golf](/guides/garmin-r10-vs-square-golf/).
 
 | Launch monitor | Price | Sits | Reads putts | Club path | 3 years with GSPro* |
 |---|---|---|---|---|---|

@@ -47,7 +47,7 @@ Ten units, all able to play virtual courses. The 3-year column adds the cheapest
 
 ## Why is Square Golf the pick for an indoor simulator?
 
-Because it fixes the two problems that sink most cheap setups: room depth and the yearly fee. It reads the ball from the side, so a 12 ft garage bay works as long as you can swing your driver. And Rain or Shine lists GSPro, E6 Connect and Awesome Golf as native connections with no Square fee, though GSPro still charges its own $250 a year.
+Because it fixes the two problems that sink most cheap setups: room depth and the yearly fee. It reads the ball from the side, so a 12 ft garage bay works as long as you can swing your driver. And Rain or Shine lists GSPro, E6 Connect and Awesome Golf as native connections with no Square fee, though GSPro still charges its own $250 a year. Torn between it and the R10? Our [Garmin R10 vs Square Golf](/guides/garmin-r10-vs-square-golf/) comparison works through room, putting and cold-garage limits.
 
 It also has the longest warranty here, 2 years, against 1 year for Garmin and Rapsodo and 90 days on certified SkyTraks.
 
