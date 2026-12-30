@@ -26,7 +26,7 @@ So it isn't really one or the other. There's a launch monitor inside every home 
 | What's in the box | The sensor | Sensor, screen, enclosure, mat and usually a projector |
 | Where you can use it | Range, garden or garage, for most portable units | One room you've set aside |
 | What you still need | A range, or a net and mat | Often a tablet or PC, and a course plan |
-| Example price | $199.99 (Shot Scope LM1) to $4,499.99 (Garmin R50) | $2,994.99 to $3,998.99 for the two R10 bays below |
+| Example price | $199.99 (Shot Scope LM1) to $4,999.99 (Garmin R50) | $2,994.99 to $3,998.99 for the two R10 bays below |
 
 ## What does each step up from a launch monitor cost?
 
@@ -64,7 +64,7 @@ Usually yes: nine of the ten we checked can play virtual courses. What the listi
 | [Square Golf Omni](https://shopindoorgolf.com/products/square-omni-launch-monitor) | $1,599 (ships late Dec to Jan) | Yes | Phone, tablet or PC | $0; 1,000 tokens included | $1,599 + tokens |
 | [SkyTrak ST MAX](https://shopindoorgolf.com/products/skytrak-stmax-launch-monitor) | $1,695 (seen Dec 6) | No display listed | PC, Android device, or an M1 or newer Mac or iPad. No iPhone course play | $299.99 (Core: Foresight) | $2,594.97 |
 | [Uneekor EYE MINI LITE](https://shopindoorgolf.com/products/uneekor-eye-mini-lite-launch-monitor) | $1,999 (Dec 23; the $1,699 sale ended) | No | Windows gaming PC, wired by Ethernet | [$199](https://uneekor.com/golf-simulator-subscription) (Pro: 5 courses, plus third-party software) | $2,596 |
-| [Garmin Approach R50](https://www.abt.com/Garmin-Approach-R50-Premium-Golf-Launch-Monitor-Simulator-0100254200/p/214838.html) | $4,499.99 (rebate to Dec 28) | Yes, 10-inch touchscreen | Nothing; courses run on the unit | $99.99 | $4,799.96 |
+| [Garmin Approach R50](https://shopindoorgolf.com/products/garmin-approach-r50-launch-monitor-golf-simulator) | $4,999.99 (Dec 30; the $500 rebate ended Dec 28) | Yes, 10-inch touchscreen | Nothing; courses run on the unit | $99.99 | $5,299.96 |
 
 The 3-year total is the price plus three years of the cheapest plan we found that includes course play. Nets, mats, screens, PCs and GSPro are extra.
 
@@ -173,7 +173,7 @@ Checked December 15, 2026, unless noted.
 - PlayBetter: [Garmin R10](https://www.playbetter.com/products/garmin-approach-r10-portable-launch-monitor-simulator), [R10 SimStudio package](https://www.playbetter.com/products/garmin-approach-r10-golf-simulator-studio-package-playbetter-simstudio-with-impact-screen-enclosure-hitting-putting-mats-projector-1) (page copy from Dec 9), [Shot Scope LM1](https://www.playbetter.com/products/shot-scope-lm1-golf-launch-monitor?ghref=2301%3A1338346)
 - Shop Indoor Golf: [Garmin R10 and membership](https://shopindoorgolf.com/products/garmin-r10-launch-monitor), [Square Golf Omni](https://shopindoorgolf.com/products/square-omni-launch-monitor), [Mevo Gen 2](https://shopindoorgolf.com/products/flightscope-mevo-gen-2-launch-monitor) (Dec 9), [SkyTrak ST MAX and plans](https://shopindoorgolf.com/products/skytrak-stmax-launch-monitor) (Dec 6), [EYE MINI LITE](https://shopindoorgolf.com/products/uneekor-eye-mini-lite-launch-monitor)
 - Makers: [Garmin, R50 vs R10](https://www.garmin.com/en-US/blog/outdoor/3-key-differences-between-garmin-approach-r50-and-r10/), [Rapsodo MLM2PRO](https://rapsodo.com/products/mlm2pro-mobile-launch-monitor-golf-simulator?shpxid=1c00c4d9-b4a7-46af-a81f-728f4c5ab9ce) and [memberships](https://rapsodo.com/pages/rapsodo-golf-memberships), [Voice Caddie SC4 Pro](https://voicecaddie.com/products/sc4-), [Uneekor plans](https://uneekor.com/golf-simulator-subscription)
-- Abt: [Garmin R50](https://www.abt.com/Garmin-Approach-R50-Premium-Golf-Launch-Monitor-Simulator-0100254200/p/214838.html) (rebate price)
+- Garmin R50: [Shop Indoor Golf](https://shopindoorgolf.com/products/garmin-approach-r50-launch-monitor-golf-simulator) ($4,999.99 on Dec 30); [Abt](https://www.abt.com/Garmin-Approach-R50-Premium-Golf-Launch-Monitor-Simulator-0100254200/p/214838.html) (the rebate price, to Dec 28)
 - MyGolfSpy: [simulator guide](https://mygolfspy.com/news-opinion/the-ultimate-golf-simulator-guide-everything-you-need-to-know-before-building-one-at-home/), [subscriptions explained](https://mygolfspy.com/news-opinion/launch-monitor-subscriptions-explained-what-you-pay-after-you-buy/) (Feb 13, 2026; R50 fee)
 - Seller explainers we compared: [Blue Tees](https://blueteesgolf.com/blogs/news/golf-simulator-vs-launch-monitor-which-should-you-buy-first) (Aug 2026), [Indoor Golf Outlet](https://indoorgolfoutlet.com/blogs/main/golf-simulator-vs-launch-monitor) (May 2025)
 - Owner threads: [Golf Simulator Forum, net vs screen](https://golfsimulatorforum.com/forum/build-your-own/enclosures/260087-net-vs-screen) (2020), [net and TV](https://golfsimulatorforum.com/forum/golf-simulator-forum/simulator-builds/213352-golf-sim-using-net-and-tv-instead-of-projection-screen) (2019), [MyGolfSpy forum](https://forum.mygolfspy.com/topic/66236-launch-monitor-vs-simulator/) (2024 to 2025), [TexAgs](https://texags.com/forums/60/topics/3441390), [The Sand Trap](https://thesandtrap.com/forums/topic/117916-home-golf-sim) (2023)

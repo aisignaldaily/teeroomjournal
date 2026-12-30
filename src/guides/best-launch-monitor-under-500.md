@@ -1,16 +1,18 @@
 ---
 title: Best Launch Monitor Under $500: Which Ones Run a Simulator?
-description: Only 3 launch monitors under $500 can run a home simulator. The Garmin R10 is the pick at $499.99; here's each unit's 3-year cost and room need, checked Dec 13, 2026.
+description: Only 3 launch monitors under $500 can run a home simulator. The Garmin R10 is the pick at $499.99; here's each unit's 3-year cost and room need, re-checked Dec 30, 2026.
 hub: launch-monitors
 type: Buying guide
 date: 2026-12-13
-updated: 2026-12-13
+updated: 2026-12-30
 minutes: 10
 ---
 
 The Garmin Approach R10 ($499.99) is the best launch monitor under $500 for a home simulator, as long as your room is at least 14 ft deep. It costs about **$800 over three years** with its $99.99-a-year Garmin Golf membership, it has the biggest course library in this price range, and Garmin publishes a 14°F to 131°F operating range, which matters in a cold garage. The Swing Caddie SC4 Pro (also $499.99 right now) is the pick if you won't pay a yearly fee. And if you only want practice numbers on a range, the $199.99 Shot Scope LM1 is plenty, but it can't run a simulator at all.
 
-Researched from specs, prices and owner feedback; we haven't tested these units ourselves. Prices checked December 13, 2026.
+Researched from specs, prices and owner feedback; we haven't tested these units ourselves. Prices first checked December 13, 2026 and re-checked December 30.
+
+What changed on December 30: no price moved. The R10 is still $499.99 and the MLM2PRO $549.99 on [Shop Indoor Golf's launch monitor table](https://shopindoorgolf.com/collections/launch-monitors/launch-monitor), the SC4 Pro is $499.99 at [Voice Caddie](https://voicecaddie.com/products/sc4-pro) (its alignment stand is out of stock until mid-January), the Rainmaker is $499.99 at [Blue Tees](https://blueteesgolf.com/products/rainmaker), and the LM1 is $199.99 and in stock at [Carl's Golfland](https://www.carlsgolfland.com/shot-scope-lm1-launch-monitor). Square Golf is still backordered; Shop Indoor Golf says it ships in January 2027. We didn't re-check the SC300i.
 
 ## Which launch monitors under $500 can actually run a simulator?
 
@@ -20,17 +22,17 @@ Two more are worth knowing about because they sit just over the line. The Rapsod
 
 Here's the whole field side by side. The "room depth" column is the one the top-ranking lists leave out, and it decides more purchases than price does.
 
-| Launch monitor | Price checked Dec 13 | Runs a simulator? | Yearly fee for course play | 3-year total | Where it sits / room depth | Maker cold rating | Source |
+| Launch monitor | Price, re-checked Dec 30 | Runs a simulator? | Yearly fee for course play | 3-year total | Where it sits / room depth | Maker cold rating | Source |
 |---|---|---|---|---|---|---|---|
 | [Shot Scope LM1](https://www.golfgalaxy.com/p/shot-scope-lm1-launch-monitor-26shougolfsslm1lm1lgz/26shougolfsslm1lm1lgz) | $199.99 | No (5 metrics, no spin shown) | $0 | $199.99 | 5 ft behind the ball | Not found | Golf Galaxy, MyGolfSpy |
-| [Swing Caddie SC300i](https://shopindoorgolf.com/products/swing-caddie-sc300-launch-monitor?aff=22) | $399.99 (was $499.99) | No (retailer FAQ: doesn't work with E6 or other sim apps) | $0 | $399.99 | Behind the ball | Not found | Shop Indoor Golf |
+| [Swing Caddie SC300i](https://shopindoorgolf.com/products/swing-caddie-sc300-launch-monitor) | $399.99 (was $499.99; Dec 13, not re-checked) | No (retailer FAQ: doesn't work with E6 or other sim apps) | $0 | $399.99 | Behind the ball | Not found | Shop Indoor Golf |
 | [Garmin Approach R10](https://www.abt.com/Garmin-Approach-R10-Portable-Golf-Launch-Monitor-0100235600/p/167302.html) | $499.99 | Yes: Home Tee Hero, E6 Connect, Awesome Golf, GSPro | $99.99 (Garmin Golf) | $799.96 | 6–8 ft behind; 14 ft depth minimum, 21 ft recommended | 14–131°F | Abt, PlayBetter, Garmin Golf app listing |
 | [Swing Caddie SC4 Pro](https://voicecaddie.com/products/sc4-) | $499.99 at Voice Caddie (was $599.99); $599.99 at PlayBetter | Yes: 5 E6 Connect courses + 3D range included | $0 to keep the 5 courses; Home Golf free for year 1, later price not published | $499.99 + Home Golf after year 1 | 5 ft behind + 10 ft to screen = about 15 ft | 32°F (Voice Caddie's page, read Dec 23) | Voice Caddie |
 | [Blue Tees Rainmaker](https://blueteesgolf.com/products/rainmaker) | $499.99 at Blue Tees (was $599.99); $599 at Shop Indoor Golf | Yes, on a Windows PC: GSPro, E6 Connect | $79 Launch App Premium after a free year (GSPro or E6 extra) | $657.99 before sim software | 5 ft behind + 10 ft to screen; retailer lists 15 ft minimum, 18 ft recommended | Not found | Blue Tees, Shop Indoor Golf |
 | [Rapsodo MLM2PRO](https://www.playbetter.com/products/rapsodo-mlm-2-pro-golf-launch-monitor-simulator) | $549.99 (was $699.99) | Yes, with Core: 30,000+ courses, GSPro, E6, Awesome Golf | $199.99 (Core; 21-day trial) | $1,149.96 | Behind the ball; 9 × 10 × 14.5 ft | 41–122°F | PlayBetter, Rapsodo FAQ |
-| [Square Golf](https://rainorshinegolf.com/products/square-golf-launch-monitor) | $699.99 (backordered about 4 weeks) | Yes: own app plus GSPro, E6, Awesome Golf | $0; 1,000 hole tokens included, top-ups extra | $699.99 + any tokens | Beside the ball; nothing needed behind | 32–104°F | Rain or Shine Golf |
+| [Square Golf](https://rainorshinegolf.com/products/square-golf-launch-monitor) | $699.99 (backordered; [Shop Indoor Golf](https://shopindoorgolf.com/collections/launch-monitors/launch-monitor) says it ships January 2027) | Yes: own app plus GSPro, E6, Awesome Golf | $0; 1,000 hole tokens included, top-ups extra | $699.99 + any tokens | Beside the ball; nothing needed behind | 32–104°F | Rain or Shine Golf |
 
-Price check, December 13, 2026: the cheapest prices we found were the R10 at $499.99 (Abt, PlayBetter), the SC4 Pro and Rainmaker at $499.99 direct from their makers, and the MLM2PRO at $549.99 at PlayBetter. Garmin's own app store listing gives the membership as $9.99 a month or $99.99 a year. Cold ratings come from our [garage guide](/guides/best-golf-simulator-for-garage/), where we read each maker's manual.
+Price check, December 30, 2026: the cheapest prices we found were the R10 at $499.99 ([Shop Indoor Golf](https://shopindoorgolf.com/collections/launch-monitors/launch-monitor), [Rain or Shine Golf](https://rainorshinegolf.com/collections/garmin)), the SC4 Pro and Rainmaker at $499.99 direct from their makers, and the MLM2PRO at $549.99 at Shop Indoor Golf. Shop Indoor Golf has the Rainmaker at $599 and says it ships in 7 to 10 business days. Garmin's own app store listing gives the membership as $9.99 a month or $99.99 a year. Cold ratings come from our [garage guide](/guides/best-golf-simulator-for-garage/), where we read each maker's manual.
 
 ## Why is the Garmin R10 still the best pick under $500?
 
@@ -74,7 +76,7 @@ Between about $500 and $1,150 for the ones that run a simulator, before any thir
 
 ![Bar chart of 3-year cost: Swing Caddie SC4 Pro $500, Blue Tees Rainmaker $658, Square Golf $700, Garmin Approach R10 $800, Rapsodo MLM2PRO $1,150, split into launch monitor price and course-play plan fees](/img/best-launch-monitor-under-500-3yr.png)
 
-*Launch monitor price plus 3 years of the plan that unlocks course play. Prices from Voice Caddie, Blue Tees, Rain or Shine Golf, Abt, PlayBetter, the Garmin Golf app listing and Rapsodo's FAQ, checked December 13, 2026.*
+*Launch monitor price plus 3 years of the plan that unlocks course play. Prices from Voice Caddie, Blue Tees, Rain or Shine Golf, Abt, PlayBetter, the Garmin Golf app listing and Rapsodo's FAQ, checked December 13, 2026. None of these prices had moved on December 30.*
 
 Here's the math. The R10 is $499.99 plus 3 × $99.99 = $799.96. The MLM2PRO is $549.99 plus 3 × $199.99 = $1,149.96, so the extra $50 up front becomes **$350 more** by year three. The Rainmaker is $499.99 plus 2 × $79 (year one is free) = $657.99, and it still needs GSPro or E6 to play courses. The SC4 Pro is $499.99 for as long as the 5 included courses are enough.
 
@@ -134,7 +136,7 @@ About 9 ft high, 10 ft wide and 15 ft deep for the R10, SC4 Pro, Rainmaker or ML
 
 ## Sources
 
-All checked December 13, 2026, unless noted.
+All checked December 13, 2026, unless noted; prices re-read on December 30 from the pages linked in the "What changed" note.
 
 - Garmin R10: [Abt listing](https://www.abt.com/Garmin-Approach-R10-Portable-Golf-Launch-Monitor-0100235600/p/167302.html), [PlayBetter listing](https://www.playbetter.com/products/garmin-approach-r10-portable-launch-monitor-simulator?ghref=2301%3A1278455) (cached Dec 8), [Garmin Golf app listing with membership prices](https://apps.apple.com/app/id1192480582), [Garmin: Home Tee Hero upgrades](https://www.garmin.com/en-US/newsroom/?p=6074) (Jan 2026)
 - [PlayBetter: Shot Scope LM1 vs Garmin R10 vs Rapsodo MLM2PRO](https://www.playbetter.com/blogs/golf-simulator-comparisons/shot-scope-lm1-vs-garmin-r10-vs-rapsodo-mlm2pro) (Sept 1, 2026)

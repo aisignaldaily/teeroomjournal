@@ -58,7 +58,7 @@ SkyTrak units sit beside the ball, so the honest comparison is other units that 
 | Square Golf | $699.99 (backordered) | Camera | Beside ball, about 42 cm away | None; 1 token per hole, 1,000 included | About $700 to $800 | [Rain or Shine](https://rainorshinegolf.com/products/square-golf-launch-monitor) |
 | Uneekor EYE MINI LITE | $1,999 (Dec 23; the $1,699 sale ended) | Cameras | Floor, near the ball | Pro $199 (third-party software, 5 courses) | $2,596 | [Shop Indoor Golf](https://shopindoorgolf.com/products/uneekor-eye-mini-lite-launch-monitor) |
 | Bushnell Launch Pro | $2,495 (sale) | 3 cameras | Beside ball | Silver $199; Gold $599 for third-party software | $3,092 (Silver) | [Bushnell](https://www.bushnellgolf.com/launch-monitors/launch-pro) |
-| Garmin Approach R50 | $4,499.99 (sale) | 3 cameras | About 1.5 ft beside tee | None required; Garmin Golf $99.99 adds Home Tee Hero | $4,799.96 | [Shop Indoor Golf](https://shopindoorgolf.com/products/garmin-approach-r50-launch-monitor-golf-simulator) |
+| Garmin Approach R50 | $4,999.99 (Dec 30; rebate ended Dec 28) | 3 cameras | About 1.5 ft beside tee | None required; Garmin Golf $99.99 adds Home Tee Hero | $5,299.96 | [Shop Indoor Golf](https://shopindoorgolf.com/products/garmin-approach-r50-launch-monitor-golf-simulator) |
 
 *Shop Indoor Golf says a 1-year Elite membership comes with every ST PRO bought through December 31, 2026, which would make the 3-year cost $5,594.98 with two years of Core. PlayBetter's listing mentions only a 14-day Elite trial, so confirm with the seller before you buy.
 

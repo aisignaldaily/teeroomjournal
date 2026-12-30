@@ -10,7 +10,7 @@ minutes: 11
 
 The best used launch monitor right now is a certified pre-owned SkyTrak ST MAX at **$995** from SkyTrak's own store. That's $700 under the $1,695 new price, the biggest real saving on any current model we found. If your budget is under $500 and your room is at least 17 ft deep, take a certified Garmin R10 at $407.99 instead: it saves only $92, but it keeps Garmin's 1-year warranty, which a private-sale R10 doesn't.
 
-Skip a certified Garmin R50 until December 28. It's $4,399.99, just $100 under a new one while Garmin's rebate runs.
+The certified Garmin R50 is worth a look again. It's still $4,399.99 at [PlayBetter](https://www.playbetter.com/collections/garmin-golf-refurbished), and since Garmin's rebate ended on December 28 a new one is back at $4,999.99, so the gap is $600 (checked December 30).
 
 This is researched from specs, prices and owner feedback on December 24, 2026. We haven't tested these units.
 
@@ -29,16 +29,16 @@ Fewer than you'd think. Holiday sales have pushed new prices down, so some certi
 | Rapsodo MLM2PRO, certified, [PlayBetter](https://www.playbetter.com/products/rapsodo-mlm2pro-golf-launch-monitor-simulator-certified-pre-owned) (sold out) | $399.99 | [$549.99](https://rapsodo.com/pages/certified-refurbished) | $150 (27%) | 1 year (Rapsodo) | 30 days, free | Core $199.99 | $1,000 | $1,150 |
 | Bushnell Launch Pro, used, [SidelineSwap](https://sidelineswap.com/gear/golf/training-technology/launch-monitors/13001060-bushnell-launch-pro-golf-launch-monitor-ball-data-only-225927) + $250 transfer | $1,864.99 | [$2,495](https://www.bushnellgolf.com/launch-monitors/launch-pro) | $630 (25%) | none stated | marketplace protection | Silver $199 | $2,462 | $3,092 |
 | Foresight GC3, certified, [PlayBetter](https://www.playbetter.com/products/foresight-gc3-with-link-used-refurbished) | $3,295 | [$3,999](https://foresightsports.com/products/certified-pre-owned-gc3) | $704 (18%) | 1 year (Foresight) | 30 days, free | see note | see note | see note |
-| Garmin R50, certified, [PlayBetter](https://www.playbetter.com/products/garmin-approach-r50-golf-simulator-launch-monitor-pre-owned) | $4,399.99 | [$4,499.99](https://www.abt.com/Garmin-Approach-R50-Premium-Golf-Launch-Monitor-Simulator-0100254200/p/214838.html) to Dec 28 | $100 (2%) | 1 year (Garmin) | 60 days, free | none needed | $4,400 | $4,500 |
+| Garmin R50, certified, [PlayBetter](https://www.playbetter.com/products/garmin-approach-r50-golf-simulator-launch-monitor-pre-owned) | $4,399.99 | [$4,999.99](https://shopindoorgolf.com/products/garmin-approach-r50-launch-monitor-golf-simulator) (Dec 30) | $600 (12%) | 1 year (Garmin) | 60 days, free | none needed | $4,400 | $5,000 |
 | Foresight GCQuad, certified, [PlayBetter](https://www.playbetter.com/collections/foresight-sports-certified-pre-owned) | from $9,499 | $15,999 list | $6,500 vs list | 1 year (Foresight) | 30 days, free | see note | see note | see note |
 
 Plan prices: Garmin Golf $99.99 a year for Home Tee Hero courses; Rapsodo Core $199.99 for spin, courses and third-party software ([SimCosts](https://simcosts.com/simulators/rapsodo-mlm2pro)); SkyTrak Essential $99.99 ([SkyTrak membership](https://www.skytrakgolf.com/membership)); Foresight+ Silver $199 for simulation on the Launch Pro ([Bushnell](https://www.bushnellgolf.com/launch-monitors/launch-pro)). The R50 has a simulator built in. Note on the GC3 and GCQuad: PlayBetter's GC3 listing says it comes with a "free ongoing subscription to FSX Play, FSX Pro & FSX 2020" but shows no terms, so we left the 3-year cells blank rather than guess.
 
-The R50 gap opens to $600 after December 28, when Abt says the rebate ends and the new price goes back to $4,999.99. If you're reading this in January, the certified R50 is a fair buy.
+The R50 gap was $100 while Garmin's rebate ran. It ended on December 28, the new price went back to $4,999.99, and the certified unit now saves $600 with the same 1-year Garmin warranty. That's a fair buy.
 
-![Bar chart of 3-year cost, used or certified vs new: Garmin R10 $708 vs $800, Rapsodo MLM2PRO $1,000 vs $1,150, SkyTrak ST MAX $1,295 vs $1,995, Bushnell Launch Pro private sale $2,462 vs $3,092, Garmin R50 $4,400 vs $4,500](/img/best-used-launch-monitor-3yr.png)
+![Bar chart of 3-year cost, used or certified vs new: Garmin R10 $708 vs $800, Rapsodo MLM2PRO $1,000 vs $1,150, SkyTrak ST MAX $1,295 vs $1,995, Bushnell Launch Pro private sale $2,462 vs $3,092, Garmin R50 $4,400 vs $5,000](/img/best-used-launch-monitor-3yr.png)
 
-*Hardware plus three years of the cheapest simulator plan, prices checked December 24, 2026. Sources are linked in the table.* To run five years with your own plan choice, use our [launch monitor cost calculator](/launch-monitor-cost-calculator/).
+*Hardware plus three years of the cheapest simulator plan, prices checked December 24, 2026; the Garmin R50 pair was re-checked on December 30. Sources are linked in the table.* To run five years with your own plan choice, use our [launch monitor cost calculator](/launch-monitor-cost-calculator/).
 
 ## Is certified pre-owned better than buying used privately?
 
@@ -88,7 +88,7 @@ For a full comparison of new units by room size, see the [best launch monitor fo
 
 ## Who should skip used and buy new?
 
-Anyone shopping for a Garmin R50 this week. At $100 off with the same 1-year warranty, the certified unit isn't worth giving up a sealed box.
+Anyone who finds the saving under about 10%. That was the certified Garmin R50 until December 28, at $100 off; at $600 off it's a closer call, and the sealed box only wins if you care about being the first owner.
 
 Also skip used if you want an MLM2PRO or R10 and the certified stock is gone. Private-sale savings on these are around $100, and you'd lose the warranty for it. A new [launch monitor under $500](/guides/best-launch-monitor-under-500/) is the safer buy at that price.
 
@@ -104,7 +104,7 @@ Inspect a used unit's battery and charging port before your first session. In un
 
 Whether PlayBetter's "free ongoing" FSX subscription on the certified GC3 covers what Foresight+ Silver unlocks, and for how long. Rapsodo's policy on transferring a used MLM2PRO and its membership (we found no published page). The warranty length on a new GC3. 2nd Swing's 60-day guarantee terms, since we didn't read that page. What "ball data only" means in the SidelineSwap Launch Pro listing.
 
-**Price check (December 24, 2026):** cheapest certified ST MAX $995 at SkyTrak; certified R10 $407.99 at PlayBetter; used R10 $395.99 at 2nd Swing; certified GC3 $3,295 at PlayBetter; new R50 $4,499.99 at Abt with a rebate ending December 28.
+**Price check (December 24, 2026):** cheapest certified ST MAX $995 at SkyTrak; certified R10 $407.99 at PlayBetter; used R10 $395.99 at 2nd Swing; certified GC3 $3,295 at PlayBetter; new R50 $4,999.99 at Shop Indoor Golf on December 30, after the rebate ended December 28 (certified still $4,399.99 at PlayBetter).
 
 More launch monitor guides are on the [launch monitors hub](/launch-monitors/).
 
@@ -112,7 +112,7 @@ More launch monitor guides are on the [launch monitors hub](/launch-monitors/).
 
 ### Is it worth buying a used launch monitor?
 
-Yes if it's certified and saves at least 25%. Today that's the SkyTrak ST MAX ($700 off) and, after December 28, the Garmin R50. Under 20% off, new is usually the better deal.
+Yes if it's certified and saves at least 25%. Today that's the SkyTrak ST MAX ($700 off). The certified Garmin R50 saves less in percent (12%, $600) but keeps Garmin's full 1-year warranty. Under 20% off, new is usually the better deal.
 
 ### Where can I buy a refurbished launch monitor?
 
@@ -133,7 +133,7 @@ Usually not. Foresight says its software licences don't transfer, and SkyTrak ow
 ## Sources
 
 - Certified and used listings: [SkyTrak certified pre-owned collection](https://www.skytrakgolf.com/collections/skytrak-certified-pre-owned), [SkyTrak ST+ certified page](https://www.skytrakgolf.com/products/skytrak-stplus-preowned-launch-monitor), [PlayBetter certified collection](https://www.playbetter.com/collections/certified), [PlayBetter ST MAX certified](https://www.playbetter.com/products/skytrak-st-max-certified-refurbished), [PlayBetter R10 certified](https://www.playbetter.com/products/garmin-approach-r10-golf-launch-monitor-pre-owned), [PlayBetter R50 certified](https://www.playbetter.com/products/garmin-approach-r50-golf-simulator-launch-monitor-pre-owned), [PlayBetter MLM2PRO certified](https://www.playbetter.com/products/rapsodo-mlm2pro-golf-launch-monitor-simulator-certified-pre-owned), [PlayBetter GC3 certified](https://www.playbetter.com/products/foresight-gc3-with-link-used-refurbished), [PlayBetter Foresight certified](https://www.playbetter.com/collections/foresight-sports-certified-pre-owned), [Foresight certified GC3](https://foresightsports.com/products/certified-pre-owned-gc3), [2nd Swing used R10](https://www.2ndswing.com/accessories/launch-monitors/garmin-approach-r10-launch-monitor/d-22647524828), [SidelineSwap used Launch Pro](https://sidelineswap.com/gear/golf/training-technology/launch-monitors/13001060-bushnell-launch-pro-golf-launch-monitor-ball-data-only-225927)
-- New prices and plans: [PlayBetter ST MAX](https://www.playbetter.com/products/skytrak-st-max-golf-launch-monitor-simulator), [PlayBetter R10](https://www.playbetter.com/products/garmin-approach-r10-portable-launch-monitor-simulator), [Rapsodo store](https://rapsodo.com/pages/certified-refurbished), [Abt R50 and rebate date](https://www.abt.com/Garmin-Approach-R50-Premium-Golf-Launch-Monitor-Simulator-0100254200/p/214838.html), [Bushnell Launch Pro and Foresight+ tiers](https://www.bushnellgolf.com/launch-monitors/launch-pro), [SkyTrak membership](https://www.skytrakgolf.com/membership), [SimCosts on Rapsodo plans](https://simcosts.com/simulators/rapsodo-mlm2pro)
+- New prices and plans: [PlayBetter ST MAX](https://www.playbetter.com/products/skytrak-st-max-golf-launch-monitor-simulator), [PlayBetter R10](https://www.playbetter.com/products/garmin-approach-r10-portable-launch-monitor-simulator), [Rapsodo store](https://rapsodo.com/pages/certified-refurbished), [Abt R50 and rebate date](https://www.abt.com/Garmin-Approach-R50-Premium-Golf-Launch-Monitor-Simulator-0100254200/p/214838.html), [Shop Indoor Golf R50](https://shopindoorgolf.com/products/garmin-approach-r50-launch-monitor-golf-simulator), [PlayBetter certified Garmin](https://www.playbetter.com/collections/garmin-golf-refurbished), [Bushnell Launch Pro and Foresight+ tiers](https://www.bushnellgolf.com/launch-monitors/launch-pro), [SkyTrak membership](https://www.skytrakgolf.com/membership), [SimCosts on Rapsodo plans](https://simcosts.com/simulators/rapsodo-mlm2pro)
 - Transfer and warranty rules: [Foresight transfer of ownership](https://help.foresightsports.com/hc/en-us/articles/44573547487763-How-to-Transfer-Device-Ownership), [Uneekor licence transfer](https://support.uneekor.com/knowledge/can-i-transfer-my-license), [SkyTrak registration help](https://resources.skytrakgolf.com/can-not-register-skytrak-launch-monitor), [Garmin forum: R10 ownership](https://forums.garmin.com/outdoor-recreation/golf/f/approach-r10/418082/how-do-i-transfer-ownership), [PlayBetter on certified pre-owned](https://www.playbetter.com/blogs/golf-simulator-comparisons/why-buy-a-certified-pre-owned-used-golf-simulator) (July 2026)
 - Owner threads (Golf Simulator Forum): [SkyTrak registration transfer](https://golfsimulatorforum.com/forum/skytrak/393867-registration-transfer) (2023), [second owner of SkyTrak](https://golfsimulatorforum.com/forum/skytrak/346537-second-owner-of-skytrak-change-registration-tgc-s) (2021), [buying a used Mevo+](https://golfsimulatorforum.com/forum/flightscope/363582-buy-a-used-mevo-plus) (2022), [pre-owned GCQuad](https://golfsimulatorforum.com/forum/foresight-sports/240410-pre-owned-gcquad-info) (2020), [buying a new or used SkyTrak](https://golfsimulatorforum.com/forum/skytrak/286037-buying-a-new-or-used-skytrak) (2020)
 - Top results read for this query: [Golfer's Authority on used launch monitors](https://golfersauthority.com/used-golf-launch-monitor), [MyGolfSpy smartest launch monitor buys for 2026](https://mygolfspy.com/news-opinion/5-smartest-personal-launch-monitor-buys-for-2026/)

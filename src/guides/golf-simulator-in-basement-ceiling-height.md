@@ -56,7 +56,7 @@ Prices below are from [Shop Indoor Golf](https://shopindoorgolf.com/collections/
 | [SkyTrak ST MAX](https://shopindoorgolf.com/products/skytrak-stmax-launch-monitor) | $1,695 (was $2,995) | Floor, beside ball | 9 ft; SkyTrak's smallest studio lists [8 ft](https://skytrakgolf.com/pages/plan-your-space) | Yes, if you can swing |
 | Uneekor EYE MINI Lite | $1,999 | Floor, beside ball | 9 ft (listed for the EYE MINI) | Yes, if you can swing |
 | Foresight GC3 | $3,999 | Floor, beside ball | 9 ft | Yes, if you can swing |
-| Garmin Approach R50 | $4,499.99 (was $4,999.99) | Floor, beside ball | 9 ft; PlayBetter says [8.5 ft](https://www.playbetter.com/blogs/golf/ceiling-height-for-a-garage-golf-simulator-what-you-need-to-know-before-buying) can work for irons | Yes, if you can swing |
+| Garmin Approach R50 | $4,999.99 (Dec 30; the $500 rebate ended Dec 28) | Floor, beside ball | 9 ft; PlayBetter says [8.5 ft](https://www.playbetter.com/blogs/golf/ceiling-height-for-a-garage-golf-simulator-what-you-need-to-know-before-buying) can work for irons | Yes, if you can swing |
 | Garmin Approach R10 | $499.99 | Floor, 6 to 8 ft behind | 10 ft | Depth is the bigger problem |
 | Rapsodo MLM2PRO | $549.99 | Floor, 6.5 to 8.5 ft behind | 10 ft | Depth is the bigger problem |
 | ProTee VX | $6,500 | Ceiling | 9 ft, or [8 ft 8 in](https://indoorgolfoutlet.com/blogs/main/ceiling-height-for-golf-simulator-dimensions) per Indoor Golf Outlet | Barely |
