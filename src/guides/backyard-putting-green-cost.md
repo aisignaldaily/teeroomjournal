@@ -48,6 +48,8 @@ About $8 to $13 a square foot for a 210 sq ft green, and the turf is only a thir
 | Two cups and flags | $100 | $400 | $50 to $200 per hole ([Texas Tuff](https://texas-tuff.com/blog/backyard-putting-green-cost/)) |
 | **Total** | **$1,605** | **$2,646** | |
 
+Choosing between turf fibers? Our [nylon vs polypropylene putting turf comparison](/guides/putting-green-turf-nylon-vs-polypropylene/) prices 12 rolls and shows how much sand each one needs.
+
 Assumptions: a 4-inch compacted base, 20% extra stone for compaction and 1.45 tons per cubic yard. Turf freight, sales tax and getting rid of roughly 2.6 cubic yards of dirt aren't included, and any of those can add a few hundred dollars.
 
 There's a real receipt to check this against. A Massachusetts owner [posted his costs on GolfWRX](https://forums.golfwrx.com/topic/2055217-diy-artificial-turf-putting-green-backyard-build/) for a 10' x 15' green in 2025: $641 for turf, $670 for stone and decomposed granite, $190 for infill, and the rest in fabric, edging and stakes. His strictly necessary spending came to about $1,800, or close to $12 a square foot. Buying bagged granite instead of bulk pushed it up.

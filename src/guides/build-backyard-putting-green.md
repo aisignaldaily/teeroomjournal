@@ -105,7 +105,7 @@ Purchase Green says 0.5 to 1.5 lb on the green. The Home Depot sheet says 1 to 2
 
 For 210 square feet that's 105 to 420 lb, or 3 to 9 bags of 50 lb. Envirofill, a coated sand, is $44.63 a bag at Greatmats, so the infill alone runs $134 to $402. Plain silica sand is cheaper, but we couldn't load a current bag price.
 
-Some turf needs none. [Greatmats Select putting turf](https://www.greatmats.com/synthetic-turf/select-putting-green-turf.php), a nylon turf, says infill is required outdoors but not indoors. The Ultra Base panel kits need none at all. Read your turf's spec sheet before you buy sand.
+Some turf needs none. [Greatmats Select putting turf](https://www.greatmats.com/synthetic-turf/select-putting-green-turf.php), a nylon turf, says infill is required outdoors but not indoors. The Ultra Base panel kits need none at all. Read your turf's spec sheet before you buy sand. Our [nylon vs polypropylene putting turf comparison](/guides/putting-green-turf-nylon-vs-polypropylene/) lists what 12 turfs and infill sellers say, from none to 6 lb per sq ft.
 
 ## What does it cost to build a putting green yourself?
 
