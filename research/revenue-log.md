@@ -166,3 +166,6 @@ Watch next week
 - Square Golf and Omni: did the January 2027 ship date hold?
 - PGA Show releases (Jan 26-29): Garmin, Rapsodo, SkyTrak, Uneekor, Foresight, Full Swing, Shot Scope. Publish only with a maker or retailer page showing specs and a price.
 - Certified R50 at $4,399.99: if PlayBetter sells out or raises it, the ST PRO vs R50 opening and the used guide need another pass.
+
+## 2026-12-31: starter bundle guide
+- Published /guides/golf-simulator-package-under-2000/ (priority #2 from the Dec 30 review). Why: net + mat + monitor bundles are the cheapest commissionable entry for gift-card buyers, and the SERP is listicle farms with no prices. Rain or Shine (5-15%) and Shop Indoor Golf (CJ/Affiliatly) sell most rows; once approved, swap the row links to /go/ lines. Linked from the cost guide and the net guide.

@@ -95,7 +95,7 @@ Usually not by much, but it saves you the matching work. PlayBetter's SkyTrak+ S
 
 One exception we found on a holiday sale page (seen December 9): PlayBetter's Garmin R10 SimStudio with enclosure, mat and projector from $2,994.99, which undercuts our parts-built screen room. Our [golf simulator vs launch monitor](/guides/golf-simulator-vs-launch-monitor/) guide prices the same R10 as a bare unit, a net setup and two full bays.
 
-Packages make sense if you want one box, one support line and parts that are known to fit. Buying separately makes sense if you already own a projector or PC, or want to start with a net and add a screen next winter. Our [simulators hub](/simulators/) tracks package guides as they go up.
+Packages make sense if you want one box, one support line and parts that are known to fit. Buying separately makes sense if you already own a projector or PC, or want to start with a net and add a screen next winter. For net-and-mat bundles under $2,000, and which ones actually beat buying the parts, see our [golf simulator package under $2,000](/guides/golf-simulator-package-under-2000/) guide. Our [simulators hub](/simulators/) tracks package guides as they go up.
 
 ## What costs do people forget?
 

@@ -87,6 +87,8 @@ Shop Indoor Golf says height matters most because garage ceilings are low, and t
 
 Our space guide has the full clearance math for a ceiling and a swing, in [how much space you need for a golf simulator](/guides/how-much-space-for-golf-simulator/).
 
+Want the net, mat and launch monitor in one box? We priced ten [golf simulator packages under $2,000](/guides/golf-simulator-package-under-2000/) against their parts.
+
 ## Will a golf net bounce balls back at you?
 
 Sometimes, and it depends on how tight the net is. A taut net acts like a trampoline, and a garage floor makes it worse.
