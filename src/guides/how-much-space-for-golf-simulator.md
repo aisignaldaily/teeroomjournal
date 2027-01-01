@@ -175,7 +175,7 @@ A 10 × 10 foot room is not deep enough for a full-swing simulator, according to
 
 ### How much space do you need behind the ball for a launch monitor?
 
-Radar launch monitors need about 6 to 10 feet behind the ball: 6 to 8 feet for the Garmin R10, 6.5 to 8.5 feet for the Rapsodo MLM2PRO and 8 to 10 feet for the Full Swing KIT. Side-of-ball units like the Square Golf and Garmin R50 need nothing behind the ball beyond your swing.
+Radar launch monitors need about 6 to 10 feet behind the ball: 6 to 8 feet for the Garmin R10, 6.5 to 8.5 feet for the Rapsodo MLM2PRO and 8 to 10 feet for the Full Swing KIT (our [KIT vs Garmin R50](/guides/full-swing-kit-vs-garmin-r50/) comparison has every seller's depth figure). Side-of-ball units like the Square Golf and Garmin R50 need nothing behind the ball beyond your swing.
 
 ### How far should you stand from a golf simulator screen?
 

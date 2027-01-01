@@ -169,3 +169,7 @@ Watch next week
 
 ## 2026-12-31: starter bundle guide
 - Published /guides/golf-simulator-package-under-2000/ (priority #2 from the Dec 30 review). Why: net + mat + monitor bundles are the cheapest commissionable entry for gift-card buyers, and the SERP is listicle farms with no prices. Rain or Shine (5-15%) and Shop Indoor Golf (CJ/Affiliatly) sell most rows; once approved, swap the row links to /go/ lines. Linked from the cost guide and the net guide.
+
+## 2027-01-01
+- Published /guides/full-swing-kit-vs-garmin-r50/ (Fri comparison). Why: two $5,000 units sold by retailers on our apply list (Shop Indoor Golf, PlayBetter, Rain or Shine, Carl's Place for the KIT), so one sale is worth more than ten budget-monitor sales; PGA Show is Jan 26-29. Linked from the ST PRO vs R50 and room size guides.
+- Watch: if the $3,999 KIT sale returns, the 3-year table flips for KIT + GSPro ($4,749, below a new R50 + Garmin Golf). Update this guide, the no-subscription guide and the ST PRO vs R50 table together.

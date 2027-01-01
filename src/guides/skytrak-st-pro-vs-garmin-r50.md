@@ -82,7 +82,7 @@ Garmin's manual says to place the R50 about 1.5 ft (0.5 m) to the side of the te
 
 SkyTrak hasn't published ST PRO room numbers either. Its general SkyTrak guidance is 12 ft deep, 10 ft wide and a 9 ft ceiling ([SkyTrak hitting bay page](https://resources.skytrakgolf.com/hitting-bay-requirements)), and Shop Indoor Golf suggests 12 ft wide, 17 ft deep and 10 ft high. PlayBetter's reviewer says the ball needs to be at least a foot from the unit.
 
-So the sellers range from 10 to 17 ft deep, and in a short room it's a tie. Our [room size guide](/guides/how-much-space-for-golf-simulator/) shows how much more depth a behind-the-ball radar like the KIT would need.
+So the sellers range from 10 to 17 ft deep, and in a short room it's a tie. Our [room size guide](/guides/how-much-space-for-golf-simulator/) shows how much more depth a behind-the-ball radar needs, and our [Full Swing KIT vs Garmin R50](/guides/full-swing-kit-vs-garmin-r50/) comparison puts the KIT's 16 to 21 ft next to the R50.
 
 ## Is either one safe to put beside the ball?
 
